@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29T07:07:57.651487+00:00",
+  "updated": "2026-11-29T08:45:26.349905+00:00",
   "news": [
     {
       "d": "29 nov",
-      "s": "Pplware",
+      "s": "ECO",
       "c": "Mercado",
-      "t": "Gasóleo já não vai baixar 8,5 cêntimos! Governo voltou a mexer no ISP",
+      "t": "Governo reduz desconto e abranda descida dos combustíveis",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORlFXR09vLUhCQjVET3VhS0wyNVF4bm5oc2k2VkZZanQ5VHZxMFJVczNIYnRNNVprdE8tcmNaNGtIbHZXVllhZUllOVB0ZEhuZjBMaVg2VkU1OHRVSDFtcmJqMWl6dURFNnBiR3g0a0FSU0ppS0IyOUxpQUF2YUlybFhFT1IyWV83Nzg5cTZXbzZGMnBWdmp1WVZrVXhhanE2MnfSAacBQVVfeXFMTUlDbVpoOW54YndNZmdjMmFxcTlaN05mSHMyeG96b3FKUVFZaTBZR3RqSTRzeEVpZjBPNTNLS01nalZacVU4LS04cTJBVFd0eW1BS2RjNGp0d0RidGUtVTJTQzdHMDFmWURBWkRySmRvOWU3cGszcVVWYjJ3N2tPblVDOTZ5NjhQTTZsVTY3WkRmanByX3RjamxwZ194dmxrRENYTHNEWFk?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDJhOERSdXkzN3ZmNy1ZUG9uUThOV1FsOTM3VnpuUHpQLXdWM1ZRS2haLVFmZ1g3SDdXQTN6dld1T1RmT1pCLTluQnI4QTFBaWxOWk02NW5MazRUTFVreGk5Z0pWZlpfeUI5eERNZkY0Tjh6U2k2c1A1Rk9Wd1N0UndSSUpTY1pmSmc3TUp6ek5tQ00?oc=5"
     },
     {
       "d": "29 nov",
@@ -35,6 +35,22 @@
     },
     {
       "d": "29 nov",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Governo corta desconto nos combustíveis e trava descida dos preços na segunda-feira",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHljWk9VejdJbkhsOXdHeXlKTFp2ck50MHBTTVV4OHpXNFMxTmFJYmpMVFUyVldHQ3FNQi1hUjlBeUUxc3lIU1ltZkFnbHNSQ0NCMlMzZDBiUUJ4S3NqR2ZaZHZXVjgwTzk0Rmg2OG9NbGxJenJ1WUJnbHhRM3ctYjY0YUZPdkc4cjZSMnNrQzlXajR5cXlkVWlVVkwzZjBEWk81TGpZM0NTZmdH?oc=5"
+    },
+    {
+      "d": "29 nov",
+      "s": "Correio da Manhã",
+      "c": "Mercado",
+      "t": "Futuro líder do BCE é menos agressivo nos juros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbnhWUmpIdkN6YkgyVDBBUnZMVGlfSUV3UmlaTmNRMHZ6WGwzNmdrTTlPU3d1WGR2eUhNRWtoZzZYdVczN0ZpRGwxdlM4NF9EbDB0cU9mSjQxSEctSV9ER2RhWUZrRklrWjhnZW9LMWlrbURaOGJkNkpkSk80TDVBbEJkSVpwdEJkcGRsREpIal9yUdIBjAFBVV95cUxNaG1Gak51dkJTZnIyRnZKcUE0bHNqZS1idUtfLThEZE9mZWg2akcyYWFHQllQUHNXd2l5YTVJcG9Zb3dTdE9aN2ZRUTh4TlpocDIwMjZUcnQwZGZxVHlNZ2tVY2gzXy0xb2VuMjF2WlMtdlg5NEtVYUNEd1ZHSEh0LTFTQUI5Qk9lTk40VA?oc=5"
+    },
+    {
+      "d": "29 nov",
       "s": "SAPO",
       "c": "Mercado",
       "t": "Volkswagen recupera a caixa manual no Golf GTI para celebrar os 50 anos do modelo",
@@ -43,27 +59,11 @@
     },
     {
       "d": "29 nov",
-      "s": "RTP",
+      "s": "NiT New in Town",
       "c": "Mercado",
-      "t": "Verão não salvou a TAP. Combustíveis acentuam prejuízos até setembro",
+      "t": "“Monopoly” da vida real. Dono da Zara comprou quarteirão do Rossio por 100 milhões",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdThZNmxJZFdzUnNwQkZYYjdWZjM2R2JyT1FDRjBWbFBCZWpsUkVyazVnUVhLTFVnSmU2cC1JbUR3TXpKbWhFMXFhSWk0OFpRR3M5NVlqVU5Ha2hBODFaZ1ljaWI4cGtqbkM5YzAzV3JrUDI4TEFlcllEbkJXdmxzUDhES1pFQ1NLbjNGMVRhUDRIUll4VWNpSmdqMEpWVWh1WmN3QmM0amIyd0FNR1VZ?oc=5"
-    },
-    {
-      "d": "29 nov",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Deco Proteste denuncia persistência de falsos descontos na Black Friday",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGhxMl9NeFJVd1FwWjk0YkVCUzRYYzVMWWpDOUpDUm1IaXlYZ2RNTlJiMDk4a2cxRDVja3hieFAyWUpuVER6WFZMbk1lczQ2Nl80VmNPRXpVQVUyUUVCM0xZS0h0N2FOU0VTaFI4TmZFbXZBLWpuWUIzXzBYVXFUcUs5V1NQazg4MWpHV0ZLU25jUGlUMlQyRzhHdnVFTng3a3JxLVFSRl90M0ZlSjZodV9Qb1BwbVNH?oc=5"
-    },
-    {
-      "d": "29 nov",
-      "s": "Jornal de Notícias",
-      "c": "Mercado",
-      "t": "Gigante do software SAP prepara despedimento de dez mil trabalhadores",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGQtVW9HTEl3UHMzTGhMMXdmZlVGOUxPQUxiQlJVS1luaGhJYzdydXdpcXZ0aFh4R0NkZnEwamtEbnhNSWNzamhUOFpuVmpqcVpOQjEzTzNCT0pJWHVaTDdlU1JXNEs1dEtCX2ZvM3N0cll6Ty03S1VxVDNJZzExRGFGSGM1eWRjYUtjSW5Ec3J4M3ZadzlzQnRhMDFnOU9xci01WnU5c3pOd2hVX3fSAaIBQVVfeXFMTVBCZWlPbE9IRXNZejZvY3ZOX0JFQkFkcmZndXRSU1pzTUtNb3E5R2RzdFNOcDdoYWVYUW9LT1Qtd1Q1TW1obDFYZ3o0cUhaMTJ5VjRtWmZ2UFFzeTRfUDlfOEtvanJqR0JsUGF5WFdlazNQU1pRLWhqS3RIRHF0VnlrSDR6c080QXhPYW4tLTZhRk1UdzVsLVl0WTBrYmZ5bEhn?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG5PSTFHM195RVJPbjZpSEZTZDIwUkdBLVo3NEhOVnNmcUJxUk1jeGdadG55S0RmS3B1WDdTZ1dDdHhTRU8ySWxaS0RUTWZWNm5HN1MzcjR1dU85dERoSVltRThhSS1uVGlZR0pDWFJ6NUZRemhjdURMVmxaM29wcmF2VjRFQ0N3TlpfNUZCbXpSb3E1RzJsYWQ4NGwwV0U0TVVVaDdEOGFCeHl4RGZWZXBzTWQ4MXlUdldJRi1n?oc=5"
     }
   ],
   "stocks": [
