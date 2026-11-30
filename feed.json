@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:38:50.427168+00:00",
+  "updated": "2026-11-30T10:14:57.415008+00:00",
   "news": [
     {
       "d": "30 nov",
@@ -19,11 +19,19 @@
     },
     {
       "d": "30 nov",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "“Nova lei dos TVDE não saiu do papel. A AMT e o IMT estão a correr atrás do prejuízo”",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWxxNmVtSTc3VVZpb1dBWEZqMnRlQWF6aEI2RE10YlJ5bm01OVRzVUNvSGRyTUtScDF2Sms0LVhXcmx6OTFlVWlCS3lmd1FuSjRaTy12OEtfVzRnZXEwT0tyaDdIa3dkNHlhRlNxd3FQUktHWmNuMWFZWlFLOEFMYm1ScXF4SU5xdmtsQXhTazlsLVFFOXo3V2kxSk9iUUZ3azZaTEdlQlA?oc=5"
+    },
+    {
+      "d": "30 nov",
       "s": "Público",
       "c": "Mercado",
-      "t": "Défice comercial com Espanha duplicou em dez anos",
+      "t": "Antes dos efeitos positivos, a IA já está a mexer com a economia portuguesa",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVNhbUw5cW1nLXVob2JFYmlqTDdFTnMtVjd2by1veU1YbU83MG9EdVdFOEY5NTFUZm94bVdKN2RYa3p6d1RuQmxpTE1xVjg0ZFZOTGg0NFFQU3VNQVlyQ1F1WkdMbld5d1dmMTFLczBYX3lsVklYa0ZuNlAtY3BudWlKSmd3VFJJbG9KRWd6YTNVVHhodzl4dHo4a1EwRElkUENB?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDJkVUV5RlFvSGlmbFJ4b0k1aU1tZDdyM19McE81THV1RldKM3FDcTJkQ2gzYzRmNXVtR3pQOU5uM3hYSVNNOGp5aVNnQUpIaWp4SWdVVFhZcV91aFU3NTlCb0NsMHlkYjBjSUh4RTYwVS0yeHRRNmVVbEFxRWdqMkFfblllTnQ4UXltZmUwRkRJWklRbnV3Z29lNnRXa2M5VXp2NmxZakIwcGFT?oc=5"
     },
     {
       "d": "30 nov",
@@ -51,19 +59,11 @@
     },
     {
       "d": "30 nov",
-      "s": "Jornal de Negócios",
+      "s": "Forbes Brasil",
       "c": "Mercado",
-      "t": "Guerra põe dona do Oliveira da Serra a pagar mais 15 milhões em gás",
+      "t": "Amancio Ortega Bate Recorde Imobiliário em Portugal com Compra de Edifício Que Abriga Sua Maior Zara",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc21TT3V0Y0JENGFEXzNENVVSNld4T0ljVjZrYUxSODdKSFBQdHRteElRaGxpWDVtMm83WFkyejZ2X1pFcHdhby1kVmdHZGo4OGphaGZPMWRvdWhaMDJfV1dqcnBMcjAtN2s4MlJiR1ViVHZQV1B3d09uNnBUQlMycVl4ZHRmN1hlN25tSU93LWwtcnVvSGRHSDhYaXZmUF9YVmp5ZFVoOTVDcWo4dThFMkFlVmI4UWExQy02a2FMYTJFSVlCR1Y2U2dRMC1RdW0zUmhB?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "NiT New in Town",
-      "c": "Mercado",
-      "t": "“Monopoly” da vida real. Dono da Zara comprou quarteirão do Rossio por 100 milhões",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG5PSTFHM195RVJPbjZpSEZTZDIwUkdBLVo3NEhOVnNmcUJxUk1jeGdadG55S0RmS3B1WDdTZ1dDdHhTRU8ySWxaS0RUTWZWNm5HN1MzcjR1dU85dERoSVltRThhSS1uVGlZR0pDWFJ6NUZRemhjdURMVmxaM29wcmF2VjRFQ0N3TlpfNUZCbXpSb3E1RzJsYWQ4NGwwV0U0TVVVaDdEOGFCeHl4RGZWZXBzTWQ4MXlUdldJRi1n?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQV8yRjFoNndqZE1kZHdhMGVRcEdFWHZzd01WSmhFTVFqR2V5TjVkOVdraExtZ3F5N2dXYjZyQ0dLZUNoWnU1YXo0UmlYa3ZVV1lKN1dUS1R3TG12N1hWNjRQM2FVS0pjSXhpWEdPeFRueW1kUU5aSzE4NmVsSUxGMVpXdU1NdXcyN3BkQkdaanFVTjRWY1dBOXMyaTJKUVIyaWJ3U3Y3Vm9LaEpobTRsNjd1NnUxdHUySVdnMjM0OWVRdTVsMWk0RVc4WHotVmJhQkZMRjUwb3ViZzQ0?oc=5"
     }
   ],
   "stocks": [
@@ -89,18 +89,25 @@
       "v": 3.13
     },
     {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "dn",
-      "x": "Variação de -1.04% na última sessão.",
-      "v": -1.04
+      "x": "Variação de -1.02% na última sessão.",
+      "v": -1.02
     },
     {
       "k": "SIE.DE",
       "n": "SIEMENS AG                    N",
       "d": "up",
-      "x": "Variação de +0.93% na última sessão.",
-      "v": 0.93
+      "x": "Variação de +0.99% na última sessão.",
+      "v": 0.99
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -0.96% na última sessão.",
+      "v": -0.96
     },
     {
       "k": "AAPL",
@@ -115,13 +122,6 @@
       "d": "up",
       "x": "Variação de +0.80% na última sessão.",
       "v": 0.8
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "up",
-      "x": "Variação de +0.68% na última sessão.",
-      "v": 0.68
     }
   ]
 }
