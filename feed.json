@@ -1,127 +1,62 @@
 {
-  "updated": "2026-11-30T14:58:28.405092+00:00",
-  "news": [
-    {
-      "d": "30 nov",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Maioria das pensões aumenta 3,4% em 2027",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFhpUFlYRnhkUGpIOHJnd09nTDBMa0pjRDl5OU92SW5yMFB1RlcwVjFKWlJHakhWUGQ0d1NNakpVeGRhU2hPOG04UUFHUzVma0dwWG9FTXNEWVZkV0xMbnNydnI3NE0zOWwzN2N5cGZmb1dDc08xejluLThWYnpmZ1ljdHZLQXNrVHRKRDdGNnB4cFJQ?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Norte-americana KKR compra a portuguesa Logoplaste",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ216UzVWcUl6aU00QWNlNFlZRGJma21jaUgtYzVfVmN0aVYxSW1IeDQzRFpDTXItT1p3OFd5UDFZb1NwTkRlYWR3UDdLRzdFV0VXS3UyTHEtY2hpckxkSFY1ekNnVHhKM2Rtd1p0MGE4ZDB3UURkRGI0aHozc2owRVJNTG5OcVVBajBLV3NZNzVTRGxWWGxKOE5QenBRMFBjbmRkZ3pqdDI5WkYw?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Provas Moda entre 19 e 28 de Abril e exames do secundário entre 16 e 28 de Junho | Educação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1VURGg2eFpUZmQxQnFGZ0FtSVF1RXd4cUE3dlMyaGcwUkZMdmxCQm9jcDgxQ1lhQVhVMk10LVVqWWZ1Z1lydzRYZFAwWVRNdkJMbEdSM0Z0NWJMU0R5eEJGeWF3cFhVenFZZG9PXzh2aHUxUjM0dXgyN3NQTV9kclFFTjk2OU1QWjB0S0h3ZVhDUWVodXByOHZIRWtVQ2NIN1RsUUZaUk5uMzh6OTZVZjZ2NA?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Pplware",
-      "c": "Mercado",
-      "t": "Euro 7 já está em vigor: o que muda nos carros novos e nem os elétricos escapam",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXZfaFBUSnlKVEg4cHV2Mlc0RVdvcjdwbXctVjNOY0ZGVWYzcV9CdHFoSkdjZF9rc24xNFFfOUVFandyTm5reWo2dzBvMDFaTjVkRHhYcEczR3dhVnJlbklFQ21RcklrRHJXWUhoYUh6MWdWVzB0b1oyLUJVTmVpUUVYMnZVYWRVem9SdzJNenZFUFdPOGUxQzI1U0F5VWJkNmNZ0gGoAUFVX3lxTE5YWW1Hbi1KOW9KM0lMN0w2ZnBfLWEwOUxlYjFTeFp4ZFc3Sl9JSm8xOGpfTk5ZWEJ4WlVGVHc4TkMtem5haWRCM3pqbFZ1eDhSeXVMNXdVRThmMWdKc1JBRkVIWXp1Z3pXdWZkYWY1Z094TE01TjU1VHNiVWZ6dEZ5bFJobEZTcm5iTWIzbFZLRWMyX0RvVHE5TjhGNGFJU2xXN0NRc1BVeQ?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "Hoje é notícia: Mais despedimentos coletivos; Libertados falsos médicos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc1ozNGRmLVpQOWZHUlZfUERtOG55Rl84aWw5WG9iZHJfbkozYXR2ZjN0a05ILUxLU3NkMElVcTdXc0dfc1U0Q1luLS10QW9jeWJBTUo0c01nX1RUcWRrV1Q4cGxZMjNtN0drNmJoejU3N3BNQTh3VGpBa0I3S0E5aC1xdw?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Inteligência artificial da DeepSeek resistiu a tentativas de desativação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzJROHlsX3FxdEh2V19GUTRQRG1NZmVBclJJbEt5QnozcWM4akMwc1NHSXVJTndCRS02WUhWTHFJR1V6Wk1jejFCVVFmSE5LOTRtRFlNd1htWkE4M29fUWl5WmlDZkZkTzQ4X3BnejZyU2NCVTFDeHNVQ0ZmcWg0Vl9Zd3FDaS1Ca1lzeVpwTGFJekQwV1E2MHpxYXBXa045ejY2b3laUEctWEhlNklPQVVpSVJmN3NUYTFOSzd4ZDNSbXNqanY5eXVsenBzWGNRdHc?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Diário de Notícias",
-      "c": "Mercado",
-      "t": "Combustíveis: Travão fiscal reduz alívio na hora de atestar a partir desta segunda-feira",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm1BRkNvMnhjcHpwRTljdkNIN083cThxLWFEa2NLREs3UXFIS2ZwVm91YU4tQ0FkVnQybG9YZlRhM1RjYWhubTBRQTJlaFM0ZGwyX29JMmJDOFVoY0p1aXFqSmN6cF8ycmZXbE1zc2ltOFh2YW94eThOSlQ2dVRRNE93Mk5CMUp3bF9GOUVXblpiZ2pzSnRsdEdLdzgybVJ0V25YNmh0VEpCMUNhVjdJRA?oc=5"
-    }
-  ],
+  "updated": "2026-11-30T16:02:53.243795+00:00",
+  "news": [],
   "stocks": [
     {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "up",
-      "x": "Variação de +2.70% na última sessão.",
-      "v": 2.7
+      "x": "Variação de +4.68% na última sessão.",
+      "v": 4.68
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -1.66% na última sessão.",
-      "v": -1.66
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +1.30% na última sessão.",
-      "v": 1.3
+      "x": "Variação de -1.93% na última sessão.",
+      "v": -1.93
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "up",
-      "x": "Variação de +1.25% na última sessão.",
-      "v": 1.25
+      "x": "Variação de +1.62% na última sessão.",
+      "v": 1.62
     },
     {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
       "d": "up",
-      "x": "Variação de +1.09% na última sessão.",
-      "v": 1.09
-    },
-    {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
-      "d": "dn",
-      "x": "Variação de -1.04% na última sessão.",
-      "v": -1.04
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +0.58% na última sessão.",
-      "v": 0.58
+      "x": "Variação de +1.16% na última sessão.",
+      "v": 1.16
     },
     {
       "k": "AAPL",
       "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de -0.42% na última sessão.",
-      "v": -0.42
+      "x": "Variação de -0.99% na última sessão.",
+      "v": -0.99
+    },
+    {
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "dn",
+      "x": "Variação de -0.61% na última sessão.",
+      "v": -0.61
+    },
+    {
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
+      "d": "up",
+      "x": "Variação de +0.56% na última sessão.",
+      "v": 0.56
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +0.55% na última sessão.",
+      "v": 0.55
     }
   ]
 }
