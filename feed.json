@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:42:13.538499+00:00",
+  "updated": "2026-11-30T21:50:39.659739+00:00",
   "news": [
     {
       "d": "30 nov",
@@ -8,6 +8,14 @@
       "t": "Pensões até 1.111 euros aumentam 3,4% em 2027",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWNKMjcyd1pUaVFmQ2RDUTNGSlNnb3F5OTQxbGNFWTFIaW1LRUFpaG1BbWM2LURrX1F1QTcyNmZib0tQTTFKZF9oeEpaMnV2UlFwcl9DMXRvR3VnU2FmRDdvemxsRXRHX3dPRG1CbTg5bVMwcU9DU2RucnMtWjdHeDBoYkF1RVoyNkk4blNUVUJFUVNm?oc=5"
+    },
+    {
+      "d": "30 nov",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Secretas alertam para vaga de ciberataques em Portugal com recurso a IA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdFNBNjU0eWRSSDMtN2NkdUdRRDQ5eEFqLUJDdTlBNkM0dUl0ZF8wTEU4SzJSZW1wa0xnWDV3UzdnM1UycFg0RkZJcV9rM2cwRllyZWtCdEV6WGljcHVfd01pdlBkUzNSY3RGbDBzUXhxT3pkQ0hwZjVZYThWbXJPLXVrSm9wbng4eklmTUJoM2lfNUNWbHVEMDJFVlNfc3JPLTZDQlBHb3pmbDJpVHFmVlpGMXU5MTJSV0VZeFdUYkFOR044VEFIY1BMYkJfMjVRTU9rX3NObklsSGt5Tk9sZWdsZ3FVUjE1VGZMMWFJakpPb0l5R2Y4RHF5Z3JzQQ?oc=5"
     },
     {
       "d": "30 nov",
@@ -56,14 +64,6 @@
       "t": "Crescimento da economia revisto em alta para 0,3% no terceiro trimestre face ao anterior",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVVNwTnF1V01VQ0tsTmNHVEZYZENVTUo5dS1BSHFKcnRod251NWl1a2lnYXFKbkQ3MVlUYVZoRk9DV1FubGQ3VktjTjJwMUVLdTJtMktxTjF3NDZad0VSV0ZRZVA2WFBHU1RDdUV2bXdMdXlmdzAta19JX0pJMU53Y2dwOE4xRGpsMWhSQmZPVW94YktxaHdGUjJyR2ZkdU9YczRzZGJaQkdpTDlfUDlIQmUzRzFwVHRyUkJZYm1Vcl9penB4cnBNUVZCdEVwZw?oc=5"
-    },
-    {
-      "d": "30 nov",
-      "s": "Pplware",
-      "c": "Mercado",
-      "t": "O que é o Artex? IA open-source acusada de ciberataques à CIA e à Microsoft",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWHh4bUZ0cF9ORGhhRDRKSWE3TC1hUy1ZMmRWRl80ODVqSVNhUUlsdk0wd1lMMThMMEhGT1RUMXBLSWh4TktHZk4wZUsxNWZ1cm5rT2JxSHNsM25LS3hGQWFPdm1Uc1Z1ejB4M2ZjZ1oxUEQ3azBUZHZ5ZUZmQUREaC10ME1hNzZEZVIyLWsweDZoaURHMFBzVjhmLVAyVzk4cjlEMldIY3J0NWJnX0FRdWJIcFRBX2VPdXRUZDZvWWdoMXY3dXN2RkJQTTBjeEJiQV9WblRVUzbSAd4BQVVfeXFMTkdnbGdiQ1Z2bGx3VGQtR21xekt4NzdZNGNoajR4d2pVSkY5S1NzRm1wR0tNa2Z1bGM3eGo1c1hObm1NR0FvUjJ1TjZmdHVTXzc3X3lFS0g0WFlGNUdRZXduT0tVcXZuNHlHQ1lRaEdaLUVaOEpnS2VuRGN0OWgwRWl5STVfNTVPaHF0NkV1c0VTbjVEZGptdTFRLUQ1bU1Na2VaM2UzM3NfVldySlZUZ3FyRy02a2pyMVdrMlUwMWczY3ZDblEtbnpSUjdBVkdBRW1lSUkyN2d1NXVmZElR?oc=5"
     }
   ],
   "stocks": [
@@ -71,22 +71,22 @@
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "up",
-      "x": "Variação de +6.47% na última sessão.",
-      "v": 6.47
+      "x": "Variação de +7.35% na última sessão.",
+      "v": 7.35
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "up",
-      "x": "Variação de +3.39% na última sessão.",
-      "v": 3.39
+      "x": "Variação de +3.43% na última sessão.",
+      "v": 3.43
     },
     {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "up",
-      "x": "Variação de +1.88% na última sessão.",
-      "v": 1.88
+      "x": "Variação de +1.82% na última sessão.",
+      "v": 1.82
     },
     {
       "k": "SAP.DE",
@@ -96,11 +96,25 @@
       "v": -1.68
     },
     {
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "up",
+      "x": "Variação de +1.37% na última sessão.",
+      "v": 1.37
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -1.27% na última sessão.",
+      "v": -1.27
+    },
+    {
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "dn",
-      "x": "Variação de -1.12% na última sessão.",
-      "v": -1.12
+      "x": "Variação de -1.15% na última sessão.",
+      "v": -1.15
     },
     {
       "k": "ALV.DE",
@@ -108,20 +122,6 @@
       "d": "up",
       "x": "Variação de +0.73% na última sessão.",
       "v": 0.73
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -0.72% na última sessão.",
-      "v": -0.72
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "up",
-      "x": "Variação de +0.61% na última sessão.",
-      "v": 0.61
     }
   ]
 }
