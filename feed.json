@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:06:53.786735+00:00",
+  "updated": "2026-11-30T20:42:13.538499+00:00",
   "news": [
     {
       "d": "30 nov",
@@ -11,14 +11,6 @@
     },
     {
       "d": "30 nov",
-      "s": "CNN Portugal",
-      "c": "Mercado",
-      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
-    },
-    {
-      "d": "30 nov",
       "s": "RTP",
       "c": "Mercado",
       "t": "Taxa de inflação diminuiu para 3,4% com descida dos combustíveis e hotéis",
@@ -27,11 +19,11 @@
     },
     {
       "d": "30 nov",
-      "s": "Expresso",
+      "s": "CNN Portugal",
       "c": "Mercado",
-      "t": "Controlo da Logoplaste muda de mãos: acionistas fundadores mantém-se e querem acompanhar crescimento",
+      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYjhjWFVUYnhBNjlwbGFfUGxxQkNWQUs0MzdYMXZtVDJUekdxUWJLU1l6dElRWmpEN0VseUxWZzhRRzlIMDNLRFZVYXNpZ0NIcVNGWTMwbnI2TTFLRWJ6M25sN1FvbFFmNFNuSlBrdXgyRFdyUzVERW1ueWhfTlZZVGppR3FQUFdkdlNvRHZUbDdwUzM5eDBzN0laYlljR1NEdmlvZVc1TmFEN01RQU5pTGp5Y0NCYVk5OFJSWS0tTl9ZYTJYWDNRVzlqOEF6MmFlbzlQSERlOGU1NlNRYzlrc2pR?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
     },
     {
       "d": "30 nov",
@@ -40,6 +32,14 @@
       "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
+    },
+    {
+      "d": "30 nov",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Controlo da Logoplaste muda de mãos: acionistas fundadores mantém-se e querem acompanhar crescimento",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYjhjWFVUYnhBNjlwbGFfUGxxQkNWQUs0MzdYMXZtVDJUekdxUWJLU1l6dElRWmpEN0VseUxWZzhRRzlIMDNLRFZVYXNpZ0NIcVNGWTMwbnI2TTFLRWJ6M25sN1FvbFFmNFNuSlBrdXgyRFdyUzVERW1ueWhfTlZZVGppR3FQUFdkdlNvRHZUbDdwUzM5eDBzN0laYlljR1NEdmlvZVc1TmFEN01RQU5pTGp5Y0NCYVk5OFJSWS0tTl9ZYTJYWDNRVzlqOEF6MmFlbzlQSERlOGU1NlNRYzlrc2pR?oc=5"
     },
     {
       "d": "30 nov",
@@ -61,9 +61,9 @@
       "d": "30 nov",
       "s": "Pplware",
       "c": "Mercado",
-      "t": "Euro 7 já está em vigor: o que muda nos carros novos e nem os elétricos escapam",
+      "t": "O que é o Artex? IA open-source acusada de ciberataques à CIA e à Microsoft",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXZfaFBUSnlKVEg4cHV2Mlc0RVdvcjdwbXctVjNOY0ZGVWYzcV9CdHFoSkdjZF9rc24xNFFfOUVFandyTm5reWo2dzBvMDFaTjVkRHhYcEczR3dhVnJlbklFQ21RcklrRHJXWUhoYUh6MWdWVzB0b1oyLUJVTmVpUUVYMnZVYWRVem9SdzJNenZFUFdPOGUxQzI1U0F5VWJkNmNZ0gGoAUFVX3lxTE5YWW1Hbi1KOW9KM0lMN0w2ZnBfLWEwOUxlYjFTeFp4ZFc3Sl9JSm8xOGpfTk5ZWEJ4WlVGVHc4TkMtem5haWRCM3pqbFZ1eDhSeXVMNXdVRThmMWdKc1JBRkVIWXp1Z3pXdWZkYWY1Z094TE01TjU1VHNiVWZ6dEZ5bFJobEZTcm5iTWIzbFZLRWMyX0RvVHE5TjhGNGFJU2xXN0NRc1BVeQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWHh4bUZ0cF9ORGhhRDRKSWE3TC1hUy1ZMmRWRl80ODVqSVNhUUlsdk0wd1lMMThMMEhGT1RUMXBLSWh4TktHZk4wZUsxNWZ1cm5rT2JxSHNsM25LS3hGQWFPdm1Uc1Z1ejB4M2ZjZ1oxUEQ3azBUZHZ5ZUZmQUREaC10ME1hNzZEZVIyLWsweDZoaURHMFBzVjhmLVAyVzk4cjlEMldIY3J0NWJnX0FRdWJIcFRBX2VPdXRUZDZvWWdoMXY3dXN2RkJQTTBjeEJiQV9WblRVUzbSAd4BQVVfeXFMTkdnbGdiQ1Z2bGx3VGQtR21xekt4NzdZNGNoajR4d2pVSkY5S1NzRm1wR0tNa2Z1bGM3eGo1c1hObm1NR0FvUjJ1TjZmdHVTXzc3X3lFS0g0WFlGNUdRZXduT0tVcXZuNHlHQ1lRaEdaLUVaOEpnS2VuRGN0OWgwRWl5STVfNTVPaHF0NkV1c0VTbjVEZGptdTFRLUQ1bU1Na2VaM2UzM3NfVldySlZUZ3FyRy02a2pyMVdrMlUwMWczY3ZDblEtbnpSUjdBVkdBRW1lSUkyN2d1NXVmZElR?oc=5"
     }
   ],
   "stocks": [
@@ -71,15 +71,22 @@
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "up",
-      "x": "Variação de +6.43% na última sessão.",
-      "v": 6.43
+      "x": "Variação de +6.47% na última sessão.",
+      "v": 6.47
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "up",
-      "x": "Variação de +2.98% na última sessão.",
-      "v": 2.98
+      "x": "Variação de +3.39% na última sessão.",
+      "v": 3.39
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +1.88% na última sessão.",
+      "v": 1.88
     },
     {
       "k": "SAP.DE",
@@ -89,25 +96,11 @@
       "v": -1.68
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +1.48% na última sessão.",
-      "v": 1.48
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -0.95% na última sessão.",
-      "v": -0.95
-    },
-    {
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "dn",
-      "x": "Variação de -0.85% na última sessão.",
-      "v": -0.85
+      "x": "Variação de -1.12% na última sessão.",
+      "v": -1.12
     },
     {
       "k": "ALV.DE",
@@ -115,6 +108,13 @@
       "d": "up",
       "x": "Variação de +0.73% na última sessão.",
       "v": 0.73
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.72% na última sessão.",
+      "v": -0.72
     },
     {
       "k": "META",
