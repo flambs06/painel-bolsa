@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:00:24.792630+00:00",
+  "updated": "2026-12-01T17:49:01.867447+00:00",
   "news": [
     {
       "d": "01 dec",
@@ -53,17 +53,17 @@
       "d": "01 dec",
       "s": "Público",
       "c": "Mercado",
-      "t": "Líderes da Anthropic e OpenAI voltam a propor desaceleração do desenvolvimento da IA",
+      "t": "Christine Lagarde a caminho da liderança do Fórum Económico Mundial",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21FVUlibGNmRlMyWjkwZjNmZzA0X2h5U2R0UTJkNzNUWW1KNEJfYmdNd1owbG9rbkJnZ0F5X1JNcWJBa2x2QUtlS2M0eTVEdHZjMlNyUXFGeGJWelVDMDZLcnYxOWNVVGJvRHpEMTI5OUVobU1HTTFVcmdTSDQxR3F2Mmt5M0s4YjV4ZmtNUHdWYlhEaVdZeWp6UEhEZFJpMHJxM0FBS195RGJKNk5vVl9rRmRTdlVHR1VVNV9Ed2hwS1NXNnc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS210QUNJWDNhYWx2RU5tVFQ5MVVYRmZrTWl3RjFUZTZxczVXY3p2OEhfSlppYzZnaDlkdXJEcXNhZFRld3V6VnpJRHMyRkozeFN3dlBINl9sSEdzbmpxVUtKd0RBTkJjWDd4N1VWc0RheXV0U3BBUGVLQWFtcHJQSWVObmhOcWpUQks1bTBkdnp0SHF2QUtlVjRJZEk0SFVnUVRBbVFXVThqMEZsZ3J2Qm41dlh3X2h3TEE?oc=5"
     },
     {
       "d": "01 dec",
-      "s": "Notícias ao Minuto",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
+      "t": "Mercedes paga até 420 mil euros para rescindir contratos. Ford reduz fábrica histórica na Alemanha",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdWl6X01rRzE0LXRIVUwtTENuYVhVR1JkZXVKYnkzX0J3TlRtSV9Ma18za1ltRVR3S2tRdDlrYmNhNDdFU1JKSjVjamR4aE0xS3pMQlhnaXV3TnNuUG1IU0lDRFhibXFiUlgyLTR1QVZaXzFpLTl0a0hPRDd1Wl9HQUIzSUY4U2haTXlUWngtRE1GUG5pQ0tDRVFYWUZTUHlzbkVwZjNrSmFEOFNtOVF3OEl6VlBhOWRWOEsyOGhicjZIaGlYSk9HbloxWnZKMkhrYjg2aG9JTjM0TkJqLXpkQ1l3dTZkcUZULUphcg?oc=5"
     }
   ],
   "stocks": [
@@ -71,57 +71,57 @@
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "up",
-      "x": "Variação de +4.50% na última sessão.",
-      "v": 4.5
+      "x": "Variação de +3.18% na última sessão.",
+      "v": 3.18
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +2.06% na última sessão.",
-      "v": 2.06
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de -2.02% na última sessão.",
-      "v": -2.02
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "up",
-      "x": "Variação de +1.46% na última sessão.",
-      "v": 1.46
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -1.37% na última sessão.",
-      "v": -1.37
+      "x": "Variação de +2.86% na última sessão.",
+      "v": 2.86
     },
     {
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "dn",
-      "x": "Variação de -1.15% na última sessão.",
-      "v": -1.15
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +1.07% na última sessão.",
-      "v": 1.07
+      "x": "Variação de -2.64% na última sessão.",
+      "v": -2.64
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "up",
-      "x": "Variação de +1.05% na última sessão.",
-      "v": 1.05
+      "x": "Variação de +2.37% na última sessão.",
+      "v": 2.37
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +2.23% na última sessão.",
+      "v": 2.23
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "up",
+      "x": "Variação de +1.68% na última sessão.",
+      "v": 1.68
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -1.34% na última sessão.",
+      "v": -1.34
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "dn",
+      "x": "Variação de -1.10% na última sessão.",
+      "v": -1.1
     }
   ]
 }
