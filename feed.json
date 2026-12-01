@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:02:54.512991+00:00",
+  "updated": "2026-12-01T15:00:24.792630+00:00",
   "news": [
     {
       "d": "01 dec",
@@ -11,14 +11,6 @@
     },
     {
       "d": "01 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
-    },
-    {
-      "d": "01 dec",
       "s": "Expresso",
       "c": "Mercado",
       "t": "Desconto na compra de nova televisão, frigorífico ou ar condicionado na entrega do velho só em 2027",
@@ -27,11 +19,19 @@
     },
     {
       "d": "01 dec",
-      "s": "CNN Portugal",
+      "s": "RTP",
       "c": "Mercado",
-      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
+      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Euribor a 12 meses já subiu 50%, mas o aumento da prestação da casa é menor",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnIzOFAtclpVNDBWM2t1cEpUWjZ5RFpKblVLbDNNdDIteTR3dWpETGFVQi1ZOFNaZVZrZHhfemxLRTJLcVo1WlJON2lmZmhOWWZ0dHZBNERLUkhDRzMzbVJ6S1cxdjRXalFUZHN4N0xzcnozUDM0OFJPNEZFUzZoVmtpSVU5NkM3S3JrNWI2X0w0NkdlMW03bi1kai16cXNpamg3WmVDYUhhQ28tbk1DUlByNFlHMFU?oc=5"
     },
     {
       "d": "01 dec",
@@ -51,70 +51,56 @@
     },
     {
       "d": "01 dec",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
-    },
-    {
-      "d": "01 dec",
       "s": "Público",
       "c": "Mercado",
       "t": "Líderes da Anthropic e OpenAI voltam a propor desaceleração do desenvolvimento da IA",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21FVUlibGNmRlMyWjkwZjNmZzA0X2h5U2R0UTJkNzNUWW1KNEJfYmdNd1owbG9rbkJnZ0F5X1JNcWJBa2x2QUtlS2M0eTVEdHZjMlNyUXFGeGJWelVDMDZLcnYxOWNVVGJvRHpEMTI5OUVobU1HTTFVcmdTSDQxR3F2Mmt5M0s4YjV4ZmtNUHdWYlhEaVdZeWp6UEhEZFJpMHJxM0FBS195RGJKNk5vVl9rRmRTdlVHR1VVNV9Ed2hwS1NXNnc?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Notícias ao Minuto",
+      "c": "Mercado",
+      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
     }
   ],
   "stocks": [
     {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
       "d": "up",
-      "x": "Variação de +7.35% na última sessão.",
-      "v": 7.35
+      "x": "Variação de +4.50% na última sessão.",
+      "v": 4.5
     },
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +3.43% na última sessão.",
-      "v": 3.43
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +2.12% na última sessão.",
-      "v": 2.12
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +1.82% na última sessão.",
-      "v": 1.82
+      "x": "Variação de +2.06% na última sessão.",
+      "v": 2.06
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -1.65% na última sessão.",
-      "v": -1.65
+      "x": "Variação de -2.02% na última sessão.",
+      "v": -2.02
     },
     {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
       "d": "up",
-      "x": "Variação de +1.37% na última sessão.",
-      "v": 1.37
+      "x": "Variação de +1.46% na última sessão.",
+      "v": 1.46
     },
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
       "d": "dn",
-      "x": "Variação de -1.27% na última sessão.",
-      "v": -1.27
+      "x": "Variação de -1.37% na última sessão.",
+      "v": -1.37
     },
     {
       "k": "MSFT",
@@ -122,6 +108,20 @@
       "d": "dn",
       "x": "Variação de -1.15% na última sessão.",
       "v": -1.15
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +1.07% na última sessão.",
+      "v": 1.07
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +1.05% na última sessão.",
+      "v": 1.05
     }
   ]
 }
