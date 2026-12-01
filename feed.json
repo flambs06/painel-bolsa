@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:51:26.654454+00:00",
+  "updated": "2026-12-01T21:52:27.460249+00:00",
   "news": [
     {
       "d": "01 dec",
@@ -8,6 +8,14 @@
       "t": "Sem bónus, rendimento anual dos reformados com pensões até 420 euros cai em 2027",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzd0X21DdlVRdlJYV3RRZUpJZUxXMjlreE5oQWU4MXpKTGJoaDFEWFc3MHF0SXF5MC1JUWF1NGpZWFhuUTM4YnNQc1pxaXcxb0FZLXRYSVhERzBoa2N0THBNNzRobHo3QlJHa0laNW1XVVdGS0pYTEIyNmUxWG8yZkd4Rk95QW9nSGoyNlBmc0dkTWphWERQZ3kxR2pFbUlWR1puR2JHdG9nWlVvMDM5Ulp5SGZ5X2ZxOUFTQ0p3Q3E?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
     },
     {
       "d": "01 dec",
@@ -24,14 +32,6 @@
       "t": "UE lança plataforma para habitação acessível e quer investir 100 mil milhões por ano",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVDB1TjBZdmdfUTN5R0dBSk1TYWZaLWs2N0tHTUFLeFBSVmVDUEtXT2daYmwwNjNJZVFIS1dkNVNGeGJEMXNWQWY2RHdva2lsRTd1cUExY1FFTEtrSHIzUml1WmR5MVVZSjlSNWpWUHl1aEJhVWNXMl9EaTFWcG4xenpFMTVvMXl0UlRCam53d3RDUVdIZHhDMzYyN00wQXdYblU5MWVHcEp6YTRhMEw0VDJYRm0tQnk2Q1RxTzJ0TUdqVlJ1eXAzNWJsSmRMelpJLU5RLXhjNFhuU0XSAdYBQVVfeXFMTkhGSVg5OXM5QUdjZnNHeC1VdF9nSGdFZ1VNT3NHWW9lX29IVDgtNWxMNVdBWjE0RC1pRW1aVDZXMjlsNWlFR3RVTDloT1FzTldTZGhHRjdmRGRNVURnSWp2RDJfaHFYbmN2RzNHMkdXcEFTREszMkdiVEFzSXFpQW1tZEZrN2hwSUtpandZal9odVdpZ1gyZmczdDhKT0hHZTlHNVhOSUxYdnF6Q1loUUZxQmRxQ2xwaWtZN1RfUVY5Y2t1anpiaGt4d183al9GVlhrU0VPQQ?oc=5"
-    },
-    {
-      "d": "01 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
     },
     {
       "d": "01 dec",
@@ -71,15 +71,29 @@
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "up",
-      "x": "Variação de +3.15% na última sessão.",
-      "v": 3.15
+      "x": "Variação de +2.70% na última sessão.",
+      "v": 2.7
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +2.59% na última sessão.",
+      "v": 2.59
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -2.41% na última sessão.",
+      "v": -2.41
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +2.80% na última sessão.",
-      "v": 2.8
+      "x": "Variação de +2.29% na última sessão.",
+      "v": 2.29
     },
     {
       "k": "SIE.DE",
@@ -89,25 +103,18 @@
       "v": 2.23
     },
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de -2.10% na última sessão.",
-      "v": -2.1
-    },
-    {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +2.04% na última sessão.",
-      "v": 2.04
-    },
-    {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "up",
-      "x": "Variação de +1.49% na última sessão.",
-      "v": 1.49
+      "x": "Variação de +1.63% na última sessão.",
+      "v": 1.63
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +1.45% na última sessão.",
+      "v": 1.45
     },
     {
       "k": "SAP.DE",
@@ -115,13 +122,6 @@
       "d": "dn",
       "x": "Variação de -1.34% na última sessão.",
       "v": -1.34
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -1.10% na última sessão.",
-      "v": -1.1
     }
   ]
 }
