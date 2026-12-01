@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:07:52.190203+00:00",
+  "updated": "2026-12-01T09:30:33.521700+00:00",
   "news": [
     {
       "d": "01 dec",
@@ -19,11 +19,27 @@
     },
     {
       "d": "01 dec",
+      "s": "CNN Portugal",
+      "c": "Mercado",
+      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
+    },
+    {
+      "d": "01 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "Ecco quer pagar mínimo legal e trabalhadores avançam com nova proposta",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXNySTRkcGpYWVBOeHY5NGZLREZOMmZEVkIzQVNiaUl5ek1fT2w5OTA5d182eVI5ZTVXeUJaTWNkWkdtU1ZhRXNJWUVzRDJtNU5Rc1p1dEszNWR5aHFtVkhTN2lUVGhEc3RSMEl2TVJxRENQLUN3VUtPaHlaclZpeElwUl9ZdXdickNnY19Ka0I0RFlJMjVtekEyQkN4c2ZLN1F0R2N3bERfWVNoY2c?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Trocar frigoríficos ou televisores usados passa a valer até 35 euros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNms4QjFSY2FmTFhlaTFFanN0WkMzcFo5ZVFLTGJVRk03eENwajFJakJPb2FPOUo4akJFQm5lM05jbFY3UTVZR0dBdDRaUHZIcWdwVjlrb2ZCblhUdU1uYWFGczhKS1VIU0lIY1M3ZXhyUm5VMGhoLTJySFptREpmbVFYVi01RExfM1UxVG1KSl9kQXpPN1BJS0F4Y3IxenFpWUFqdkU3XzdFVG16VnROOdIBoAFBVV95cUxQbUxDWTN1c252WU02dno0V0dNYklLdzRKSEo3T25MYXFCMTViNGlNN3F1NVNrcGFLbjdxTEdGU2d2RUx1ZG4wdHNqR1N3bVl0UGxHM2tCMV9KbGE3aUVJejRiYkU2anhRWUEweXlGbWVfNHVUNDBwMjdVVm9GbWNlUE8yNUFHVGFiOEZEcmdWclJtNzk0TVBJd3gycUNmSHh1?oc=5"
     },
     {
       "d": "01 dec",
@@ -35,22 +51,6 @@
     },
     {
       "d": "01 dec",
-      "s": "CNN Portugal",
-      "c": "Mercado",
-      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
-    },
-    {
-      "d": "01 dec",
-      "s": "Diário de Notícias",
-      "c": "Mercado",
-      "t": "BdP agrava exigências de capital para sete bancos considerados sistémicos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTdTZFRMb0hWLWJVM1FWVk5qbjh3TVl6QkZ1RERmVl81SUhfdHUxVVhvYTEtMmp4aVlNS2swN1FJeXBsbnJoeE00enZQeFVvYjJJdVlDbWg3RzZXYzViV1FpOWR0NF9Gdm5Gekd1N2RjYkdURHJjWlU3UXlJZmVNODNGbzdMN0ZPalB2SFRNcTRNR1BWRXBGWHpRb2lsZkk?oc=5"
-    },
-    {
-      "d": "01 dec",
       "s": "Notícias ao Minuto",
       "c": "Mercado",
       "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
@@ -59,11 +59,11 @@
     },
     {
       "d": "01 dec",
-      "s": "RTP",
+      "s": "Diário de Notícias",
       "c": "Mercado",
-      "t": "Taxa de inflação diminuiu para 3,4% com descida dos combustíveis e hotéis",
+      "t": "BdP agrava exigências de capital para sete bancos considerados sistémicos",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkdNUUF6NGZ1aHBVQ2luZVIxS3JueVVSRDBQdHFnZU9qYUVBQi1vZWQtT1hQN0s1dGNDNUc0eURNdGd5QlE0eXRSSTR2WWFBNVd0eTZiRk8xY1FzcWhQZldjTFQyVHQ2RVlZRlVaNnhWS2gzdnFJY3YwaUNUam9Pb3hJdm9wT3pOZWN6alJWTlBSREVFNXk1UDlqU0FZM0F0TElqelJaNm1hTW5SUUZLSTZySHY5T3Z3SWc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTdTZFRMb0hWLWJVM1FWVk5qbjh3TVl6QkZ1RERmVl81SUhfdHUxVVhvYTEtMmp4aVlNS2swN1FJeXBsbnJoeE00enZQeFVvYjJJdVlDbWg3RzZXYzViV1FpOWR0NF9Gdm5Gekd1N2RjYkdURHJjWlU3UXlJZmVNODNGbzdMN0ZPalB2SFRNcTRNR1BWRXBGWHpRb2lsZkk?oc=5"
     }
   ],
   "stocks": [
@@ -89,6 +89,20 @@
       "v": 1.82
     },
     {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +1.72% na última sessão.",
+      "v": 1.72
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -1.59% na última sessão.",
+      "v": -1.59
+    },
+    {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "up",
@@ -108,20 +122,6 @@
       "d": "dn",
       "x": "Variação de -1.15% na última sessão.",
       "v": -1.15
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "up",
-      "x": "Variação de +0.72% na última sessão.",
-      "v": 0.72
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
     }
   ]
 }
