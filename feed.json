@@ -1,6 +1,71 @@
 {
-  "updated": "2026-11-30T23:02:25.103902+00:00",
-  "news": [],
+  "updated": "2026-12-01T01:23:51.055107+00:00",
+  "news": [
+    {
+      "d": "01 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "'Secretas' alertam: ciberataques com IA são \"muito prováveis\" em Portugal nos próximos seis meses",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0p6VnFQY1JoMXNnNzBHWWFxT1MtYzZPQ2RFdUlrU3ZvQWtTYnZ1WFJZSE9PWjR1SWZEV0tjZ0syTlV5cnN5M0FCei0tbXVtcVdCVmNEZ2o4MmVkTURkZmx6WTNWUmhkYVJ4VVp4a2xWRXpXUkFJczM5ZzFVdjFZY2xaTm1ObEpWZEZWVmdKRmhHLUJYMFlLbmJCSUwxLVlpZzFYSVVWVGw1UnlPZnY4d1hScXYtRTlMa3hrZHJFV2VRQzBiMTFrOUVueHBueVZWeEFIdjJJaW5Idw?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Pensões até 1.111 euros aumentam 3,4% em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWNKMjcyd1pUaVFmQ2RDUTNGSlNnb3F5OTQxbGNFWTFIaW1LRUFpaG1BbWM2LURrX1F1QTcyNmZib0tQTTFKZF9oeEpaMnV2UlFwcl9DMXRvR3VnU2FmRDdvemxsRXRHX3dPRG1CbTg5bVMwcU9DU2RucnMtWjdHeDBoYkF1RVoyNkk4blNUVUJFUVNm?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Ecco quer pagar mínimo legal e trabalhadores avançam com nova proposta",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXNySTRkcGpYWVBOeHY5NGZLREZOMmZEVkIzQVNiaUl5ek1fT2w5OTA5d182eVI5ZTVXeUJaTWNkWkdtU1ZhRXNJWUVzRDJtNU5Rc1p1dEszNWR5aHFtVkhTN2lUVGhEc3RSMEl2TVJxRENQLUN3VUtPaHlaclZpeElwUl9ZdXdickNnY19Ka0I0RFlJMjVtekEyQkN4c2ZLN1F0R2N3bERfWVNoY2c?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "CNN Portugal",
+      "c": "Mercado",
+      "t": "Taxas Euribor continuam escalada e levam a novo aumento na prestação da casa em dezembro",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVEtkeE1xcW1mSlBqaDluS0p0WWFidGRLQjVZYkwwWXJXVTZqNmNpQU9QWm1SNWdtWThYSF82TzZWTlNMZDNoRXBwNVhOaW93VTk4bUxBNkhNU3c5NXpPMXFWWFh4MzM3Z0NIeXBXR3dTSDlRRzhkYW03dnZmUzcyaGZxNXRJd0tvZldhX0pmUzVlcnVqa0kxOXVIQUwtVFlGMFRSd1VrZGo3QTlxTnU0Mk92ZXY4ekJqeTVBTmc3QTJkenUxVTZubVl2OHJQclhfaGNUWVRjVmQ4ZjlXd2tGeUVHTElrMXBkWkVzcllScGtwT3p4WXdmSEstdExtUWY0NHdjaE83VW5XWngzZTVV?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Taxa de inflação diminuiu para 3,4% com descida dos combustíveis e hotéis",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkdNUUF6NGZ1aHBVQ2luZVIxS3JueVVSRDBQdHFnZU9qYUVBQi1vZWQtT1hQN0s1dGNDNUc0eURNdGd5QlE0eXRSSTR2WWFBNVd0eTZiRk8xY1FzcWhQZldjTFQyVHQ2RVlZRlVaNnhWS2gzdnFJY3YwaUNUam9Pb3hJdm9wT3pOZWN6alJWTlBSREVFNXk1UDlqU0FZM0F0TElqelJaNm1hTW5SUUZLSTZySHY5T3Z3SWc?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Notícias ao Minuto",
+      "c": "Mercado",
+      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Pplware",
+      "c": "Mercado",
+      "t": "Euro 7 já está em vigor: o que muda nos carros novos e nem os elétricos escapam",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXZfaFBUSnlKVEg4cHV2Mlc0RVdvcjdwbXctVjNOY0ZGVWYzcV9CdHFoSkdjZF9rc24xNFFfOUVFandyTm5reWo2dzBvMDFaTjVkRHhYcEczR3dhVnJlbklFQ21RcklrRHJXWUhoYUh6MWdWVzB0b1oyLUJVTmVpUUVYMnZVYWRVem9SdzJNenZFUFdPOGUxQzI1U0F5VWJkNmNZ0gGoAUFVX3lxTE5YWW1Hbi1KOW9KM0lMN0w2ZnBfLWEwOUxlYjFTeFp4ZFc3Sl9JSm8xOGpfTk5ZWEJ4WlVGVHc4TkMtem5haWRCM3pqbFZ1eDhSeXVMNXdVRThmMWdKc1JBRkVIWXp1Z3pXdWZkYWY1Z094TE01TjU1VHNiVWZ6dEZ5bFJobEZTcm5iTWIzbFZLRWMyX0RvVHE5TjhGNGFJU2xXN0NRc1BVeQ?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Antes dos efeitos positivos, a IA já está a mexer com a economia portuguesa",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDJkVUV5RlFvSGlmbFJ4b0k1aU1tZDdyM19McE81THV1RldKM3FDcTJkQ2gzYzRmNXVtR3pQOU5uM3hYSVNNOGp5aVNnQUpIaWp4SWdVVFhZcV91aFU3NTlCb0NsMHlkYjBjSUh4RTYwVS0yeHRRNmVVbEFxRWdqMkFfblllTnQ4UXltZmUwRkRJWklRbnV3Z29lNnRXa2M5VXp2NmxZakIwcGFT?oc=5"
+    }
+  ],
   "stocks": [
     {
       "k": "GOOGL",
@@ -8,13 +73,6 @@
       "d": "up",
       "x": "Variação de +7.35% na última sessão.",
       "v": 7.35
-    },
-    {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +3.43% na última sessão.",
-      "v": 3.43
     },
     {
       "k": "AMZN",
@@ -38,18 +96,25 @@
       "v": -1.27
     },
     {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +3.43% na última sessão.",
+      "v": 3.43
+    },
+    {
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "dn",
       "x": "Variação de -1.15% na última sessão.",
       "v": -1.15
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "up",
-      "x": "Variação de +0.72% na última sessão.",
-      "v": 0.72
     },
     {
       "k": "SAP.DE",
