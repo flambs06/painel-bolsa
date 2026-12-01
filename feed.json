@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-01T03:51:41.767510+00:00",
+  "updated": "2026-12-01T06:07:52.190203+00:00",
   "news": [
-    {
-      "d": "01 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "'Secretas' alertam: ciberataques com IA são \"muito prováveis\" em Portugal nos próximos seis meses",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0p6VnFQY1JoMXNnNzBHWWFxT1MtYzZPQ2RFdUlrU3ZvQWtTYnZ1WFJZSE9PWjR1SWZEV0tjZ0syTlV5cnN5M0FCei0tbXVtcVdCVmNEZ2o4MmVkTURkZmx6WTNWUmhkYVJ4VVp4a2xWRXpXUkFJczM5ZzFVdjFZY2xaTm1ObEpWZEZWVmdKRmhHLUJYMFlLbmJCSUwxLVlpZzFYSVVWVGw1UnlPZnY4d1hScXYtRTlMa3hrZHJFV2VRQzBiMTFrOUVueHBueVZWeEFIdjJJaW5Idw?oc=5"
-    },
     {
       "d": "01 dec",
       "s": "RTP",
       "c": "Mercado",
-      "t": "Pensões até 1.111 euros aumentam 3,4% em 2027",
+      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWNKMjcyd1pUaVFmQ2RDUTNGSlNnb3F5OTQxbGNFWTFIaW1LRUFpaG1BbWM2LURrX1F1QTcyNmZib0tQTTFKZF9oeEpaMnV2UlFwcl9DMXRvR3VnU2FmRDdvemxsRXRHX3dPRG1CbTg5bVMwcU9DU2RucnMtWjdHeDBoYkF1RVoyNkk4blNUVUJFUVNm?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Maioria das pensões aumenta 3,4% em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFhpUFlYRnhkUGpIOHJnd09nTDBMa0pjRDl5OU92SW5yMFB1RlcwVjFKWlJHakhWUGQ0d1NNakpVeGRhU2hPOG04UUFHUzVma0dwWG9FTXNEWVZkV0xMbnNydnI3NE0zOWwzN2N5cGZmb1dDc08xejluLThWYnpmZ1ljdHZLQXNrVHRKRDdGNnB4cFJQ?oc=5"
     },
     {
       "d": "01 dec",
@@ -43,19 +43,19 @@
     },
     {
       "d": "01 dec",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
-    },
-    {
-      "d": "01 dec",
       "s": "Diário de Notícias",
       "c": "Mercado",
       "t": "BdP agrava exigências de capital para sete bancos considerados sistémicos",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTdTZFRMb0hWLWJVM1FWVk5qbjh3TVl6QkZ1RERmVl81SUhfdHUxVVhvYTEtMmp4aVlNS2swN1FJeXBsbnJoeE00enZQeFVvYjJJdVlDbWg3RzZXYzViV1FpOWR0NF9Gdm5Gekd1N2RjYkdURHJjWlU3UXlJZmVNODNGbzdMN0ZPalB2SFRNcTRNR1BWRXBGWHpRb2lsZkk?oc=5"
+    },
+    {
+      "d": "01 dec",
+      "s": "Notícias ao Minuto",
+      "c": "Mercado",
+      "t": "IRS: Senhorios com contratos anteriores a setembro já podem pedir isenção",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NjYUEtSnBlbF9NRXpsTktzM3ZNazc2UWZsX0JILWhic1AwcTVCR1FTOVhad213LVA3SGZQX1o5M3pqUzl0TnRYVGJlMWUyQXAzd2FtREx5d1k1S1dhV09oVko4SFdRX21yaU9xZWNZVkU5YVdILVZFN3pqb3UxODkxWktFQ1l0Q2tmejFQc0FyRVBlcDRDNzdiYWdiRW85aW83RGlGRVN0ejFzUmpMX0w0Ulk4LXJ3S2NKMldNdw?oc=5"
     },
     {
       "d": "01 dec",
