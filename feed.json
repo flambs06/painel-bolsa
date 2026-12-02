@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:59:23.569843+00:00",
+  "updated": "2026-12-02T15:17:45.659820+00:00",
   "news": [
     {
       "d": "02 dec",
@@ -19,6 +19,14 @@
     },
     {
       "d": "02 dec",
+      "s": "ECO",
+      "c": "Mercado",
+      "t": "Juros dos depósitos sobem para 2%, o valor mais alto em dois anos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFZpcTc4YWgtUndsZGdWclZhSFBSUnljQWRqNFJ4NzZMNmFWVEx0VVBoMXJEdkxyNU13T0Z0b25KRXpwZUhZOWhsejVGNV9heVN6SmJlZ2JGUFVubFN3cTBwbnJGRTdZUWllOExhcmszRDlyWk5PTkNsaXBLeElYMFl0aTZKalRDUGZPTUVucjY3R2RVY013VG1LNA?oc=5"
+    },
+    {
+      "d": "02 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "Trabalhadores da Ecco protestam à porta da fábrica contra indemnizações",
@@ -35,93 +43,85 @@
     },
     {
       "d": "02 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWFGNmtBMEZ5bktJQVg1N3V0YXJybDI3c284SWQ0MEcxVGlBTlpGY09SeGxIa3A1NUdrc04tNFRLa01wVGhvbDk3akZHU09VdkVPenhIQmY0MnJMOVhxc3daUmdDY1Z6NzRtT09Ic2tlYUN3MnFuX3Q4RFF2TXFQZ0hmODYzSGZveTNaUnE2cThsVVZnbVQzcklxZHZ0dmo0YnQyN05zQ0lmTTlXc3NUWWtjN1JJQzZJT0E?oc=5"
-    },
-    {
-      "d": "02 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "UE lança plataforma para habitação acessível e quer investir 100 mil milhões por ano",
+      "t": "Dívida pública desce pelo quarto mês consecutivo",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVDB1TjBZdmdfUTN5R0dBSk1TYWZaLWs2N0tHTUFLeFBSVmVDUEtXT2daYmwwNjNJZVFIS1dkNVNGeGJEMXNWQWY2RHdva2lsRTd1cUExY1FFTEtrSHIzUml1WmR5MVVZSjlSNWpWUHl1aEJhVWNXMl9EaTFWcG4xenpFMTVvMXl0UlRCam53d3RDUVdIZHhDMzYyN00wQXdYblU5MWVHcEp6YTRhMEw0VDJYRm0tQnk2Q1RxTzJ0TUdqVlJ1eXAzNWJsSmRMelpJLU5RLXhjNFhuU0XSAdYBQVVfeXFMTkhGSVg5OXM5QUdjZnNHeC1VdF9nSGdFZ1VNT3NHWW9lX29IVDgtNWxMNVdBWjE0RC1pRW1aVDZXMjlsNWlFR3RVTDloT1FzTldTZGhHRjdmRGRNVURnSWp2RDJfaHFYbmN2RzNHMkdXcEFTREszMkdiVEFzSXFpQW1tZEZrN2hwSUtpandZal9odVdpZ1gyZmczdDhKT0hHZTlHNVhOSUxYdnF6Q1loUUZxQmRxQ2xwaWtZN1RfUVY5Y2t1anpiaGt4d183al9GVlhrU0VPQQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjZpUldJdFVtMFRrNllXU054MTAxVkVkaEY0NEF6ZUFsSXZZb0R3dzhvNm83cXVveXRtUmdYcnFlUkNVcEEyN3hadXBqOWFjaFc0djFXS1lIVlFPdk5ZTF9ZbmhMbnhmaklGd1Q4T0JwZkh2QUZmMlNUU0NvaWJ4cmN2S0Y2Wk5nSmo4aE5VekZBUlNIcktmYkhPcktqRkxEUUVRbFlLNG11dU50WGZrbDRMUk50UdIBsAFBVV95cUxQUzF6TldpcFdUNXY0LWhmZ3lkU0FxM1A3VHpxMnZ2SjB0alI2SFBZdDgtNVBiSEttZHZ0cDFVdzVId3FvSUNvQ05SQmZhRGVZVkVUSFlTRGFFeWpVaGM3d1E4Mi1lWjlzS1ZiZ1p6My0wTXhFSkJPajZ6eFNFc1NwNGwzU0FVZUItUE9NSnFmS0lVVU5uTHRZUkdhdXQzNUsxTF9lM0FvRk1waUJib0lNSw?oc=5"
     },
     {
       "d": "02 dec",
-      "s": "Expresso",
+      "s": "Público",
       "c": "Mercado",
-      "t": "Desconto na compra de nova televisão, frigorífico ou ar condicionado na entrega do velho só em 2027",
+      "t": "SIS alerta para ciberataques automatizados por IA em Portugal | Cibersegurança",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ1MzTXVOYVYwNzFCa2NHTFVnYjc5QVFhM0Y1YkNSd3MzY1FIR05keDB6MkFydUxid0FMLUluVnBfWlZXMTlPMUJONUNlb3A4Nk1YbXhfMUNwaHpybmNvd0ZPbU1kenFiYlp3MFVrSHZXdUM1WURlUVdTMWpLd3cwQmRvRUp1cDd1ZkNOZ1VzWjUyUnh0YV9JN01hT0N4djctNXZGOHVFb043R3otcnA4X1VNbV9lRWNpMGIzbUFXTjcxcFMzd1NNOFlIRG4yTnlFN1dKRnZCbS1HckI5ZlBwcTZ3?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLThFTDA3OU9YV3pES3FnNG9jTVl4R3d6a0FTSTNsbjY3Y0ViZDJZd2EtbXVrRFZjRlVPQkcyM3AwMFdSQUdzSzV0WjdjU2VzQ04zN29hWGZtbEhrYXNnM1lsSnltZ0Q2MWUzdzVzZzRfbXVvcExlYXNfY3VUZkZGZ0NRQXh4QjlBbmQyR0dKOE9zbmJPcTVERmxmNkpiNHdOdS1oa0hJYmg?oc=5"
     },
     {
       "d": "02 dec",
-      "s": "Jornal de Negócios",
+      "s": "Jornal de Notícias",
       "c": "Mercado",
-      "t": "Arranca construção de polo industrial e logístico de 300 milhões em Benavente",
+      "t": "Governo cede edifícios para construir casas, mas carrega câmaras com burocracia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2pKdnJDeGJOVmRkdFlUQXlZQzhrVFNJRG5fRUIyVGduYVF0WWdMdE5VTTR2YlF3aHF5MEdUZ2pUdVhsdUJqYXNPaEpMcndwQ1BVeExISnVreUhpejNUbjMzdzNKQXFTenE5dnNnVUM3R2dYdk04ZUZ5cUNxOGlEUHZWbXBjdF9SNEJTQXZpY2hzaFFSSGlNa0ktSURGQkdYTk92cUplQUxOZ2diTklQcG12ZjRBWXJlVmtBVFVOc1k3dV9o0gG_AUFVX3lxTE5Hb2t3R2JUbnpzS0VmNDMwd0JBRlRFQmNzNXJwNlVsM28tbzRoMkF3RGJSYkZHUXV1VE9HYURDQkR2RzZTekVvRGxYWDg1V3ZkbkhaN1o3UHA0aUR1ZHF0UEZQblFnNk1XVElVNTh4N0pMNXRXMTladGYtRm9GUTFUYk5aSFl1eU9ZV1Riem80ekZwOGNHWFBvM3FZdGltNVZLUHVaMHdycmMtYm9mOXc2S1FkdlZVUXBGdlRld29j?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0hReVFrQThMaThGYTFDMkpiMWhGQkxYWjFYMnhzc1FTNTM3MS1WZ19VVTY2VkVhRkFQd0ZBRURLY1Zlc196T2R4bVZqZEJYTGh3RGtlWHgxbmlyT2FqS0NyMVZ2NEFYWWx6RUJxbFBXbmM3bUJ4WXlpbTc5SDhmWlU1dF9UeUY4TEZieVpYeS1hMXJVOTFSYWxVR2MyZ1h2LTlOaXNEZGN3RHRScnJDY1hKTzNEWmxBVjFNbVRn?oc=5"
     }
   ],
   "stocks": [
     {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
-      "d": "up",
-      "x": "Variação de +2.70% na última sessão.",
-      "v": 2.7
-    },
-    {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +2.59% na última sessão.",
-      "v": 2.59
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
       "d": "dn",
-      "x": "Variação de -2.41% na última sessão.",
-      "v": -2.41
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "up",
-      "x": "Variação de +2.29% na última sessão.",
-      "v": 2.29
+      "x": "Variação de -3.88% na última sessão.",
+      "v": -3.88
     },
     {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
-      "d": "up",
-      "x": "Variação de +1.63% na última sessão.",
-      "v": 1.63
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +1.45% na última sessão.",
-      "v": 1.45
+      "d": "dn",
+      "x": "Variação de -2.67% na última sessão.",
+      "v": -2.67
     },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
       "d": "dn",
-      "x": "Variação de -1.32% na última sessão.",
-      "v": -1.32
+      "x": "Variação de -1.85% na última sessão.",
+      "v": -1.85
     },
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
+      "d": "up",
+      "x": "Variação de +1.27% na última sessão.",
+      "v": 1.27
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +1.01% na última sessão.",
+      "v": 1.01
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
       "d": "dn",
       "x": "Variação de -0.79% na última sessão.",
       "v": -0.79
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -0.57% na última sessão.",
+      "v": -0.57
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +0.55% na última sessão.",
+      "v": 0.55
     }
   ]
 }
