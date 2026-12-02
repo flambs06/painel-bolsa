@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-02T19:50:04.821493+00:00",
+  "updated": "2026-12-02T21:53:37.906420+00:00",
   "news": [
-    {
-      "d": "02 dec",
-      "s": "Contas Poupança",
-      "c": "Mercado",
-      "t": "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczRjOGFES2FrRmJCMmVyeXEybnk2V21XdS1scTZjZ1VUVWgzRy1zQkJSQlBNSE01S3JGbVFOb1EtdWZCNl81MVNDcFRNMGdrbVFCVFQwcFF1bXdieTJkZGlmVHM0cWJHNDhtYWRmSFl0eDhsazFBbEVPUmtsLWVYNnBEeFZaVlBINEg1RVd4Z3NaOHZsMmdpU2RMOHJQMXRjY3g0X211OXdwQ3p6M0g5cFBHVmI3d1hMb29oOHRWMWRsSXNSWmV2azFERjdsV3dIQ2p5UG1TalhwbWUzZmcwT3d6eHY?oc=5"
-    },
     {
       "d": "02 dec",
       "s": "ECO",
@@ -16,6 +8,14 @@
       "t": "Ryanair “não pretende restabelecer os voos com os Açores”",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFhZaTV3TmI0cFR0VzlyTmRDdmY4UENUdGYxSHhZZUY1WUVLUExpaHY0SmJQOEw4RGJYUFQ4VUR2WWhMMkRtcTFNOVZOSjh6eEg4ZTFGdXB6WEhBN0hXRUxiV193SjFqa2JQR0JHakRWR2M0Tm5LRlNxMlBzRHhoaXVjTWRwMUR5dGRGdGcwT3o?oc=5"
+    },
+    {
+      "d": "02 dec",
+      "s": "Contas Poupança",
+      "c": "Mercado",
+      "t": "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczRjOGFES2FrRmJCMmVyeXEybnk2V21XdS1scTZjZ1VUVWgzRy1zQkJSQlBNSE01S3JGbVFOb1EtdWZCNl81MVNDcFRNMGdrbVFCVFQwcFF1bXdieTJkZGlmVHM0cWJHNDhtYWRmSFl0eDhsazFBbEVPUmtsLWVYNnBEeFZaVlBINEg1RVd4Z3NaOHZsMmdpU2RMOHJQMXRjY3g0X211OXdwQ3p6M0g5cFBHVmI3d1hMb29oOHRWMWRsSXNSWmV2azFERjdsV3dIQ2p5UG1TalhwbWUzZmcwT3d6eHY?oc=5"
     },
     {
       "d": "02 dec",
@@ -43,14 +43,6 @@
     },
     {
       "d": "02 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Há 36 empresas do Estado em falência técnica. Prejuízos sobem para 1,4 mil milhões em 2025",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY29IVEVvdktGMm53QUxra3BYV3h1NS1Md0FMb2xOZFAxbjlEQ3hnR2hMY3l3cDhGNndYRmdseDFWdEt3dDJFbFdLSmVnbGVibzl4MS1FSy1CUEl5WkdJNVVURVpuNmJkSGFPOUt3VFlDa19LbGo5emRick5lTy1YM2prTlF0UHh0YU5ucXctZVhuUjhmYU5iLUZYNHlFaW0wZEZ5LW1NN0R3aFlnSDkzWkloOHJyUmtWWk9nWQ?oc=5"
-    },
-    {
-      "d": "02 dec",
       "s": "Público",
       "c": "Mercado",
       "t": "Sem bónus, rendimento anual dos reformados com pensões até 420 euros cai em 2027",
@@ -59,14 +51,29 @@
     },
     {
       "d": "02 dec",
-      "s": "SIC Notícias",
+      "s": "ECO",
       "c": "Mercado",
-      "t": "Secretas alertam para vaga de ciberataques em Portugal com recurso a IA",
+      "t": "Há 36 empresas do Estado em falência técnica. Prejuízos sobem para 1,4 mil milhões em 2025",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdFNBNjU0eWRSSDMtN2NkdUdRRDQ5eEFqLUJDdTlBNkM0dUl0ZF8wTEU4SzJSZW1wa0xnWDV3UzdnM1UycFg0RkZJcV9rM2cwRllyZWtCdEV6WGljcHVfd01pdlBkUzNSY3RGbDBzUXhxT3pkQ0hwZjVZYThWbXJPLXVrSm9wbng4eklmTUJoM2lfNUNWbHVEMDJFVlNfc3JPLTZDQlBHb3pmbDJpVHFmVlpGMXU5MTJSV0VZeFdUYkFOR044VEFIY1BMYkJfMjVRTU9rX3NObklsSGt5Tk9sZWdsZ3FVUjE1VGZMMWFJakpPb0l5R2Y4RHF5Z3JzQQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY29IVEVvdktGMm53QUxra3BYV3h1NS1Md0FMb2xOZFAxbjlEQ3hnR2hMY3l3cDhGNndYRmdseDFWdEt3dDJFbFdLSmVnbGVibzl4MS1FSy1CUEl5WkdJNVVURVpuNmJkSGFPOUt3VFlDa19LbGo5emRick5lTy1YM2prTlF0UHh0YU5ucXctZVhuUjhmYU5iLUZYNHlFaW0wZEZ5LW1NN0R3aFlnSDkzWkloOHJyUmtWWk9nWQ?oc=5"
+    },
+    {
+      "d": "02 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "BCP conclui recompra de ações com 2,49% do capital. Gastou 407 milhões",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQlhUeEJ2TGExdFBHN3RUNzktbGhKVy1ELVdMbkdILVItODdmWndvUEpEdnEtMEJwM2lROFJLeU5sTkh3MktxUkE0bjQ5RjAxRnF2cFltTjR4d2FJd3NKeHB2V3l3Nm04OEFhVWZhcDlDejNCNkREZ0h1MmNjTjY3ZjJpRVRSM2kwSGtfZzlMdGJ3ZURvYmhvQ1VYZEtVVmFtT3NSVGJfSFhhNHJ2S0ZRV2t1a2pjU3JkN2w4cUhYRVFtZ0xhZjBrOTlfX2hXYnc?oc=5"
     }
   ],
   "stocks": [
+    {
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "dn",
+      "x": "Variação de -3.16% na última sessão.",
+      "v": -3.16
+    },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
@@ -75,18 +82,11 @@
       "v": -2.85
     },
     {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
-      "d": "dn",
-      "x": "Variação de -2.51% na última sessão.",
-      "v": -2.51
-    },
-    {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de -2.43% na última sessão.",
-      "v": -2.43
+      "x": "Variação de -2.78% na última sessão.",
+      "v": -2.78
     },
     {
       "k": "ALV.DE",
@@ -103,13 +103,6 @@
       "v": 0.93
     },
     {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "dn",
-      "x": "Variação de -0.88% na última sessão.",
-      "v": -0.88
-    },
-    {
       "k": "BMW.DE",
       "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "dn",
@@ -117,11 +110,18 @@
       "v": -0.65
     },
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +0.55% na última sessão.",
-      "v": 0.55
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -0.37% na última sessão.",
+      "v": -0.37
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.26% na última sessão.",
+      "v": -0.26
     }
   ]
 }
