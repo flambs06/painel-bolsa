@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02T15:17:45.659820+00:00",
+  "updated": "2026-12-02T17:49:00.280818+00:00",
   "news": [
     {
       "d": "02 dec",
-      "s": "RTP",
+      "s": "Contas Poupança",
       "c": "Mercado",
-      "t": "Ícone do capitalismo moderno. Morreu o magnata e filantropo norte-americano Warren Buffett",
+      "t": "Warren Buffett morreu aos 96 anos: as 7 lições de dinheiro que deixou e que pode aplicar já",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjZvMWJKYmhjQ1U2eVpkS1ZNVEowZFpGNDItOU5NMUF1ZV81ejJvMmUwVHUteUJWOXZIV2daSjZ4d1lCZW1ralBZOUhKZXlzUmN3TWN0REhtYzJhaWExZk1MSzJyOXRSNS04UTBTSkpVOHQ0ekQxOWthZ0FwWUZBc0JISEQxbl81cEx2N0U2dkEtQWNtcnRfVDB6dlluekRqNndmbDJPb1FQYk9lY25GTzNiUUItWldSUS0yYUVwSEdLSFI5ZnJOamUzZnk?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczRjOGFES2FrRmJCMmVyeXEybnk2V21XdS1scTZjZ1VUVWgzRy1zQkJSQlBNSE01S3JGbVFOb1EtdWZCNl81MVNDcFRNMGdrbVFCVFQwcFF1bXdieTJkZGlmVHM0cWJHNDhtYWRmSFl0eDhsazFBbEVPUmtsLWVYNnBEeFZaVlBINEg1RVd4Z3NaOHZsMmdpU2RMOHJQMXRjY3g0X211OXdwQ3p6M0g5cFBHVmI3d1hMb29oOHRWMWRsSXNSWmV2azFERjdsV3dIQ2p5UG1TalhwbWUzZmcwT3d6eHY?oc=5"
     },
     {
       "d": "02 dec",
@@ -51,11 +51,11 @@
     },
     {
       "d": "02 dec",
-      "s": "Público",
+      "s": "SIC Notícias",
       "c": "Mercado",
-      "t": "SIS alerta para ciberataques automatizados por IA em Portugal | Cibersegurança",
+      "t": "Secretas alertam para vaga de ciberataques em Portugal com recurso a IA",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLThFTDA3OU9YV3pES3FnNG9jTVl4R3d6a0FTSTNsbjY3Y0ViZDJZd2EtbXVrRFZjRlVPQkcyM3AwMFdSQUdzSzV0WjdjU2VzQ04zN29hWGZtbEhrYXNnM1lsSnltZ0Q2MWUzdzVzZzRfbXVvcExlYXNfY3VUZkZGZ0NRQXh4QjlBbmQyR0dKOE9zbmJPcTVERmxmNkpiNHdOdS1oa0hJYmg?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdFNBNjU0eWRSSDMtN2NkdUdRRDQ5eEFqLUJDdTlBNkM0dUl0ZF8wTEU4SzJSZW1wa0xnWDV3UzdnM1UycFg0RkZJcV9rM2cwRllyZWtCdEV6WGljcHVfd01pdlBkUzNSY3RGbDBzUXhxT3pkQ0hwZjVZYThWbXJPLXVrSm9wbng4eklmTUJoM2lfNUNWbHVEMDJFVlNfc3JPLTZDQlBHb3pmbDJpVHFmVlpGMXU5MTJSV0VZeFdUYkFOR044VEFIY1BMYkJfMjVRTU9rX3NObklsSGt5Tk9sZWdsZ3FVUjE1VGZMMWFJakpPb0l5R2Y4RHF5Z3JzQQ?oc=5"
     },
     {
       "d": "02 dec",
@@ -71,57 +71,57 @@
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de -3.88% na última sessão.",
-      "v": -3.88
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de -2.67% na última sessão.",
-      "v": -2.67
+      "x": "Variação de -2.85% na última sessão.",
+      "v": -2.85
     },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
       "d": "dn",
-      "x": "Variação de -1.85% na última sessão.",
-      "v": -1.85
+      "x": "Variação de -2.85% na última sessão.",
+      "v": -2.85
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -2.11% na última sessão.",
+      "v": -2.11
     },
     {
       "k": "ALV.DE",
       "n": "Allianz SE                    v",
       "d": "up",
-      "x": "Variação de +1.27% na última sessão.",
-      "v": 1.27
+      "x": "Variação de +0.95% na última sessão.",
+      "v": 0.95
     },
     {
       "k": "SIE.DE",
       "n": "SIEMENS AG                    N",
       "d": "up",
-      "x": "Variação de +1.01% na última sessão.",
-      "v": 1.01
+      "x": "Variação de +0.93% na última sessão.",
+      "v": 0.93
     },
     {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "dn",
-      "x": "Variação de -0.79% na última sessão.",
-      "v": -0.79
+      "x": "Variação de -0.65% na última sessão.",
+      "v": -0.65
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -0.57% na última sessão.",
-      "v": -0.57
+      "x": "Variação de -0.37% na última sessão.",
+      "v": -0.37
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +0.55% na última sessão.",
-      "v": 0.55
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.26% na última sessão.",
+      "v": -0.26
     }
   ]
 }
