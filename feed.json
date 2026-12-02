@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-02T10:25:56.380378+00:00",
+  "updated": "2026-12-02T12:59:23.569843+00:00",
   "news": [
+    {
+      "d": "02 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Ícone do capitalismo moderno. Morreu o magnata e filantropo norte-americano Warren Buffett",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjZvMWJKYmhjQ1U2eVpkS1ZNVEowZFpGNDItOU5NMUF1ZV81ejJvMmUwVHUteUJWOXZIV2daSjZ4d1lCZW1ralBZOUhKZXlzUmN3TWN0REhtYzJhaWExZk1MSzJyOXRSNS04UTBTSkpVOHQ0ekQxOWthZ0FwWUZBc0JISEQxbl81cEx2N0U2dkEtQWNtcnRfVDB6dlluekRqNndmbDJPb1FQYk9lY25GTzNiUUItWldSUS0yYUVwSEdLSFI5ZnJOamUzZnk?oc=5"
+    },
     {
       "d": "02 dec",
       "s": "Euronews.com",
@@ -11,11 +19,11 @@
     },
     {
       "d": "02 dec",
-      "s": "Expresso",
+      "s": "Jornal de Notícias",
       "c": "Mercado",
-      "t": "Morreu Warren Buffett, o \"maior investidor de todos os tempos\"",
+      "t": "Trabalhadores da Ecco protestam à porta da fábrica contra indemnizações",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbEJzMzJCTGRZMXRKTl9xTDU4eEpVSUkwYU9JRGdZZjg4bS14LTdIUHA4UzUzSXduUkRiZ0hIUlUxQXEyQXkxblNzUHNLemowY2l6TllmdTNHbTMybjlVZ3RLaThlWWNoa3g3NWc3R1RUbGdlM3JwOUxsVUlyd25wVC1yVVNhUV9TRjQwNmNLZEk4ay1iVHZnS2dQOHJRQWF6M3E3cWJFcHpsclVYeFBpV0szdWJTMmduaUh2emkxMzVxY296cHFTMA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFlFVzVxc245N1d3S3JuUTZNM3JiZDViRkszSjQ3OTRwc3YzN2hkY3hTNmU2dUhCczJ1NzFtZENIMG9qZWd1STBoMUFNakdjVWtwNjExY2ZIZkhaSDlpQTZ4WEVkWFg0QXpId21CbDVueC1nTjBXY3Q1V19PNTNZUVJ1Q1E4YkV1U1ZRNW5fWVlPMDh3eXY4WEp4Sk83b0xYTW5DQ0VfNkpfWEJRcUNZ0gGkAUFVX3lxTE44ajg5MmM4aHFKT0IyYjlJUTVyM3VMNEhRMUp3VVhQM3VaUFkyX3hpc2h0c2ctcGxNRDladEY5MWFWaFRkSTR2VzA2RHBzQW5leVFtdDJJbjdlSHZZSllYaTFRQkwxMjh3RHIwMVFtZGxUclBJOGROR3ByRnFIQ1BYRl9SUEdhMFVSUm1Hd01IUTQ3WjBpRjJtcjc3THdrbmRnYW9L?oc=5"
     },
     {
       "d": "02 dec",
@@ -35,35 +43,27 @@
     },
     {
       "d": "02 dec",
-      "s": "Contas Poupança",
-      "c": "Mercado",
-      "t": "Entregue o frigorífico ou a TV antiga e tenha até 35 euros de desconto no novo",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGQ3LWhjSWdEUld5VGJXaWNFSlBCa1VhNWx4WUgzN1habmYxMlpRUk9mYTJ1VUppaTVab2V1WUI4TGNIVUZfYnRpWnBFdjBXZjE3SGRvQ1V3ZjAtdEtYTkNuZDN6X0p0cUhob0xZUWo2R1BNZV9KZm0wbXZzbXhZNFZpOUNNYXl2ZThmTk0zUXhhYnpBQTdXeVIyU3V3OGgtMkx2ZXNJbDJ6UGtWLTNZWUhTOWxmWG02RVJFdFRJX1R1a0c2Vnc2ZGhlS05fVzMxUnFWMENvd2dhaXFH?oc=5"
-    },
-    {
-      "d": "02 dec",
-      "s": "SAPO",
-      "c": "Mercado",
-      "t": "Pilotos da Portugália defendem compra de 100% da TAP pela Lufthansa: \"Companhia está presa ao passado\"",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWFFzYUh3dTZyeTVEUnRQd04xOEtXQ3lheC00WUtOUlNhVG9aXzdSWDMzX2c2d1BpU3d6eG00MmV1NUoxSUkwcm8xUkpIeUQxTXVZdi16b0lyVzNYZFBaQ0RiTHNucW1Dd3RhOEo0N2NXTThPLTRySFdwdzE0VlNtd3ZpVHVEOXpNQXppS1NvMTY1aFNlSVlnUEdPcXRlejJ2N1dFaFVIS3pscHdnTWpkRkMtTDhuMGIwU3JxeHpJQmVvT2h2Qkc1NHJNbUZpd3JidzJCWk1oMkdJQjFpSy1B?oc=5"
-    },
-    {
-      "d": "02 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Líderes da Anthropic e OpenAI voltam a propor desaceleração do desenvolvimento da IA",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd21FVUlibGNmRlMyWjkwZjNmZzA0X2h5U2R0UTJkNzNUWW1KNEJfYmdNd1owbG9rbkJnZ0F5X1JNcWJBa2x2QUtlS2M0eTVEdHZjMlNyUXFGeGJWelVDMDZLcnYxOWNVVGJvRHpEMTI5OUVobU1HTTFVcmdTSDQxR3F2Mmt5M0s4YjV4ZmtNUHdWYlhEaVdZeWp6UEhEZFJpMHJxM0FBS195RGJKNk5vVl9rRmRTdlVHR1VVNV9Ed2hwS1NXNnc?oc=5"
-    },
-    {
-      "d": "02 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "UE lança plataforma para habitação acessível e quer investir 100 mil milhões por ano",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVDB1TjBZdmdfUTN5R0dBSk1TYWZaLWs2N0tHTUFLeFBSVmVDUEtXT2daYmwwNjNJZVFIS1dkNVNGeGJEMXNWQWY2RHdva2lsRTd1cUExY1FFTEtrSHIzUml1WmR5MVVZSjlSNWpWUHl1aEJhVWNXMl9EaTFWcG4xenpFMTVvMXl0UlRCam53d3RDUVdIZHhDMzYyN00wQXdYblU5MWVHcEp6YTRhMEw0VDJYRm0tQnk2Q1RxTzJ0TUdqVlJ1eXAzNWJsSmRMelpJLU5RLXhjNFhuU0XSAdYBQVVfeXFMTkhGSVg5OXM5QUdjZnNHeC1VdF9nSGdFZ1VNT3NHWW9lX29IVDgtNWxMNVdBWjE0RC1pRW1aVDZXMjlsNWlFR3RVTDloT1FzTldTZGhHRjdmRGRNVURnSWp2RDJfaHFYbmN2RzNHMkdXcEFTREszMkdiVEFzSXFpQW1tZEZrN2hwSUtpandZal9odVdpZ1gyZmczdDhKT0hHZTlHNVhOSUxYdnF6Q1loUUZxQmRxQ2xwaWtZN1RfUVY5Y2t1anpiaGt4d183al9GVlhrU0VPQQ?oc=5"
+    },
+    {
+      "d": "02 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Desconto na compra de nova televisão, frigorífico ou ar condicionado na entrega do velho só em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ1MzTXVOYVYwNzFCa2NHTFVnYjc5QVFhM0Y1YkNSd3MzY1FIR05keDB6MkFydUxid0FMLUluVnBfWlZXMTlPMUJONUNlb3A4Nk1YbXhfMUNwaHpybmNvd0ZPbU1kenFiYlp3MFVrSHZXdUM1WURlUVdTMWpLd3cwQmRvRUp1cDd1ZkNOZ1VzWjUyUnh0YV9JN01hT0N4djctNXZGOHVFb043R3otcnA4X1VNbV9lRWNpMGIzbUFXTjcxcFMzd1NNOFlIRG4yTnlFN1dKRnZCbS1HckI5ZlBwcTZ3?oc=5"
+    },
+    {
+      "d": "02 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Arranca construção de polo industrial e logístico de 300 milhões em Benavente",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2pKdnJDeGJOVmRkdFlUQXlZQzhrVFNJRG5fRUIyVGduYVF0WWdMdE5VTTR2YlF3aHF5MEdUZ2pUdVhsdUJqYXNPaEpMcndwQ1BVeExISnVreUhpejNUbjMzdzNKQXFTenE5dnNnVUM3R2dYdk04ZUZ5cUNxOGlEUHZWbXBjdF9SNEJTQXZpY2hzaFFSSGlNa0ktSURGQkdYTk92cUplQUxOZ2diTklQcG12ZjRBWXJlVmtBVFVOc1k3dV9o0gG_AUFVX3lxTE5Hb2t3R2JUbnpzS0VmNDMwd0JBRlRFQmNzNXJwNlVsM28tbzRoMkF3RGJSYkZHUXV1VE9HYURDQkR2RzZTekVvRGxYWDg1V3ZkbkhaN1o3UHA0aUR1ZHF0UEZQblFnNk1XVElVNTh4N0pMNXRXMTladGYtRm9GUTFUYk5aSFl1eU9ZV1Riem80ekZwOGNHWFBvM3FZdGltNVZLUHVaMHdycmMtYm9mOXc2S1FkdlZVUXBGdlRld29j?oc=5"
     }
   ],
   "stocks": [
@@ -80,13 +80,6 @@
       "d": "up",
       "x": "Variação de +2.59% na última sessão.",
       "v": 2.59
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -2.59% na última sessão.",
-      "v": -2.59
     },
     {
       "k": "MSFT",
@@ -117,11 +110,18 @@
       "v": 1.45
     },
     {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
       "d": "dn",
-      "x": "Variação de -0.89% na última sessão.",
-      "v": -0.89
+      "x": "Variação de -1.32% na última sessão.",
+      "v": -1.32
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.79% na última sessão.",
+      "v": -0.79
     }
   ]
 }
