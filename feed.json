@@ -1,127 +1,62 @@
 {
-  "updated": "2026-12-03T16:28:34.177075+00:00",
-  "news": [
-    {
-      "d": "03 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUZ6UjNkMGRzeVM5YWRMb2RVd3dJVFB6QlhuWTg2LW9acHJlM1RoRUxTZ1BPMG5TUUg4Z3MxUnFjRWZfLVk5elpXakcxQmE4RDloYW5PQ2g4RzN1MlBKd3RXRld0bWxLX0diMm1EeHJHVHFHOFE3ZG12VzNOc2g2dTh2UE9DTlVOMXkxNkY0dlpsLXdhMWpCckFIT3VPZEk3N3ZMNERGTlozNGR4Nm1TbmdEYlgwM2dhekV1di1JSWs5RTk3ck9fMldTYjMtT1FDVjRYdjM5VldzTTVTX0RaTVJydXg1cFRGRGw2czlMMEhnM1FROFE?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Alice Huang pediu ao CEO da Nvidia que a contratasse, revela diretor jurídico",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObnpBQVJmVWx6VjJpX1lwYU9TOEptZUJDZmt5MWlwVmxCVGZkOGtJcnB6VUtRSldWS1RqQW42RVhCbWU5RFE3SXlEUDVGeHFub0ZtcEphU1JoNER5NmV0c20xSUhjOS02WVVwM19adnZUT28tZGFpM0xJY0RPMElYNGtWRnhCSEQ0TXNMcm1CZ095eXFHLWVSMU1PX1lGM2RzLTUxV21QN0xETE5keFNmVGl4aU5pTHN6SUZDWlpLZ0VfU1JUSDZxNDFVZDlEM243TnIw0gHOAUFVX3lxTE42b1VkMy1kUlVzTzFkb2dUNWRqSGlXVDdFZi1ZUUpZY0ozYzRLTlhiYXpQbnAxZlpKWTRCZlg3cGtzTW1zclBmR0k4RjRXWU5fSGJmWTh3LWFVcU9aZzQxZ1hRanJmb1ROMXhfTm0xTHRQZDFlQ1ZXQ2d1YVBfVlRQWEE0QkowSW5LYjlfMUtEWXdWdnJqYjR4bGZ5YWxYZk00ajQwdFkxMkFIcFFoOUl0V1loUThUVVk2Y0V3MW94N291S1d3T3FfWXN5NmJB?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Cabaz de Natal atinge valor mais elevado de sempre e bacalhau sobe 34%",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZDNXNWhZclNhLUYzc013bHlXQlBiRDJXRURmYTZQYi1VTnFFNzlNRHR6OHY1YVBndGdWZU5iNTRmb09EQlh4aTRWRF9PdXd1ak8tNkUxZUdCTTQ1ZWxtZVlIOVdpUEttVTNuemRBaGxySzVHeFFRQk0zQ1BrSkc1U2JyaV9Jc25tZHNnT0thM1oyVUl1TXUtN0VVUXh5N1A5ZmN5WU9qMWF0SjlMbDc2SFdndFA4Zw?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "A IA ameaça a criptografia? Mensagens e homebanking estão em risco? O que justifica o alerta urgente da NSA",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVS16VkhGemh1R0xxU0VRRHdEQktWT0NlZFd2V2FxX1NPakpPR1JoYjZoQ1oyMzFCSGVrSGJZYUhMbGp5VGRsTl9HeDlxRDFSVnpKQTk2SUxYU01CTjNvcnZuajh0ZkZyYms5TlZKdlBoWVVXQlhwUHJCSUpMRU9HdFlDekpBR3NFZTlvcG9jellhNTRtX3EyaU1Lai1JWkFkU28tWTZXZnFGSWx3dXhHVVJpU3UybncyZlBJUWtRRnY2VWVsTHY3MzAzZXRneVVadUJhbnBWMFU?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Ryanair “não pretende restabelecer os voos com os Açores”",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFhZaTV3TmI0cFR0VzlyTmRDdmY4UENUdGYxSHhZZUY1WUVLUExpaHY0SmJQOEw4RGJYUFQ4VUR2WWhMMkRtcTFNOVZOSjh6eEg4ZTFGdXB6WEhBN0hXRUxiV193SjFqa2JQR0JHakRWR2M0Tm5LRlNxMlBzRHhoaXVjTWRwMUR5dGRGdGcwT3o?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Jerónimo Martins cai quase 4% e ajuda a arrastar bolsa de Lisboa para o vermelho",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYXJ3aGxsdXV6YXVwMkx1RlRMTTgyTnBlSzV3XzBKalZtTzBjSzU4QlU1U0p4SWdCRldHYTZWVkdsdEowX0puTGRVQ0tObzdxMXNEaDhQc0hoREd6SWQ5LXg5MjNaU3otVHc0dDNPemd4SnA5TVRqY2liOE1CdUFmS1lQT3lsS0VPMmhnNjFzOG4xakRxclg3OE5pRnNPajBfWkRFZG1ZaE5uMmdiT1p0dXhXRGJPdnFvc3lSWnJhWXZkYnRhQzVRTDROallURDTSAcoBQVVfeXFMTmt0d3Rqalo4QnN6TjJ1WEZPdFZzQ1ppUlN5VEdSbnJJQ0prcm9NclRMQ3BvcHBDbnloYkdVU3MzMGV1LXppNGNSd1VCXzJIeUdnQXB4allpRlRfMTNSeHJXSGtNOHdKdlJ0OVZkRWpDcDVQaDZhUTJwZ0J2RDdBYTBnWXRraC1yQ2hxQnVLUVFZUnFvNWRsZXJ5THVtcHdBOUhWR3ZXZGpaOENtOWpVTVJJX1dBRkl4d3U1cjJUWUtjRDYyeFhoOENyZw?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Contas Poupança",
-      "c": "Mercado",
-      "t": "Combustíveis | Preço Justo do gasóleo desce mais de 7 cêntimos e gasolina baixa pela sétima semana seguida",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTFlSdVBFSThBVHhORXpvdXZhQUFYNU11bm91djJqLTFvYVpPYXhpQjNYd0ZqOG44TGczUVAzV2NWank2eDNxY3Jmdnc1VGhPcHlQc25QY0dFaW5rRl9aVThvV21DZ0w3RWlKNGNhdW5JNF8zVHpyZ0lqT3BjV3dHQUFVQ2Z1RTl4ZFZaaTZ1d2pQSFc0bVZQa2NJTHJaaG14a0lXcjlRRkNsZ205RFhQSXZlNEtVRGJnY055X0ctT3FMbDd6dmVxVjhCSFctdURETnJtbEc1Z3dVVGN4TFVMeWk2b0JTdEpqQ05mcXV5WTVTT09EWWVSbEk5VGtfOU0?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Diário de Notícias",
-      "c": "Mercado",
-      "t": "Portugal no universo de Buffett: da aviação privada ao imobiliário de luxo e uma tentativa falhada de entrar na EDP",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3plcWMxYjJqYmpvd25YUEZkMGE3YnhzZ3liMzlRbUNNOGFKczZ6T2JTaEUxckJCUDJmcFpNUEpodWU3d2ZKSWhNdlB6cHNpSVU5UVRNbWFHZjBqM1VPVy13NGE4cmVST3VrVFZiWTh1ZVl0V0NBZUxSMENqcTViYS1BekJpMTFOUk1oaFdNRHh6TV9TbzA5WEVzZng4MWNwX2hZM2VRMEJ6Tk95QXN2cTlZc3o0SWtneF8yd256dEFmMXNDeUVyNjJFQUh2TnJMLXpKTg?oc=5"
-    }
-  ],
+  "updated": "2026-12-03T18:52:04.582646+00:00",
+  "news": [],
   "stocks": [
     {
       "k": "SIE.DE",
       "n": "SIEMENS AG                    N",
       "d": "up",
-      "x": "Variação de +3.37% na última sessão.",
-      "v": 3.37
-    },
-    {
-      "k": "BMW.DE",
-      "n": "BAYERISCHE MOTOREN WERKE AG   S",
-      "d": "dn",
-      "x": "Variação de -2.18% na última sessão.",
-      "v": -2.18
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -2.18% na última sessão.",
-      "v": -2.18
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de -1.93% na última sessão.",
-      "v": -1.93
+      "x": "Variação de +3.18% na última sessão.",
+      "v": 3.18
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de -1.80% na última sessão.",
-      "v": -1.8
+      "x": "Variação de -2.58% na última sessão.",
+      "v": -2.58
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "dn",
+      "x": "Variação de -2.30% na última sessão.",
+      "v": -2.3
+    },
+    {
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "dn",
+      "x": "Variação de -2.21% na última sessão.",
+      "v": -2.21
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -1.87% na última sessão.",
+      "v": -1.87
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -1.66% na última sessão.",
-      "v": -1.66
+      "x": "Variação de -1.62% na última sessão.",
+      "v": -1.62
     },
     {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
       "d": "dn",
-      "x": "Variação de -1.53% na última sessão.",
-      "v": -1.53
+      "x": "Variação de -1.55% na última sessão.",
+      "v": -1.55
     },
     {
       "k": "AAPL",
       "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de -1.49% na última sessão.",
-      "v": -1.49
+      "x": "Variação de -1.51% na última sessão.",
+      "v": -1.51
     }
   ]
 }
