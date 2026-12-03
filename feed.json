@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:04:08.550644+00:00",
+  "updated": "2026-12-03T05:02:56.145434+00:00",
   "news": [
     {
       "d": "03 dec",
@@ -19,19 +19,19 @@
     },
     {
       "d": "03 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "CEO da Nvidia terá reconhecido desvio de chips para a China",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEN4amVxUjJpeGFxSHhLd0VBZzNSLW9uMnRyYXhsTFdtUkphZkxOMFptVDdjdjZ5QXNod2RfMjRLTWpIV2wzLUJNRkVqbE9BN2pYaWhpMDk1NHlTN1ppVVNWMmlkYWFzSHY2VEZHb0RRa25EVFctb0hsNEhQckctNUp3UDdJX2V6ZWFPRVRqUUs5bDAwY29Sd3ZwWUxNczlL0gGUAUFVX3lxTE9jTkh5N3hyTEc3ZUdHUlVweDFZU01nOGFjbF90VnI3enphbkZETTBPRUh2X3poN0lKb2VMTjVSMVJEWDFXUDRvcjJLNWRBTmRYQ3AySklNX1QwdmNlVTZ3ckhIdVd6NkJpZ1MwQnRLQ0JDYXlVS3o1Q2VKMnpHdEJMY0tIWDdZOW9MR3UxdXRoVVQ1NXg?oc=5"
+    },
+    {
+      "d": "03 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Juros dos depósitos dão novo salto e atingem os 2%. Portugal continua abaixo da média europeia",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQW5ZSlU1VWRuNFFUWHFFSWlONEd0RDJaOG81bnNENjdCU3luQjQxcTJxbjFZRFJHXzZBX1RRY0xUX3BpbGhfeTl2UjN3aW1PV1piUGk1eEpYOE9fejhzVldKNFRJcElQcVdBR08zb3pHRndXRXh1aWhlM2RMendzQ29hRHhpbTJvY0t3QXgzUFZPTXkxNVB4eURGYWphaUtld2FEUHBnUXB6bmpPeENhNWsxZGN1TG9EMVgtZEFBMDQyNnV6cVM3MlY2OU1sdUJwbkdzaUU3YlkzWmZTTjBMbzgxZ1QwZjYwNkF0Z2p3YW1FQQ?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Euronews.com",
-      "c": "Mercado",
-      "t": "Estados Unidos: Congresso acusa Jensen Huang, da Nvidia, de “cegueira deliberada”",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZDVSSDNsV1Z0ZWxkT2xxY1BSbUxhX05rbGRCODZraC1SdDF6bVRFMmRBemtFTExNTGFDa0hwWVliakRjRDNXdV9Ec0VyemdMRnZkU21aQUM2Nkl1X0lZQWE3czZnZlFwZ252cUpaOEVBcTJPSmh1eTQ2SnY3aXVyMzhHSk5GOXZRMkt2ZDJ6V19udmRHdzltQkN1Y2c2RGYyTUVTZzJ3aUdzWUU2UnN4UQ?oc=5"
     },
     {
       "d": "03 dec",
@@ -68,53 +68,53 @@
   ],
   "stocks": [
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -3.00% na última sessão.",
+      "v": -3.0
     },
     {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -2.78% na última sessão.",
+      "v": -2.78
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -0.26% na última sessão.",
+      "v": -0.26
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "up",
+      "x": "Variação de +0.23% na última sessão.",
+      "v": 0.23
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.07% na última sessão.",
+      "v": -0.07
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +0.03% na última sessão.",
+      "v": 0.03
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -0.00% na última sessão.",
+      "v": -0.0
     },
     {
       "k": "SAP.DE",
