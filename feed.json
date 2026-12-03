@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-03T20:59:50.173000+00:00",
+  "updated": "2026-12-03T22:44:14.074093+00:00",
   "news": [
+    {
+      "d": "03 dec",
+      "s": "Observador",
+      "c": "Mercado",
+      "t": "As três horas que puseram Huang em xeque no Senado",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNW1vOWU3T2hOajduX1JVMkhHaGhiRVF6TkwtVHRjdzhickl3VFRnRXZDUmRqeVdfTDNiUEc1WW91amlKTEJUcmlYRjlCdGsyNDVsQm5UWTdrdU5xd0tPbmVfb1ltRkREZ2tvWjlCTHJBWGhjbk8tYWhJSmhnOFAxeHZFVWUtVV9xcURRcklpQWlVRGxMWmlZdHpYUS0xaG1idWg3NnpSVzF4R1JJM2x2NVQyUkdlU3M4dlZRZ0w2eG05RzcyMTFWY3B2QUo4dm1CUHdOejhqVDdFaDA3XzdlZkpqOTRidw?oc=5"
+    },
     {
       "d": "03 dec",
       "s": "RTP",
@@ -11,11 +19,11 @@
     },
     {
       "d": "03 dec",
-      "s": "Jornal de Negócios",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Alice Huang pediu ao CEO da Nvidia que a contratasse, revela diretor jurídico",
+      "t": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObnpBQVJmVWx6VjJpX1lwYU9TOEptZUJDZmt5MWlwVmxCVGZkOGtJcnB6VUtRSldWS1RqQW42RVhCbWU5RFE3SXlEUDVGeHFub0ZtcEphU1JoNER5NmV0c20xSUhjOS02WVVwM19adnZUT28tZGFpM0xJY0RPMElYNGtWRnhCSEQ0TXNMcm1CZ095eXFHLWVSMU1PX1lGM2RzLTUxV21QN0xETE5keFNmVGl4aU5pTHN6SUZDWlpLZ0VfU1JUSDZxNDFVZDlEM243TnIw0gHOAUFVX3lxTE42b1VkMy1kUlVzTzFkb2dUNWRqSGlXVDdFZi1ZUUpZY0ozYzRLTlhiYXpQbnAxZlpKWTRCZlg3cGtzTW1zclBmR0k4RjRXWU5fSGJmWTh3LWFVcU9aZzQxZ1hRanJmb1ROMXhfTm0xTHRQZDFlQ1ZXQ2d1YVBfVlRQWEE0QkowSW5LYjlfMUtEWXdWdnJqYjR4bGZ5YWxYZk00ajQwdFkxMkFIcFFoOUl0V1loUThUVVk2Y0V3MW94N291S1d3T3FfWXN5NmJB?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0tQWWt3OEVzcGNLWFpja211UzJ2SHM5blIxaUZ5WGxRTVNQVGpHZURiZ1R3WjZSckFmeXFlY1JMTWQ2aEI4dVAwdnBXcW5nMm5vLU1IR2FORGxjUXZXdnJNa3hyb1ptOXBQOXp4VEZob3dRRU5NMkVMamtHWExWT0pjeE81bno2bWpDY05wRDYtRFFMdFNoekkyWENtNFZPYWc5VFoySUhuVlNKOUM0UnZfcTNKV1NjdHc?oc=5"
     },
     {
       "d": "03 dec",
@@ -27,22 +35,6 @@
     },
     {
       "d": "03 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "A IA ameaça a criptografia? Mensagens e homebanking estão em risco? O que justifica o alerta urgente da NSA",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVS16VkhGemh1R0xxU0VRRHdEQktWT0NlZFd2V2FxX1NPakpPR1JoYjZoQ1oyMzFCSGVrSGJZYUhMbGp5VGRsTl9HeDlxRDFSVnpKQTk2SUxYU01CTjNvcnZuajh0ZkZyYms5TlZKdlBoWVVXQlhwUHJCSUpMRU9HdFlDekpBR3NFZTlvcG9jellhNTRtX3EyaU1Lai1JWkFkU28tWTZXZnFGSWx3dXhHVVJpU3UybncyZlBJUWtRRnY2VWVsTHY3MzAzZXRneVVadUJhbnBWMFU?oc=5"
-    },
-    {
-      "d": "03 dec",
-      "s": "Correio da Manhã",
-      "c": "Mercado",
-      "t": "Triângulo amoroso: o acordo inusitado que Warren Buffett tinha com as suas duas mulheres",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPelAtaUJ1ZGVQWXZkMWViOW16NFJ6ZGNNbkxiSmgwSE9pMW5KdXJrZm93RHRrM3pGT2hHcEluWTBJVXFJOWhXOUtTNlZ0QkRuRV92c182V0FnQUFCb1M2cndMNHhVNF9uX1JlazFsUXoyNVhJdnVDeXoxdHU5aW12S3NRaW96aERRVDFVa0dfd3pHVjJHY29EVHhCalYxZEpid1lOaS05MWdmaThNY1JOTlhuYUVLUV85ZEdEdGZRNlV0dEYwaFFn0gHCAUFVX3lxTE13UnZfdVFBOHozU2ttU1NKcnRGTWJrVVltWlRpb1pTNEFIa2lOUUJ3ZzdZbDBpU0IwMlBTU3JVVnJYYWRtd1k0eUE3bFc4TTVRWjI4YzBLSEJzd01YalkzZXRubGpXMG1FazhrdGpGeVdPd3ZsQi1HVG9QLUZiRENiYmJZOFBQNlNlNmM5anMtSWhTZldGWkk1cjlTemVMUHJUdURxZ1dSWWxXbzU3TnhIM3dJbkFoaU9QWS13N3dKUWhB?oc=5"
-    },
-    {
-      "d": "03 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Bolsa de Lisboa fecha no vermelho. Jerónimo Martins tomba quase 5%",
@@ -51,11 +43,11 @@
     },
     {
       "d": "03 dec",
-      "s": "ECO",
+      "s": "Correio da Manhã",
       "c": "Mercado",
-      "t": "Ryanair “não pretende restabelecer os voos com os Açores”",
+      "t": "Triângulo amoroso: o acordo inusitado que Warren Buffett tinha com as suas duas mulheres",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFhZaTV3TmI0cFR0VzlyTmRDdmY4UENUdGYxSHhZZUY1WUVLUExpaHY0SmJQOEw4RGJYUFQ4VUR2WWhMMkRtcTFNOVZOSjh6eEg4ZTFGdXB6WEhBN0hXRUxiV193SjFqa2JQR0JHakRWR2M0Tm5LRlNxMlBzRHhoaXVjTWRwMUR5dGRGdGcwT3o?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQei1ETjIzYkJjUmxDUUN1eHZyWHlrRmFldjV6Nnp6WGk2YnhVelVrNGJUVU1yMjlua2xqZ095c3c2U0w3TmNKMll2a0xURkE3dnMyS0tQVk9EbVZjdldaUWpqUzIwbmVPYTBhWGpEVHlsbnVEWm9jWHNpNzBZdVBkYzdEY0g2SXNnV094YWl4cEZ3dEMwUHlWUUdteUlETk56NzFyQU1sU25BVEw5QV9aZ0NXLUowT2NaQkZiSNIBtwFBVV95cUxOYzNIVjRXZ0dzeER1ZS1remFEQ2ZBeWRRa0MzVmdOTUpiMXloNmlHSkpQUnBOUTB4RE9OX0VGeFB2czhIOXIwejRCemVTaTVsS2RtaXRmUVFKNlkyZFgxZ1lVT0F3bEJLSGVNbnl6LWI3VDFMMmh2OFVmZXJXRjh6QmdhOWJBLUxBZ0M2X0pZRVphemdvZ3dpcjhMbUJ3X3ZZSXMxa3VFSG5wSjVvaDM1dXNiaTY0dms?oc=5"
     },
     {
       "d": "03 dec",
@@ -64,6 +56,14 @@
       "t": "Bancos sobem taxa de juros de depósitos para 2%",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkozbFFva1JRdk9PM3VKMF9YaEtZR21jUHNiVEVUU2U1bjQtQnFDLWs1a1ZiOHdmbWlxbW9EZExCQzNkUEVVejJ4MDVaTjFjOUx4bE9wdVlpQnpzLXJ6bnBpdk9BdnRMQkJhZ0NQMEtsTWZGYUx6Ylg3aDVmZDhFSFRLam9IMXd0UXVSckNlWHLSAYsBQVVfeXFMUGRJeFgtdUJHTDFNeWMxVzRqRXVBUkdBZkZuUjd1czY3WGFJMXJySVEzM2xIaHBIZXlSMDF2VHNiZW9KekkzQ2xnYXZ1b2pJVDNsQWZEaHNaY0JwazMyazZOaEs4Sm90b3NWZEtreDRHaTNQcVZHMHlWT2R6dXdfeTNYZ0JpSWRDbnRHbw?oc=5"
+    },
+    {
+      "d": "03 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Caixa Geral de Depósitos entra na corrida pela compra do Cetelem em Portugal",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSVd5dUpyZmNNak1hZTh4d0p0S2NXcHVKX2JSWmVOQVBGcXBkX1Uyd3kzNWZoaUw5VTJuS2ZpSzNhY09rT0ZtSTFrYUIwNmFiTEFHZDZDN0w5S3dMRElrRk1YZFJSeEFhNFNlQUh6dkcyVDZsNEVsSlFZaWFxUEVreThXZGhmc2g0NE80SFRRSHRBTlJZZ1Z1SW9ObXU1MDk3NHpOXzVGSjhQeFAtOEJZTkx1YjNuMGlhV3QyMUJaMVFmbVJkdm96VmpsdE5EbGhBdmZrVDR1RWdURlpTOVJWaWNFc1JPRmVCNTlNbg?oc=5"
     }
   ],
   "stocks": [
@@ -78,8 +78,8 @@
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de -2.95% na última sessão.",
-      "v": -2.95
+      "x": "Variação de -2.91% na última sessão.",
+      "v": -2.91
     },
     {
       "k": "VOW3.DE",
@@ -99,8 +99,8 @@
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "dn",
-      "x": "Variação de -1.96% na última sessão.",
-      "v": -1.96
+      "x": "Variação de -1.98% na última sessão.",
+      "v": -1.98
     },
     {
       "k": "SAP.DE",
