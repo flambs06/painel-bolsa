@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-03T08:17:37.000416+00:00",
+  "updated": "2026-12-03T11:17:36.236446+00:00",
   "news": [
     {
       "d": "03 dec",
-      "s": "SIC Notícias",
+      "s": "Correio da Manhã",
       "c": "Mercado",
-      "t": "Um plano traçado até 2034: quem vai herdar a fortuna multimilionária de Warren Buffett?",
+      "t": "Bancos sobem taxa de juros de depósitos para 2%",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU1F0RnNyVFFjUjVQZldiU19CUm5UZUtwbFNxVV95YVJXUk5LbG5ic3ZyM0xWSU1UeWhHVHVoamdURFAzNzBWYk8zMkRrX0pZeEJpNEgzOFhQQlNxVnFzaXZ1RWVDbDI2VWN6aG1oTEtkU2xyTEg4OGUtZ2lwY0cxbGFtbmlKckttN2o1ZFpqRm9DODlnMXVXeUdIdmhNVlpLYThGVjd3bWNMTEJKNWVfLXZvTHZDNjZqTjhRa1dQOTlTclNLVGtDUWk0eVVPS2dR?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkozbFFva1JRdk9PM3VKMF9YaEtZR21jUHNiVEVUU2U1bjQtQnFDLWs1a1ZiOHdmbWlxbW9EZExCQzNkUEVVejJ4MDVaTjFjOUx4bE9wdVlpQnpzLXJ6bnBpdk9BdnRMQkJhZ0NQMEtsTWZGYUx6Ylg3aDVmZDhFSFRLam9IMXd0UXVSckNlWHLSAYsBQVVfeXFMUGRJeFgtdUJHTDFNeWMxVzRqRXVBUkdBZkZuUjd1czY3WGFJMXJySVEzM2xIaHBIZXlSMDF2VHNiZW9KekkzQ2xnYXZ1b2pJVDNsQWZEaHNaY0JwazMyazZOaEs4Sm90b3NWZEtreDRHaTNQcVZHMHlWT2R6dXdfeTNYZ0JpSWRDbnRHbw?oc=5"
     },
     {
       "d": "03 dec",
@@ -19,6 +19,14 @@
     },
     {
       "d": "03 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Jerónimo Martins cai quase 4% e ajuda a arrastar bolsa de Lisboa para o vermelho",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYXJ3aGxsdXV6YXVwMkx1RlRMTTgyTnBlSzV3XzBKalZtTzBjSzU4QlU1U0p4SWdCRldHYTZWVkdsdEowX0puTGRVQ0tObzdxMXNEaDhQc0hoREd6SWQ5LXg5MjNaU3otVHc0dDNPemd4SnA5TVRqY2liOE1CdUFmS1lQT3lsS0VPMmhnNjFzOG4xakRxclg3OE5pRnNPajBfWkRFZG1ZaE5uMmdiT1p0dXhXRGJPdnFvc3lSWnJhWXZkYnRhQzVRTDROallURDTSAcoBQVVfeXFMTmt0d3Rqalo4QnN6TjJ1WEZPdFZzQ1ppUlN5VEdSbnJJQ0prcm9NclRMQ3BvcHBDbnloYkdVU3MzMGV1LXppNGNSd1VCXzJIeUdnQXB4allpRlRfMTNSeHJXSGtNOHdKdlJ0OVZkRWpDcDVQaDZhUTJwZ0J2RDdBYTBnWXRraC1yQ2hxQnVLUVFZUnFvNWRsZXJ5THVtcHdBOUhWR3ZXZGpaOENtOWpVTVJJX1dBRkl4d3U1cjJUWUtjRDYyeFhoOENyZw?oc=5"
+    },
+    {
+      "d": "03 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "CEO da Nvidia terá reconhecido desvio de chips para a China",
@@ -27,11 +35,11 @@
     },
     {
       "d": "03 dec",
-      "s": "Jornal de Negócios",
+      "s": "Público",
       "c": "Mercado",
-      "t": "Juros dos depósitos dão novo salto e atingem os 2%. Portugal continua abaixo da média europeia",
+      "t": "Warren Buffett também cometia erros. E alguns custaram milhões de dólares",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQW5ZSlU1VWRuNFFUWHFFSWlONEd0RDJaOG81bnNENjdCU3luQjQxcTJxbjFZRFJHXzZBX1RRY0xUX3BpbGhfeTl2UjN3aW1PV1piUGk1eEpYOE9fejhzVldKNFRJcElQcVdBR08zb3pHRndXRXh1aWhlM2RMendzQ29hRHhpbTJvY0t3QXgzUFZPTXkxNVB4eURGYWphaUtld2FEUHBnUXB6bmpPeENhNWsxZGN1TG9EMVgtZEFBMDQyNnV6cVM3MlY2OU1sdUJwbkdzaUU3YlkzWmZTTjBMbzgxZ1QwZjYwNkF0Z2p3YW1FQdIB7AFBVV95cUxPYUdqdXdvSFdOU0NDa09ISmdyTzZvQzNGamw3WkdoMWxVTHZTX1ZWcU9HdHRNQTlPWTF2dVIybXBpQVJYQVNIWU80Sk9yaHQtdmsyakYtTzc2LWgwM1ZJRE1tbHlYeS1BcDREOFdtT08xSFNEalhXWVhTNzhwdW5OUHJacFoyOUxyY3Z5c2x6TTZGQ3l2OGs1YXFxQzhPZjAwUDdYSWdVUGRpVUtkUFZzcjNiZ05YVHpLREpBUzkxUTNNUlpMcjM1S2hzeHpCUVNwQlJwWVpzRTdmQUwzNFNHMVlvNFV6eHFXaEJraw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEphdkxLVC15VnJpM0pEVk1jUUF2c2hpajFGX2otRVYwZm95eTVYR2dQelltSUs4bnVlWWo3TGVELUoyenZNMmJKRmhJR2FGNTNrdmI4VV81bVVUOVU3SDVUTDNNZW16SHVWWWplUzh5R3RJbTU5YXQ2YlpCZGpaa3g2cktDR3RhLTNHVVliTkdSZDVFVXNBek5KVUw5Y2ZUSzZhVEZGRXNwLV8xcUozZEtCbDhWQ0FQSzhV?oc=5"
     },
     {
       "d": "03 dec",
@@ -43,14 +51,6 @@
     },
     {
       "d": "03 dec",
-      "s": "4gnews",
-      "c": "Mercado",
-      "t": "Estes 4 apoios da Segurança Social mudam em 2027 e milhares de portugueses vão receber mais dinheiro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmplbi1EZ3hWVmpqcVZVTE56alNlbk1ZMndPMHMzY1lJTGRPVnhxdENidzVhVzQzQkFseXBVOFdFanZESFlCSXpsWktGN2VBLXo5TEgxRGc1RjJJRk5YSHc0TGgtaTl3bG9ad1NrMGNodnJxTnczdHRfbUE3WFdQd2V4LXIydExkUmhSd1pkZVhjbDluUkc4Q1A3QTJJYnNGV3NSeWY4REw1Zm91cjQ2bzVmd0ZZTU92cWUw?oc=5"
-    },
-    {
-      "d": "03 dec",
       "s": "Idealista",
       "c": "Mercado",
       "t": "Lançada a primeira pedra do megaempreendimento logístico em Benavente",
@@ -59,21 +59,14 @@
     },
     {
       "d": "03 dec",
-      "s": "Jornal de Notícias",
+      "s": "4gnews",
       "c": "Mercado",
-      "t": "Governo cede edifícios para construir casas, mas carrega câmaras com burocracia",
+      "t": "Estes 4 apoios da Segurança Social mudam em 2027 e milhares de portugueses vão receber mais dinheiro",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0hReVFrQThMaThGYTFDMkpiMWhGQkxYWjFYMnhzc1FTNTM3MS1WZ19VVTY2VkVhRkFQd0ZBRURLY1Zlc196T2R4bVZqZEJYTGh3RGtlWHgxbmlyT2FqS0NyMVZ2NEFYWWx6RUJxbFBXbmM3bUJ4WXlpbTc5SDhmWlU1dF9UeUY4TEZieVpYeS1hMXJVOTFSYWxVR2MyZ1h2LTlOaXNEZGN3RHRScnJDY1hKTzNEWmxBVjFNbVRn?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmplbi1EZ3hWVmpqcVZVTE56alNlbk1ZMndPMHMzY1lJTGRPVnhxdENidzVhVzQzQkFseXBVOFdFanZESFlCSXpsWktGN2VBLXo5TEgxRGc1RjJJRk5YSHc0TGgtaTl3bG9ad1NrMGNodnJxTnczdHRfbUE3WFdQd2V4LXIydExkUmhSd1pkZVhjbDluUkc4Q1A3QTJJYnNGV3NSeWY4REw1Zm91cjQ2bzVmd0ZZTU92cWUw?oc=5"
     }
   ],
   "stocks": [
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -3.11% na última sessão.",
-      "v": -3.11
-    },
     {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
@@ -89,32 +82,39 @@
       "v": -2.78
     },
     {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +2.42% na última sessão.",
-      "v": 2.42
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
       "d": "dn",
-      "x": "Variação de -1.44% na última sessão.",
-      "v": -1.44
+      "x": "Variação de -2.18% na última sessão.",
+      "v": -2.18
     },
     {
       "k": "BMW.DE",
       "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "dn",
-      "x": "Variação de -1.41% na última sessão.",
-      "v": -1.41
+      "x": "Variação de -2.08% na última sessão.",
+      "v": -2.08
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +1.34% na última sessão.",
+      "v": 1.34
     },
     {
       "k": "ALV.DE",
       "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +1.16% na última sessão.",
-      "v": 1.16
+      "d": "dn",
+      "x": "Variação de -0.49% na última sessão.",
+      "v": -0.49
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -0.47% na última sessão.",
+      "v": -0.47
     },
     {
       "k": "META",
