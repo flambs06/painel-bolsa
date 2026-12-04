@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-04T03:37:15.461619+00:00",
-  "news": [],
+  "updated": "2026-12-04T05:05:34.269483+00:00",
+  "news": [
+    {
+      "d": "04 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Huang admite que chips da Nvidia possam ter sido traficados para a China | EUA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkJGeGI5b0RCWS1NVzZva09IamhTOUpqZlM5eHRxMWRwWFpGQ0Jzd0lKcWtBeEQ3dXdtTlNqdTJPYk9KaFlzcFg0N1dFbGcwYkVPQ0FORHBnYnROeDZuNUwtXzM3RDliS3M0OTJkZnBTUWt5MWdUVFZtUk1QSW11T01wRFppYlhiOFV0NGxSUGxsVGFqNkRpVXJDeXZwVE9sbEtaak9SWTNJWHAxUTU5dFFsalRfVjN3QWxJ?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Cabaz de Natal atinge valor mais elevado de sempre e bacalhau sobe 34%",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZDNXNWhZclNhLUYzc013bHlXQlBiRDJXRURmYTZQYi1VTnFFNzlNRHR6OHY1YVBndGdWZU5iNTRmb09EQlh4aTRWRF9PdXd1ak8tNkUxZUdCTTQ1ZWxtZVlIOVdpUEttVTNuemRBaGxySzVHeFFRQk0zQ1BrSkc1U2JyaV9Jc25tZHNnT0thM1oyVUl1TXUtN0VVUXh5N1A5ZmN5WU9qMWF0SjlMbDc2SFdndFA4Zw?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0tQWWt3OEVzcGNLWFpja211UzJ2SHM5blIxaUZ5WGxRTVNQVGpHZURiZ1R3WjZSckFmeXFlY1JMTWQ2aEI4dVAwdnBXcW5nMm5vLU1IR2FORGxjUXZXdnJNa3hyb1ptOXBQOXp4VEZob3dRRU5NMkVMamtHWExWT0pjeE81bno2bWpDY05wRDYtRFFMdFNoekkyWENtNFZPYWc5VFoySUhuVlNKOUM0UnZfcTNKV1NjdHc?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Correio da Manhã",
+      "c": "Mercado",
+      "t": "Bancos sobem taxa de juros de depósitos para 2%",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkozbFFva1JRdk9PM3VKMF9YaEtZR21jUHNiVEVUU2U1bjQtQnFDLWs1a1ZiOHdmbWlxbW9EZExCQzNkUEVVejJ4MDVaTjFjOUx4bE9wdVlpQnpzLXJ6bnBpdk9BdnRMQkJhZ0NQMEtsTWZGYUx6Ylg3aDVmZDhFSFRLam9IMXd0UXVSckNlWHLSAYsBQVVfeXFMUGRJeFgtdUJHTDFNeWMxVzRqRXVBUkdBZkZuUjd1czY3WGFJMXJySVEzM2xIaHBIZXlSMDF2VHNiZW9KekkzQ2xnYXZ1b2pJVDNsQWZEaHNaY0JwazMyazZOaEs4Sm90b3NWZEtreDRHaTNQcVZHMHlWT2R6dXdfeTNYZ0JpSWRDbnRHbw?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Bolsa de Lisboa fecha no vermelho. Jerónimo Martins tomba quase 5%",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVoySTQ3UVMxMGpBUk9nbUx6VlUzRzU1eDB2Zk8ya2JlelBhLS1vbmE2R2NjRDEzZHF5ajI5N3RGNTVnTjd5aTV1clhZOG9KbkZXUUZ2Z3VfM3YzUmxVM3FZclc1eldzWmhEZU15VldZbzE4dmY3MnZ4QnFIYW9OUWdxX0hzajB3cWYtNE9fYU9pbVZiWjZIdjd0dkJRSjB1eTR6QVBXX21fUmdPTi05VTJ6OXJyOVBoSDl30gG2AUFVX3lxTE1KYU94NnNrLWc4V3Q5LWJfc2hadUFjTTA0YVBTNDBjUHpydG5zVGRqQXgtVDBSZUozbWZlZGRZbkd3ZWVLMkNLTzdaaDA5OXM0SklJVVQtUzFBeTBjRm5kNGJGWEhLaW15cGNWaEJZclZTRmtaeUpJTnZBVlNFamFDMy01M1FxV0NyVlhZS0xTVDg3WklpRWdrWHVKbkdQMW1pOTlQdzRjYWtDWFNmalBuTkNNU0Rn?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Media privados portugueses avançam processo contra a Meta e exigem quase 300 milhões",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGFXNFRfTFVpWFRnU2t1MVF4elFRcWFBQTd6SWxFbFRNai11aFlQTkpIc19jOXdiS2pCT3FKcTFOOXh0cHlEaExZeHF3ZW1FUVVwdHNjQ1RycmdFbThwQTBKVUVlN3REbUFHamttcTZrR2k2SGNNNzVVNmxKckgtLVZ6TXBKY2JmZWxXOFBsOFMxVmRlUnE3QTE3RFd0NXp3cmdxQkI1RUw3bmtSMzFqYmRnNTA3VE0zNmVHRExEbjd4MmhDUmNwSldJcWdkdw?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUZ6UjNkMGRzeVM5YWRMb2RVd3dJVFB6QlhuWTg2LW9acHJlM1RoRUxTZ1BPMG5TUUg4Z3MxUnFjRWZfLVk5elpXakcxQmE4RDloYW5PQ2g4RzN1MlBKd3RXRld0bWxLX0diMm1EeHJHVHFHOFE3ZG12VzNOc2g2dTh2UE9DTlVOMXkxNkY0dlpsLXdhMWpCckFIT3VPZEk3N3ZMNERGTlozNGR4Nm1TbmdEYlgwM2dhekV1di1JSWs5RTk3ck9fMldTYjMtT1FDVjRYdjM5VldzTTVTX0RaTVJydXg1cFRGRGw2czlMMEhnM1FROFE?oc=5"
+    },
+    {
+      "d": "04 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Portugal no universo de Buffett: da aviação privada ao imobiliário de luxo e uma tentativa falhada de entrar na EDP",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3plcWMxYjJqYmpvd25YUEZkMGE3YnhzZ3liMzlRbUNNOGFKczZ6T2JTaEUxckJCUDJmcFpNUEpodWU3d2ZKSWhNdlB6cHNpSVU5UVRNbWFHZjBqM1VPVy13NGE4cmVST3VrVFZiWTh1ZVl0V0NBZUxSMENqcTViYS1BekJpMTFOUk1oaFdNRHh6TV9TbzA5WEVzZng4MWNwX2hZM2VRMEJ6Tk95QXN2cTlZc3o0SWtneF8yd256dEFmMXNDeUVyNjJFQUh2TnJMLXpKTg?oc=5"
+    }
+  ],
   "stocks": [
     {
       "k": "META",
