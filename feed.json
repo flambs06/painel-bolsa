@@ -1,29 +1,37 @@
 {
-  "updated": "2026-12-05T12:53:34.096661+00:00",
+  "updated": "2026-12-05T14:00:57.161315+00:00",
   "news": [
     {
       "d": "05 dec",
-      "s": "CNN Portugal",
+      "s": "ECO",
       "c": "Mercado",
-      "t": "Afinal, preço dos combustíveis ainda vai subir um pouco mais do que se esperava",
+      "t": "Gasóleo vai voltar a superar os dois euros por litro. Gasolina também sobe para a semana",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVHVyX3FJSmFkcktpVGVUMmRsLXhNWUF0SEgtZkNZb1dQLTNwa2cybnNYR1VTUjZld3ZvTWRpTnRCd1FWZXJCRXhhWDVISFpKeTN0VGNjMWpZSUdCVjhsTTlGVEV6S0txdWFzaGtkT3JGcHZ4NFQ5ZzdfV0M5eDR1bjEwZjdmMUtCb0pvdlR5elZxY3RrbU5TdUs2T2g3NUh6dHpsbFJ1TkJOd1F2X2NCc1JJWmVRLVNuYnMwbTdpWHpic1c5bC1tQkRXTTNlNWF1U1RVVnZPb0RIQnRFZzhJTmpmSUt3TW12bU9QTUxMWHFJbnFuQld4UEtRRFJhaXd0Z0E?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFV1UmdBemVPYU0ybk9YcXNHVF92SUVMOHppM1lGeEhSdTlGTTNDTjhMbnlBS1o4dUxBbDdNeHFlS3ozbmFnN0pMTXhaVmdCb0NJSmFMXzh1dDlOX0Vod2JwOXMwMVo1bUFuZlJDYXBySDRmaWNfVUVuei1LZ1F0eW5aTlpNdWcwTXAtT3RSYUFDSUNEOGRoMzNQODhVdjVRVDBGYkswQlAwNkFBZTRmc3JJa2tvOFhUOWVn?oc=5"
+    },
+    {
+      "d": "05 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento ao Fisco",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRDd5bHpuQXdrWFhSeHZ3Mm9uaDVDZVNRUC0xMTQtbjlWclRlb0c3aUR5NXk1Ul9QSG04VE9weWRQdmRwRDU1Q2wzZlpGblIyUDFKa2pRUmpud3picHg2czVXcm9wQWE0QkJobXE1SnBFRmJFRDJxZHJwVkM5cWdvb2dESWpiRVR4eFhIem94eDMxQVl2SC1zYjVJOVNzN3lZOGR0V1hFWDNjWHNLRFVRaTJPNV9GUTFldnJJMWtOYUJuNWxwa2lHZmNoUk0yekJyN3o2UVcwOWJkZ1A3QXd3T0NDUnZRc2dremc?oc=5"
+    },
+    {
+      "d": "05 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "\"Não sei\" e \"não me recordo\" mais de 200 vezes: divulgada transcrição da audição de Jensen Huang",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdGIxZDJUTk1QNkhqcHNuUkhOQ3dSZk5WZ2NxMmpUc0thREY4MW5VZDFwTE5FLUJ2cF9TNEJud0VFZkNiSE5MNUstSGFtTzdDZWg4aDU3QUVIQ3lha2t0ektFbFRpaUllRk04all2UF9wV2hSeVc4VTlhZ2pFY3hNYzlwSm5ubjI2RDV6eGh4WEZjZjF2ZkYxTmV2cUhWOWxrTXVxZXVkdHc5ckN5Z3BhY3E2OG85SUk0bDRxci0yMDVfa09tQVJaeXVJelV4QQ?oc=5"
     },
     {
       "d": "05 dec",
       "s": "Pplware",
       "c": "Mercado",
-      "t": "Os momentos mais tensos da audição de Jensen Huang no Senado dos EUA",
+      "t": "Criptografia em risco? Há medidas que devem ser adotadas já",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW1yQkE3WmFuQ2xmTnVZbmdFazZGaWE0MkhSZC1WdUZMbWtiWUtpY2R5NzZVSjhNRXdjSWU5Z1pxdGZXOWlXOVVMeXlqTlVXdXl1Z05aMi1ZdGpNSkFQMVd6dDNCUC04UEwyRFBsLTUtOGp1LTZjWWFJVjZpa1pNcHh2OTZsYTVrRXZ2YldpVUxhenFKMjZOTGVaS1E0T2RZazhLSkQ1MNIBrAFBVV95cUxOYnpVbWZFYWF1SmN3OFc2T25GeTVITkQ1RnBMSlJfbkxYTkJWM2Z6TlhtUnl3amlGOWgxSmJpU1dkVkhucVJENGU4aEYyU0VmeUxzd3RHZ0lFLUdvUTlLOXdWTHEtNEdhS0p1QzdpVlhabEgxMWJiSXJCMVJYTkZBTG00OXc0Rk50V2Jvd1VfQ3JhWGZHbE9mZWNYb1dlTXhqU1ZCOGRhYUVkN1E2?oc=5"
-    },
-    {
-      "d": "05 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "\"Há um perigo real\". Criptografia que protege contas bancárias e mensagens pode estar ameaçada a curto prazo. O que está em causa?",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSkhCdU5xUFpMLXRGQTc3anhMRm9QYnZXNTFKdk9uY0FtNjFDb09mVnkwMjBxVE1uOEZRNUJrblItYVU3c2hHSEc5XzY1Y1Y3eW5vd0I5MC1lNWNRcnQxOWhIWll2QTk5RWVFR3hjMG5HeWVEVy1yRzhpN1BPOFdpWmxmWGpjM0FiSmJzMmg0Yng5SUcxVnQxdDhLaWFJS0UxbWJqOE9yTlhlY1NyMTBLVzJBRXlwWmxZTE5Gemh2U0VHZFpZNHd5Q0dCWmxYRkxISWM1WnozNWRBQVQybjk5NlJHbzlGN2huM2x3N2VMOA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUpLcVZLOGxiMlcyc1RMcTIwZW1sZTFHQjRPTEFYb0JzOXdHdWg1aDgtcEZzYXk3a2dwd3pydnhBRjJDa0w3WENadW5BNVJuSnVDUDRMYWpSNlVrelV3WWY2Ukg2YllGNEt1Tkp0UV8wVnpxUV9lcUdDRW5NMUt5RTcwXzhDdkdPYU1fRF9ib2ZnbnhoUGp2NEl6a9IBoAFBVV95cUxPTm5JZXBhd2w2QlFzeFZSdXdKS0Y2ZEJwU214OFRIcGR2U2VkbERodTlHMWpmSnd3aEgwQktuTklINTYxYV9uV1M5emJ3YkoxZUdUM2lpWWl6S3FnRzQ2VV92OEtzVlpNeFQ3RzZ1U2lCWkRUaWd5dU9DdHFBTWxrNkRhZEhpLUVjN0RBRGUxOGVUY29JSE0welRTM0NDeVpX?oc=5"
     },
     {
       "d": "05 dec",
@@ -43,27 +51,19 @@
     },
     {
       "d": "05 dec",
-      "s": "SIC Notícias",
+      "s": "Jornal de Notícias",
       "c": "Mercado",
-      "t": "Fundador da Zara ultrapassa dono da Louis Vuitton e torna-se a pessoa mais rica da Europa",
+      "t": "Amancio Ortega, fundador da Zara, é o homem mais rico da Europa",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUJRWVo2anJKeUNQRVZQbm5IWURFd1lHd2pJb25YMDZiX1FieEN4VS1DUVBOQVgyVVAtbTZhdkJmRHA3NHlrT0pmQWdaX0tVX3FhOGQ3T0ZuU2VBRDlTMU92aGhMb3E5ZDByWmx0TmgxWGpOaC1IZ1ZmT0VpTnVvclY4ek1QbEhMRlVQTVBVSUJFNGtBNWxXb0h2eTNfNEdJejRCMU5rNDN1b3UtWHU0bGkwUnhkZWZHbGUxa2NYcmxCdlpYNW53R2FFQktWSWtRX1Jtam5rSWo?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1hUMG50OER0Zll3QzN1d2V5UERzVlg2WE8xUXBtbFI1ZVB5ek9oNW5MdDB2OXdLZHNIVFlDbVp0TFlkakV4alQ5TTB0eDVleDNNRmZzZ0huODY4RmhwM2tWb1NTT0lrZTJkTXRkUHpwQ1lPMVhXQXlFdkdFaFhIeFlwREU5LUJXTXEweWZDU0Z3THNxY1FVZlJhWEVUb2JuQy1uVGx1d0x1UdIBngFBVV95cUxOWGQ4TjlmM1BNazBJQm9yaU1hWXRkeVBmbm9tamkxcWN2cFM1bjZ6dWhHOVNZOThOWG9Jd2l1cjNzb2hfRnFpVklWQkt3ZDB4aDhqVzBFR050d3ZQdnA1ajJTZzRqXzhMemNyQk5maFhyY0U4Ymp5WE93cjhRaVdWZFk1aF9zdHBnUXNyRHJrQlRQUjlkQVBVLWllaTA4QQ?oc=5"
     },
     {
       "d": "05 dec",
-      "s": "Razão Automóvel",
+      "s": "Correio da Manhã",
       "c": "Mercado",
-      "t": "Conduzimos a nova carrinha da Dacia que começa nos 23 850 euros",
+      "t": "Triângulo amoroso: o acordo inusitado que Warren Buffett tinha com as suas duas mulheres",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclBYaWNrMmRIOEI5OUJIWWNMWldpalltTHJhNlVURV9oNl9TLTBEamgwSWN1dm1XbE9iSDRmNGh6dzNueWlXRnVhSzdFSFlpZDdQNnFHSlBHMThsa1N3SE5oTXlERFR4dXNaZ25WUFFGRnNlOG16dnJwMTFtNUw3R0MtVVNvQk9NZzdMWEQtOFE1QQ?oc=5"
-    },
-    {
-      "d": "05 dec",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "O maior investidor do mundo deixa 369 mil milhões em caixa e uma lição",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMjlpWTB1NFJLNFhMbVV5MUxjUUkzYkNTbDhCdS04MUQ3MXdxZHV2Z29PcnVzNXFEWkJXWEplVTRCS1c4Tzh5NzIzTERteFd2cGF6bUtzR29HaVNrSHhLMVJJejdjdEpqaDc5dWZiNXFIbzVsQlJxNHdLYU1ad3FPSnhhR2RZVjVONThSSnd1SzNYN1VuSlRwYUxPaGhzd2VvM0JXT25zWjdmaVVkaTlodTZieHQzSGU5WTl3Yw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQei1ETjIzYkJjUmxDUUN1eHZyWHlrRmFldjV6Nnp6WGk2YnhVelVrNGJUVU1yMjlua2xqZ095c3c2U0w3TmNKMll2a0xURkE3dnMyS0tQVk9EbVZjdldaUWpqUzIwbmVPYTBhWGpEVHlsbnVEWm9jWHNpNzBZdVBkYzdEY0g2SXNnV094YWl4cEZ3dEMwUHlWUUdteUlETk56NzFyQU1sU25BVEw5QV9aZ0NXLUowT2NaQkZiSNIBtwFBVV95cUxOYzNIVjRXZ0dzeER1ZS1remFEQ2ZBeWRRa0MzVmdOTUpiMXloNmlHSkpQUnBOUTB4RE9OX0VGeFB2czhIOXIwejRCemVTaTVsS2RtaXRmUVFKNlkyZFgxZ1lVT0F3bEJLSGVNbnl6LWI3VDFMMmh2OFVmZXJXRjh6QmdhOWJBLUxBZ0M2X0pZRVphemdvZ3dpcjhMbUJ3X3ZZSXMxa3VFSG5wSjVvaDM1dXNiaTY0dms?oc=5"
     }
   ],
   "stocks": [
