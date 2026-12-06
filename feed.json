@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-06T12:51:18.322955+00:00",
+  "updated": "2026-12-06T13:57:47.938517+00:00",
   "news": [
-    {
-      "d": "06 dec",
-      "s": "SAPO",
-      "c": "Mercado",
-      "t": "Contagem decrescente para o fim dos códigos de barras no mundo",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkVRbU9mVFpDSUpPZ3JhRVRxZXY2dE44M0x0NWNBYThHU2ZyZFc5RklNMWFRTlFXa0drYjFjdkdYQWllRlFzVGRVcWZVM2Rjem5WSlViWEZuNFV3eGRSOS1SbG5INkk3VnQzTlo4Mm5GNjdyUU8tT29laVE0Z0tFdngweEE5dXNuazA0MWdza3RmOTVFRFpfVGcxaTJKR0g0ZklrTEs1T2VjYmJCUXZz?oc=5"
-    },
     {
       "d": "06 dec",
       "s": "ECO",
@@ -16,6 +8,14 @@
       "t": "Gasóleo vai voltar a superar os dois euros por litro. Gasolina também sobe para a semana",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFV1UmdBemVPYU0ybk9YcXNHVF92SUVMOHppM1lGeEhSdTlGTTNDTjhMbnlBS1o4dUxBbDdNeHFlS3ozbmFnN0pMTXhaVmdCb0NJSmFMXzh1dDlOX0Vod2JwOXMwMVo1bUFuZlJDYXBySDRmaWNfVUVuei1LZ1F0eW5aTlpNdWcwTXAtT3RSYUFDSUNEOGRoMzNQODhVdjVRVDBGYkswQlAwNkFBZTRmc3JJa2tvOFhUOWVn?oc=5"
+    },
+    {
+      "d": "06 dec",
+      "s": "SAPO",
+      "c": "Mercado",
+      "t": "Contagem decrescente para o fim dos códigos de barras no mundo",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkVRbU9mVFpDSUpPZ3JhRVRxZXY2dE44M0x0NWNBYThHU2ZyZFc5RklNMWFRTlFXa0drYjFjdkdYQWllRlFzVGRVcWZVM2Rjem5WSlViWEZuNFV3eGRSOS1SbG5INkk3VnQzTlo4Mm5GNjdyUU8tT29laVE0Z0tFdngweEE5dXNuazA0MWdza3RmOTVFRFpfVGcxaTJKR0g0ZklrTEs1T2VjYmJCUXZz?oc=5"
     },
     {
       "d": "06 dec",
@@ -51,19 +51,19 @@
     },
     {
       "d": "06 dec",
+      "s": "SAPO",
+      "c": "Mercado",
+      "t": "Nascer do SOL",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kQTg2RDNJVlo1ejA3SDRLZFRrUm1La0VzMkFYa3ZDZURqcVIzU1lCb0ZjRzQ2b3pHckR4WEw1MTR5eGkyQWFwTU1wRU5xU29KcGNKdG5rUldGYkgyWkVUdU95SkFQeTVKVUtN?oc=5"
+    },
+    {
+      "d": "06 dec",
       "s": "Diário de Notícias",
       "c": "Mercado",
       "t": "Portugal no universo de Buffett: da aviação privada ao imobiliário de luxo e uma tentativa falhada de entrar na EDP",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3plcWMxYjJqYmpvd25YUEZkMGE3YnhzZ3liMzlRbUNNOGFKczZ6T2JTaEUxckJCUDJmcFpNUEpodWU3d2ZKSWhNdlB6cHNpSVU5UVRNbWFHZjBqM1VPVy13NGE4cmVST3VrVFZiWTh1ZVl0V0NBZUxSMENqcTViYS1BekJpMTFOUk1oaFdNRHh6TV9TbzA5WEVzZng4MWNwX2hZM2VRMEJ6Tk95QXN2cTlZc3o0SWtneF8yd256dEFmMXNDeUVyNjJFQUh2TnJMLXpKTg?oc=5"
-    },
-    {
-      "d": "06 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "OCDE estima que Portugal cresça abaixo de 2% nos próximos dois anos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjNDRzZETzZ2OExyc29PRWZ1MUJ0anJOR1diWWFmWXRWckJrOWJQZ1VQSHRJTUFaTm9ad2xZcGpweUJOdHdMSnVMR1Q1SWZub3ZGRTJLUmRYQTJGal9DR0FLVEJ5eWdrM0ZTOTFaWnpIMjJ4LUx5NVItM29HM0phb1IyODFOOVpYVHBxYUpVcTdOTzkxVjVGS0h1TnNvejFHWTVnbEVsRm10ZEJCTFZnVVZB?oc=5"
     }
   ],
   "stocks": [
