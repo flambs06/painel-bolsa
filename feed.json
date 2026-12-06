@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-06T17:40:37.908148+00:00",
+  "updated": "2026-12-06T18:42:22.056176+00:00",
   "news": [
     {
       "d": "06 dec",
-      "s": "Correio da Manhã",
+      "s": "Público",
       "c": "Mercado",
-      "t": "Governo diz que contexto mudou e que se deve privatizar 100% da TAP já",
+      "t": "TAP: Governo diz que contexto mudou e que se deve privatizar já 100% da companhia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa08tRE1QYmhuNFBtcHZvUzdQMnNlYVRzS2xqQzFwUEg0SDNSb0htWWhmZ0NOVzlNb05CelUySER0NGJoWlZsQ0pWb19YMXNzS1lSUmVhYUFVOThIZTdiS2N2M2lHaFlHUHlFdjNOMGVESTZiZDZxY0FRWmlFZ3lfT1JscmpBUWpoNVVBVFlFTFlOUUNnZ1VGYnl1WDBHQ3VoMUR4Znd5ek5tdGZLZlFF?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0V2WXl4S1U5aHJGSE1oeEFmY05zVUphalRsQ09jMjZ2X19kbFBoNGZjaElHNHlJTC0ybUZibWNHTWxXaWdJU0Q3WDhqUUtRUWRScjdRTVUyZFdCamhESWNCUGZ3QkpaWWltSlh3U09aSDQtdl85bjBWS0FPd3lFak5rOWFZOUt4LW1FeF9SbFZtSTRNRGt2MWR1Ui13dnFfc3pVWndqbmF0a3NDQ2Z0U2VrSQ?oc=5"
+    },
+    {
+      "d": "06 dec",
+      "s": "ECO",
+      "c": "Mercado",
+      "t": "Morreu Filipe Pinhal, antigo presidente do BCP",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOE9DcVE4cU1QdFdoMXRfOTFZSjEzU0JfNkJkSXRqdU1lU3ZraThadkx1Zk9ob3llRi1NZ3hFLVFFTWN5Z2pBc2djQkF4NFBzdXdzamdrVXVxbWhXN3ZpNm1EVDRpWE9waWdEM2NDVXpZdUxNT01qUjZuamg5anB0LXVFWQ?oc=5"
     },
     {
       "d": "06 dec",
@@ -19,11 +27,11 @@
     },
     {
       "d": "06 dec",
-      "s": "Expresso",
+      "s": "Diário de Notícias",
       "c": "Mercado",
-      "t": "Jensen Huang respondeu mais de 200 vezes \"não me recordo\" e \"não sei\". Nvidia atrasa divulgação de resultados",
+      "t": "Contabilistas e fiscalistas contrariam Governo: IRS de 10% nas rendas acaba mesmo em 2027",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU3BYSWdKd2xoa0dYVHF2QnJZTTE1Ql81OWRBZlg4WXhvem9uOE5XbFdGaDdtT01ob2xvZU9Qb01pY3I5VzdMWmVhTXdmMmRnTjJDQ0FnX0lLeDNCeVhwN1ZjcEkzb0FxdW1LZnJWcmxGakFLdFRfZkhIMXhfcmFHT0I4c2FGTl9UUGszbFlyNGdvcjZTNlg0NzJZTjBmSFRUSXVvTnRna3pjN3hqMWdGRU85ZHdERjBWd0lNTURKczRRWHpBRFRRTjNTanlWTUJOUjlzcUdvQUNyd3ZlU0dCVWR2LWNZSEJkbnMxdjJuN0k?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlJmN3EyVHJtclNqSHdoVURJQjFIdmsxVTkzZVdFRWhpZHM4V3hFNjRuTGVQNW90WlgtOFB4MFI3a25ic1dlc1BlWjdLVzg3UF9EenY5blY4TXpmSnpuVjQtR2VTX3JJcExpQ3gtUklzNmJaLVRmLTRuUWNjRzZfY2w2TkVJV1g5Yk5LOUxhQ2FuUVM1NElZUVprQ0E4ck43NTJleDlRNjJtV2lRMkJSa21oUEc?oc=5"
     },
     {
       "d": "06 dec",
@@ -43,11 +51,11 @@
     },
     {
       "d": "06 dec",
-      "s": "Diário de Notícias",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Contabilistas e fiscalistas contrariam Governo: IRS de 10% nas rendas acaba mesmo em 2027",
+      "t": "Jensen Huang respondeu mais de 200 vezes \"não me recordo\" e \"não sei\". Nvidia atrasa divulgação de resultados",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlJmN3EyVHJtclNqSHdoVURJQjFIdmsxVTkzZVdFRWhpZHM4V3hFNjRuTGVQNW90WlgtOFB4MFI3a25ic1dlc1BlWjdLVzg3UF9EenY5blY4TXpmSnpuVjQtR2VTX3JJcExpQ3gtUklzNmJaLVRmLTRuUWNjRzZfY2w2TkVJV1g5Yk5LOUxhQ2FuUVM1NElZUVprQ0E4ck43NTJleDlRNjJtV2lRMkJSa21oUEc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU3BYSWdKd2xoa0dYVHF2QnJZTTE1Ql81OWRBZlg4WXhvem9uOE5XbFdGaDdtT01ob2xvZU9Qb01pY3I5VzdMWmVhTXdmMmRnTjJDQ0FnX0lLeDNCeVhwN1ZjcEkzb0FxdW1LZnJWcmxGakFLdFRfZkhIMXhfcmFHT0I4c2FGTl9UUGszbFlyNGdvcjZTNlg0NzJZTjBmSFRUSXVvTnRna3pjN3hqMWdGRU85ZHdERjBWd0lNTURKczRRWHpBRFRRTjNTanlWTUJOUjlzcUdvQUNyd3ZlU0dCVWR2LWNZSEJkbnMxdjJuN0k?oc=5"
     },
     {
       "d": "06 dec",
@@ -56,14 +64,6 @@
       "t": "Triângulo amoroso: o acordo inusitado que Warren Buffett tinha com as suas duas mulheres",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQei1ETjIzYkJjUmxDUUN1eHZyWHlrRmFldjV6Nnp6WGk2YnhVelVrNGJUVU1yMjlua2xqZ095c3c2U0w3TmNKMll2a0xURkE3dnMyS0tQVk9EbVZjdldaUWpqUzIwbmVPYTBhWGpEVHlsbnVEWm9jWHNpNzBZdVBkYzdEY0g2SXNnV094YWl4cEZ3dEMwUHlWUUdteUlETk56NzFyQU1sU25BVEw5QV9aZ0NXLUowT2NaQkZiSNIBtwFBVV95cUxOYzNIVjRXZ0dzeER1ZS1remFEQ2ZBeWRRa0MzVmdOTUpiMXloNmlHSkpQUnBOUTB4RE9OX0VGeFB2czhIOXIwejRCemVTaTVsS2RtaXRmUVFKNlkyZFgxZ1lVT0F3bEJLSGVNbnl6LWI3VDFMMmh2OFVmZXJXRjh6QmdhOWJBLUxBZ0M2X0pZRVphemdvZ3dpcjhMbUJ3X3ZZSXMxa3VFSG5wSjVvaDM1dXNiaTY0dms?oc=5"
-    },
-    {
-      "d": "06 dec",
-      "s": "SAPO",
-      "c": "Mercado",
-      "t": "Mariana",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaWm9Db3dLTDRXTzFvY1FZZ2I4cmx0cUFNTzVWT1lLUWczaWpkYnlidGt0ZUxydTlYdkhEX2djb2NKdWVEd1hpcDVCbjFyd0ZqcWhFdjY5QzAxTzJQTHJGbWtWWll0dmFrYllXaWliaHM?oc=5"
     }
   ],
   "stocks": [
