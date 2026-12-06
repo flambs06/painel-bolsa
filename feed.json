@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:42:16.835436+00:00",
+  "updated": "2026-12-06T17:40:37.908148+00:00",
   "news": [
     {
       "d": "06 dec",
@@ -19,14 +19,6 @@
     },
     {
       "d": "06 dec",
-      "s": "SAPO",
-      "c": "Mercado",
-      "t": "Contagem decrescente para o fim dos códigos de barras no mundo",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkVRbU9mVFpDSUpPZ3JhRVRxZXY2dE44M0x0NWNBYThHU2ZyZFc5RklNMWFRTlFXa0drYjFjdkdYQWllRlFzVGRVcWZVM2Rjem5WSlViWEZuNFV3eGRSOS1SbG5INkk3VnQzTlo4Mm5GNjdyUU8tT29laVE0Z0tFdngweEE5dXNuazA0MWdza3RmOTVFRFpfVGcxaTJKR0g0ZklrTEs1T2VjYmJCUXZz?oc=5"
-    },
-    {
-      "d": "06 dec",
       "s": "Expresso",
       "c": "Mercado",
       "t": "Jensen Huang respondeu mais de 200 vezes \"não me recordo\" e \"não sei\". Nvidia atrasa divulgação de resultados",
@@ -35,11 +27,11 @@
     },
     {
       "d": "06 dec",
-      "s": "Diário de Notícias",
+      "s": "SAPO",
       "c": "Mercado",
-      "t": "Contabilistas e fiscalistas contrariam Governo: IRS de 10% nas rendas acaba mesmo em 2027",
+      "t": "Contagem decrescente para o fim dos códigos de barras no mundo",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlJmN3EyVHJtclNqSHdoVURJQjFIdmsxVTkzZVdFRWhpZHM4V3hFNjRuTGVQNW90WlgtOFB4MFI3a25ic1dlc1BlWjdLVzg3UF9EenY5blY4TXpmSnpuVjQtR2VTX3JJcExpQ3gtUklzNmJaLVRmLTRuUWNjRzZfY2w2TkVJV1g5Yk5LOUxhQ2FuUVM1NElZUVprQ0E4ck43NTJleDlRNjJtV2lRMkJSa21oUEc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkVRbU9mVFpDSUpPZ3JhRVRxZXY2dE44M0x0NWNBYThHU2ZyZFc5RklNMWFRTlFXa0drYjFjdkdYQWllRlFzVGRVcWZVM2Rjem5WSlViWEZuNFV3eGRSOS1SbG5INkk3VnQzTlo4Mm5GNjdyUU8tT29laVE0Z0tFdngweEE5dXNuazA0MWdza3RmOTVFRFpfVGcxaTJKR0g0ZklrTEs1T2VjYmJCUXZz?oc=5"
     },
     {
       "d": "06 dec",
@@ -51,11 +43,11 @@
     },
     {
       "d": "06 dec",
-      "s": "SIC Notícias",
+      "s": "Diário de Notícias",
       "c": "Mercado",
-      "t": "Portugueses atravessam fronteira para comprar bacalhau mais barato na Galiza",
+      "t": "Contabilistas e fiscalistas contrariam Governo: IRS de 10% nas rendas acaba mesmo em 2027",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUC1uQVdJc2o3S2o4cEhHczFLaHpKN3FfWWpLT2VPQnpPZHhVWGc2MklCbjdSQ2dQZDhxN29zMERUTkRiNlRibmlfZkFyVjhGVlNXbGdWTGtiTU5NUDFlSXk4bjZwMEtnTWZCdnJYTThVUWtKbVdzQkx5OWVNTDJRQU9qT3VhRHNTQmtzVXNKeGhLYjVwMWw1MzdXR3U0N3R6eXFPUmI0dDBhQjk2MV9hYjJCSnI0aU5kRktKQ2lqNURGMy16X1JKMVFR?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlJmN3EyVHJtclNqSHdoVURJQjFIdmsxVTkzZVdFRWhpZHM4V3hFNjRuTGVQNW90WlgtOFB4MFI3a25ic1dlc1BlWjdLVzg3UF9EenY5blY4TXpmSnpuVjQtR2VTX3JJcExpQ3gtUklzNmJaLVRmLTRuUWNjRzZfY2w2TkVJV1g5Yk5LOUxhQ2FuUVM1NElZUVprQ0E4ck43NTJleDlRNjJtV2lRMkJSa21oUEc?oc=5"
     },
     {
       "d": "06 dec",
@@ -64,6 +56,14 @@
       "t": "Triângulo amoroso: o acordo inusitado que Warren Buffett tinha com as suas duas mulheres",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQei1ETjIzYkJjUmxDUUN1eHZyWHlrRmFldjV6Nnp6WGk2YnhVelVrNGJUVU1yMjlua2xqZ095c3c2U0w3TmNKMll2a0xURkE3dnMyS0tQVk9EbVZjdldaUWpqUzIwbmVPYTBhWGpEVHlsbnVEWm9jWHNpNzBZdVBkYzdEY0g2SXNnV094YWl4cEZ3dEMwUHlWUUdteUlETk56NzFyQU1sU25BVEw5QV9aZ0NXLUowT2NaQkZiSNIBtwFBVV95cUxOYzNIVjRXZ0dzeER1ZS1remFEQ2ZBeWRRa0MzVmdOTUpiMXloNmlHSkpQUnBOUTB4RE9OX0VGeFB2czhIOXIwejRCemVTaTVsS2RtaXRmUVFKNlkyZFgxZ1lVT0F3bEJLSGVNbnl6LWI3VDFMMmh2OFVmZXJXRjh6QmdhOWJBLUxBZ0M2X0pZRVphemdvZ3dpcjhMbUJ3X3ZZSXMxa3VFSG5wSjVvaDM1dXNiaTY0dms?oc=5"
+    },
+    {
+      "d": "06 dec",
+      "s": "SAPO",
+      "c": "Mercado",
+      "t": "Mariana",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaWm9Db3dLTDRXTzFvY1FZZ2I4cmx0cUFNTzVWT1lLUWczaWpkYnlidGt0ZUxydTlYdkhEX2djb2NKdWVEd1hpcDVCbjFyd0ZqcWhFdjY5QzAxTzJQTHJGbWtWWll0dmFrYllXaWliaHM?oc=5"
     }
   ],
   "stocks": [
