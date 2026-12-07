@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:11:12.487188+00:00",
+  "updated": "2026-12-07T11:53:13.299457+00:00",
   "news": [
     {
       "d": "07 dec",
@@ -43,11 +43,11 @@
     },
     {
       "d": "07 dec",
-      "s": "Correio da Manhã",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Investimento milionário em IA pode ter os dias contados",
+      "t": "Petróleo sobe com hostilidades no Médio Oriente a pressionar o fornecimento",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNanZIYnZnWTljczlTSWs3Q0VpdUJuRXh2cXRGT3R2ZkR4dTRTNU13SE5xQjZCVGFBMzNJOXRLek9mbUFTMm9yQmJGSUFSM003TXFKZVZ0OVVwbmw4WGdmdUJzcnZRWlllZ2pEcEszaElQcXFzQ3gyZ0o2RjZCdXdGRkRvY0FIT25ydFpHdmZvZzRCNWZoOVhoRHVHVkHSAZcBQVVfeXFMUFRFNEdfTkFIaUVBUVFIeTNXcENGT1ZoNkZIUXB0Z3RmSkxlZ1B3c21xV0lfRWdkWlZEWXIzU1RZcXhIc19VQWNnajZNQTdHbTRwRHgtYlJWdE5DTTJzX2F5WndrdnIzaDVxSTl2b2lBc2wwQWQtT3JRN1ZVZTZPNU1WYjlpcDYyOFpybFFhRXZoQ0JyRkVNbw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSE80RFlVLTBfZE9adFlGMDd2RjZacWtLUEEzT01HTDBDaFRvQ0dhb1hxcmJ6cUNTRUdRTjJJRC1NUjR5Y0l0aGdyclBkbDk4X3dqbkFfLXRjLV9GY0VmN181ZEwtdzc2N2NKei1SZ1FWTGYybDh2dlJPOHZPN0t3S0s0Ym5XdnZlWnFGV090ck1Xcm1CT2wtSDVCMklibkpKRnpVT1U1bVlGRDFkMFJwbktaeU5yMm9nd3NjVl9ybmp5UWFlT1c0WEhGdEhoR2UyTzFKMWN3?oc=5"
     },
     {
       "d": "07 dec",
@@ -61,9 +61,9 @@
       "d": "07 dec",
       "s": "Correio da Manhã",
       "c": "Mercado",
-      "t": "Botijas de gás butano aproximam-se dos 50 euros",
+      "t": "Investimento milionário em IA pode ter os dias contados",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2E5TDNqSmQyUjlDd1doaUVxZ3V2bzVaTTd4a1ZPOWVTeTlqaG1HYngwMGxLbHVBTlcweTRiSW9zTER0Um44TU1xMzJVQVpHYkh1TFotYjVmTHZ2dldLVWxSX1V1MjY2bGxDbTJ4dVVVVUZhR0NLVy1fRzZhSl9BS3Q4NUdkcFlNUmYxbWd6eGI5d9IBjAFBVV95cUxOTTA5aUYwVEZWS0JnZHQxekxTamdWQWVSeXNUWEtjNTRwcUpicVNCRmdSUTQxQW5SdkV4VGpGTUxmak5ZMTdoM0FIMGdLakN4ODNpSXNEUzhueERaNVBzcTBjTEE5SlVaTkFYeGs0Y1AxSVhhaU1uME5Dd3pkMWNsY09TVVV0U3hTUFRIWA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNanZIYnZnWTljczlTSWs3Q0VpdUJuRXh2cXRGT3R2ZkR4dTRTNU13SE5xQjZCVGFBMzNJOXRLek9mbUFTMm9yQmJGSUFSM003TXFKZVZ0OVVwbmw4WGdmdUJzcnZRWlllZ2pEcEszaElQcXFzQ3gyZ0o2RjZCdXdGRkRvY0FIT25ydFpHdmZvZzRCNWZoOVhoRHVHVkHSAZcBQVVfeXFMUFRFNEdfTkFIaUVBUVFIeTNXcENGT1ZoNkZIUXB0Z3RmSkxlZ1B3c21xV0lfRWdkWlZEWXIzU1RZcXhIc19VQWNnajZNQTdHbTRwRHgtYlJWdE5DTTJzX2F5WndrdnIzaDVxSTl2b2lBc2wwQWQtT3JRN1ZVZTZPNU1WYjlpcDYyOFpybFFhRXZoQ0JyRkVNbw?oc=5"
     }
   ],
   "stocks": [
@@ -96,18 +96,18 @@
       "v": -2.17
     },
     {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "up",
-      "x": "Variação de +1.75% na última sessão.",
-      "v": 1.75
-    },
-    {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "dn",
       "x": "Variação de -1.65% na última sessão.",
       "v": -1.65
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "up",
+      "x": "Variação de +1.56% na última sessão.",
+      "v": 1.56
     },
     {
       "k": "BMW.DE",
@@ -117,11 +117,11 @@
       "v": 1.08
     },
     {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
       "d": "up",
-      "x": "Variação de +0.47% na última sessão.",
-      "v": 0.47
+      "x": "Variação de +0.83% na última sessão.",
+      "v": 0.83
     }
   ]
 }
