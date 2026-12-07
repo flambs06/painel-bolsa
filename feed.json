@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:53:22.181256+00:00",
+  "updated": "2026-12-07T22:57:14.128937+00:00",
   "news": [
     {
       "d": "07 dec",
@@ -8,6 +8,14 @@
       "t": "Quem gastar água em excesso terá mais uma taxa a pagar na fatura",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFhJTGRhQXFscjJIUXd0YkM0aUFHYXVMMXBGazFsTFFLQ2NmcW94X3FYMmNqa19SWkdXanAtSmw1WHRreTFOZ3ZNeDY1czNpWlR6MmJfa0tVdlltZ0E2MzFPRmhxejhhTmZwS08taWF0aF80LVo0UFhCYVlVNWZHaUxnQk5OZzBQZ3Raa25Mck5IazRJUjlxOWNFWjVEdEkxdFpJWFdlYnJvQjQ?oc=5"
+    },
+    {
+      "d": "07 dec",
+      "s": "Doutor Finanças",
+      "c": "Mercado",
+      "t": "Rendas moderadas e IRS a 10%: o custo de mudar as regras seis meses depois",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHVTX1Z1TDAta2doNFBURUc0SlJaRjNtY1BqT0g4Sk5zYXlQRXhYSlI5UVNzdElFRUl3d1FxZ0pILU9jbm5Hei1VNWh6ckRrdlpWZDJwRTlpYlVnVVZJSWdhM0NSTmo4VUxDQlk5NmFZcV9RZW5TM0FQUnBEX29RUWZWUVRmdkpOVTFNSWRlcWZYa3B1bnJ4b21qdjJtRzFJQk9EcS1QdXJkUEtmcDlPWDA4ZXZaUQ?oc=5"
     },
     {
       "d": "07 dec",
@@ -27,14 +35,6 @@
     },
     {
       "d": "07 dec",
-      "s": "Doutor Finanças",
-      "c": "Mercado",
-      "t": "Rendas moderadas e IRS a 10%: o custo de mudar as regras seis meses depois",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHVTX1Z1TDAta2doNFBURUc0SlJaRjNtY1BqT0g4Sk5zYXlQRXhYSlI5UVNzdElFRUl3d1FxZ0pILU9jbm5Hei1VNWh6ckRrdlpWZDJwRTlpYlVnVVZJSWdhM0NSTmo4VUxDQlk5NmFZcV9RZW5TM0FQUnBEX29RUWZWUVRmdkpOVTFNSWRlcWZYa3B1bnJ4b21qdjJtRzFJQk9EcS1QdXJkUEtmcDlPWDA4ZXZaUQ?oc=5"
-    },
-    {
-      "d": "07 dec",
       "s": "SIC Notícias",
       "c": "Mercado",
       "t": "Janeiro traz (mais um) aumento: preços Via Verde vão aumentar entre 50 cêntimos e mais de 5,50 euros",
@@ -51,19 +51,19 @@
     },
     {
       "d": "07 dec",
-      "s": "Jornal de Negócios",
+      "s": "Euronews.com",
       "c": "Mercado",
-      "t": "A sua semana dia a dia: Revisão do PIB da Zona Euro, Fed e inflação nos EUA",
+      "t": "Bolsas dos EUA passam a negociar 24 horas por dia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0k0YTFOWXdHeWdmYl96YTRjRVU4ejNSTVFIWk4xX0lrTFpGR3ltVjBnVWJINjlKZ0czSVJiZzVTMUxrVGlGTWpocGg5Zmc2MDF5UDY0TndXWTVaWE9rbHFkR3MzUEptWXN6emVRcWpCX0FlYmMxdmxpMHkxVk1VeEZpYllFcHJZODF0aFBsT05QNmpjUWFBQXpkRDRrNGRUR0xiV1NjUzE1V3EzQlRxVFE1cG9Eb2llcjRCWDB2bw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWJ5dVBBUFdKdjU2NlE3TENCSDctY3R6a0JxU1NIeENpQUhPbWx5eE92clVZdFFULXRFZ1YxNzlYVVZHN0tONDBkZEF1eHpES3BSR2RXcDhXek84Qmh4RlM2UTN0MUlvRGlNMHFXSTBvR0ZGdDdyMV9EZ2VJVGZPNFlxckQzYkdvSHYzZXowd0hMWVQxNVBNdHdHem9zVnZuWDNJ?oc=5"
     },
     {
       "d": "07 dec",
-      "s": "Público",
+      "s": "ZAP Notícias",
       "c": "Mercado",
-      "t": "Wall Street começou a abrir por 23 horas e a Nvidia estreou-se com nova descida",
+      "t": "Jensen Huang fez lembrar Carlos Costa e Vítor Constâncio",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM3pDNXdPMkUxY2ZDMUlaWklFWnpoaFZYWksyZ2JydFBKMHlHT0REOU9iZkszS3o4QXAxLUxMb2JGSHA5REh5SjZQU2ZWT0I0TV9LYUo0VktkWHVLOEphUFBtekpDRGlVWVRIVm9meFdjcEtmY0FuQU1KcUZpZ2hXcVNGV2ZJTzZpQTlKV2VQck5GZjZTTmpCX3ljM0xrQ1dqM0pzUWZQM19DWE0zU1FXTWdtcUZfSkh6SlRZRXg0a00?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5reEZtQWJ2bC1oX3p6VnpoalJSN1RDeE9fV0tITGhMTVZsUllIcGtuYTF3S3BPSkVEd2thRU0zR1RXSTlEZDNTWkNZd0J5b2lFaHJUUi0zLVB5Y2EtS1VydlRlcXY4bmsyaTdHbVFXQ1cxa1R0Zzk5Wm9B?oc=5"
     }
   ],
   "stocks": [
