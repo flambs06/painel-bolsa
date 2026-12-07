@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:08:28.458911+00:00",
+  "updated": "2026-12-07T20:50:31.416144+00:00",
   "news": [
     {
       "d": "07 dec",
@@ -11,11 +11,19 @@
     },
     {
       "d": "07 dec",
-      "s": "Jornal de Negócios",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Nvidia e Tesla pressionam Wall Street. Petróleo desce em sessão marcada pela volatilidade",
+      "t": "Divergências financeiras fazem cair negócio entre Tesla e SpaceX",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSE80RFlVLTBfZE9adFlGMDd2RjZacWtLUEEzT01HTDBDaFRvQ0dhb1hxcmJ6cUNTRUdRTjJJRC1NUjR5Y0l0aGdyclBkbDk4X3dqbkFfLXRjLV9GY0VmN181ZEwtdzc2N2NKei1SZ1FWTGYybDh2dlJPOHZPN0t3S0s0Ym5XdnZlWnFGV090ck1Xcm1CT2wtSDVCMklibkpKRnpVT1U1bVlGRDFkMFJwbktaeU5yMm9nd3NjVl9ybmp5UWFlT1c0WEhGdEhoR2UyTzFKMWN3?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME10c3BwbnlGdWpnMk9aVHVQZVQxVHdOQ1MyNjRoUTNTZ2NrSFloOUc4bms5RmVsQ3lrVzJNLW5VSkktQmVYUmk0T1RlRk5sV0dTZzYxZ0NYWXAwN3lqeFdnWnNjVUVwSm9iY2tZY1ZyVG1PXzVieFNEZS1NQWVxbGVreFRSd05rSEozcjUyYUZOOS12MGh3ekluY2tKYW1QckRYM1N1UGhncHZHWWIyN0hFbXdRekdsN3NZVU92cw?oc=5"
+    },
+    {
+      "d": "07 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDkzcG52SV9xSVdsZk1NR2pfRTI4VFQ2dzNPM1RKTFQ1Ny1VMjZyMnhGNFlFeFItcUFyWG5kbWdpRUhZc0ZZdEhvaFRHR1dyczVtU3RFcGg4LVI2QWs3WURwNkxMOW9OY1hNekEwNDZOaUZzSzQtSEotVTlqYWlEWTNVYzJwTklGaWFSWHNFbmdqX3Fnbk1GVjlRelBISXh6ZkF0STNrVnJfcFo0dzJqV3lhekdTelV2Q2R6QVZKaWhMeFg4MTlmT194RQ?oc=5"
     },
     {
       "d": "07 dec",
@@ -27,11 +35,11 @@
     },
     {
       "d": "07 dec",
-      "s": "Expresso",
+      "s": "SIC Notícias",
       "c": "Mercado",
-      "t": "Divergências financeiras fazem cair negócio entre Tesla e SpaceX",
+      "t": "Janeiro traz (mais um) aumento: preços Via Verde vão aumentar entre 50 cêntimos e mais de 5,50 euros",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME10c3BwbnlGdWpnMk9aVHVQZVQxVHdOQ1MyNjRoUTNTZ2NrSFloOUc4bms5RmVsQ3lrVzJNLW5VSkktQmVYUmk0T1RlRk5sV0dTZzYxZ0NYWXAwN3lqeFdnWnNjVUVwSm9iY2tZY1ZyVG1PXzVieFNEZS1NQWVxbGVreFRSd05rSEozcjUyYUZOOS12MGh3ekluY2tKYW1QckRYM1N1UGhncHZHWWIyN0hFbXdRekdsN3NZVU92cw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmpoc1hPdFFyd01lcV9faW9XWjFRR094alBES3dRUzFfM3otUlNGU21OblBWMU5VbmhoNk5OT0FGRUhzX1Y3dU40YkVvV3Q1VDlLMjhvdmQ1bExTM3FmMHZvZ0cweG8ybE95M18wZm1OTm5ybmNwdl9kNnVGS193WVY0b084NEljb1JPUjN5X1J6bHpIaFQ2aW5BMXF5REx3SUp3SDI5R25HTUhiTlZaaTNoU0RoX1VEYzRSZUdzUmZya1RJSmc?oc=5"
     },
     {
       "d": "07 dec",
@@ -43,19 +51,11 @@
     },
     {
       "d": "07 dec",
-      "s": "SIC Notícias",
-      "c": "Mercado",
-      "t": "Via Verde volta a aumentar preços em janeiro: alguns serviços ficam quase um terço mais caros",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmpoc1hPdFFyd01lcV9faW9XWjFRR094alBES3dRUzFfM3otUlNGU21OblBWMU5VbmhoNk5OT0FGRUhzX1Y3dU40YkVvV3Q1VDlLMjhvdmQ1bExTM3FmMHZvZ0cweG8ybE95M18wZm1OTm5ybmNwdl9kNnVGS193WVY0b084NEljb1JPUjN5X1J6bHpIaFQ2aW5BMXF5REx3SUp3SDI5R25HTUhiTlZaaTNoU0RoX1VEYzRSZUdzUmZya1RJSmc?oc=5"
-    },
-    {
-      "d": "07 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Stadler quer adiar para o verão entrega à CP dos novos comboios",
+      "t": "A sua semana dia a dia: Revisão do PIB da Zona Euro, Fed e inflação nos EUA",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTXhQU3VPZ0RnQzBkMHhFRXJPSVVxRmlCTHBHdHBSOGVfdDU5VXk2QVB3a1lpclVfcmZuMGsxT2VoMXdOMWJtMTVrUnJSUTRwb29nX0V6a1pOZ3lrc3MxSzUzTVpITGc1bDlUVVBMa0JOU2stYkFfQ081c3AwVlBYUkJHN0NQamFVa1owTW1kS21TSVcwSVBuWTBFR2xYc2FiYnNXV1RIUU5na19welhJcm11YmhlbTF1Z3pIdlJ5cVVjdw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0k0YTFOWXdHeWdmYl96YTRjRVU4ejNSTVFIWk4xX0lrTFpGR3ltVjBnVWJINjlKZ0czSVJiZzVTMUxrVGlGTWpocGg5Zmc2MDF5UDY0TndXWTVaWE9rbHFkR3MzUEptWXN6emVRcWpCX0FlYmMxdmxpMHkxVk1VeEZpYllFcHJZODF0aFBsT05QNmpjUWFBQXpkRDRrNGRUR0xiV1NjUzE1V3EzQlRxVFE1cG9Eb2llcjRCWDB2bw?oc=5"
     },
     {
       "d": "07 dec",
@@ -71,29 +71,29 @@
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "dn",
-      "x": "Variação de -10.71% na última sessão.",
-      "v": -10.71
+      "x": "Variação de -10.14% na última sessão.",
+      "v": -10.14
     },
     {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de -6.48% na última sessão.",
-      "v": -6.48
+      "x": "Variação de -5.95% na última sessão.",
+      "v": -5.95
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +4.24% na última sessão.",
-      "v": 4.24
+      "x": "Variação de +4.33% na última sessão.",
+      "v": 4.33
     },
     {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
       "d": "up",
-      "x": "Variação de +1.19% na última sessão.",
-      "v": 1.19
+      "x": "Variação de +1.87% na última sessão.",
+      "v": 1.87
     },
     {
       "k": "SIE.DE",
@@ -110,18 +110,18 @@
       "v": -0.96
     },
     {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
       "d": "up",
       "x": "Variação de +0.88% na última sessão.",
       "v": 0.88
     },
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
       "d": "up",
-      "x": "Variação de +0.56% na última sessão.",
-      "v": 0.56
+      "x": "Variação de +0.88% na última sessão.",
+      "v": 0.88
     }
   ]
 }
