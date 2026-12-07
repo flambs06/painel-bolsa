@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:57:14.128937+00:00",
+  "updated": "2026-12-07T23:55:09.172123+00:00",
   "news": [
     {
       "d": "07 dec",
@@ -11,11 +11,11 @@
     },
     {
       "d": "07 dec",
-      "s": "Doutor Finanças",
+      "s": "Idealista",
       "c": "Mercado",
-      "t": "Rendas moderadas e IRS a 10%: o custo de mudar as regras seis meses depois",
+      "t": "IRS de 10% nas rendas acaba mesmo sem IVA zero, dizem fiscalistas",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHVTX1Z1TDAta2doNFBURUc0SlJaRjNtY1BqT0g4Sk5zYXlQRXhYSlI5UVNzdElFRUl3d1FxZ0pILU9jbm5Hei1VNWh6ckRrdlpWZDJwRTlpYlVnVVZJSWdhM0NSTmo4VUxDQlk5NmFZcV9RZW5TM0FQUnBEX29RUWZWUVRmdkpOVTFNSWRlcWZYa3B1bnJ4b21qdjJtRzFJQk9EcS1QdXJkUEtmcDlPWDA4ZXZaUQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWtmV3NXZV9ubWlybU54RmlablRLbGdnNzJKWHlUU09DQ2FaMDNLNjJ2LWRvVldaNGNqUDBBQ0dzNzBxTUhsdnNDVmRiWDgzSUpUOG95LUszYTAzLTNwUm42UW0yX1JCQ3BGdzVPOFRQLU9mcGxVd2lhQ1JsdVl1WUw0Y0dUVEhrLU5LRW4zZVYtZzJWSUt5UjdxdFhGZGttWHl3ZktUQ0pjQ25sWjYwV0hEYlNXTmRlN2lzOTlZS2hoY0RsSS1CMGM2Tzk?oc=5"
     },
     {
       "d": "07 dec",
@@ -35,14 +35,6 @@
     },
     {
       "d": "07 dec",
-      "s": "SIC Notícias",
-      "c": "Mercado",
-      "t": "Janeiro traz (mais um) aumento: preços Via Verde vão aumentar entre 50 cêntimos e mais de 5,50 euros",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmpoc1hPdFFyd01lcV9faW9XWjFRR094alBES3dRUzFfM3otUlNGU21OblBWMU5VbmhoNk5OT0FGRUhzX1Y3dU40YkVvV3Q1VDlLMjhvdmQ1bExTM3FmMHZvZ0cweG8ybE95M18wZm1OTm5ybmNwdl9kNnVGS193WVY0b084NEljb1JPUjN5X1J6bHpIaFQ2aW5BMXF5REx3SUp3SDI5R25HTUhiTlZaaTNoU0RoX1VEYzRSZUdzUmZya1RJSmc?oc=5"
-    },
-    {
-      "d": "07 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "Natal aperta a carteira dos portugueses mas só até aos 524 euros",
@@ -51,19 +43,27 @@
     },
     {
       "d": "07 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Janeiro traz (mais um) aumento: preços Via Verde vão aumentar entre 50 cêntimos e mais de 5,50 euros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmpoc1hPdFFyd01lcV9faW9XWjFRR094alBES3dRUzFfM3otUlNGU21OblBWMU5VbmhoNk5OT0FGRUhzX1Y3dU40YkVvV3Q1VDlLMjhvdmQ1bExTM3FmMHZvZ0cweG8ybE95M18wZm1OTm5ybmNwdl9kNnVGS193WVY0b084NEljb1JPUjN5X1J6bHpIaFQ2aW5BMXF5REx3SUp3SDI5R25HTUhiTlZaaTNoU0RoX1VEYzRSZUdzUmZya1RJSmc?oc=5"
+    },
+    {
+      "d": "07 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "A sua semana dia a dia: Revisão do PIB da Zona Euro, Fed e inflação nos EUA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0k0YTFOWXdHeWdmYl96YTRjRVU4ejNSTVFIWk4xX0lrTFpGR3ltVjBnVWJINjlKZ0czSVJiZzVTMUxrVGlGTWpocGg5Zmc2MDF5UDY0TndXWTVaWE9rbHFkR3MzUEptWXN6emVRcWpCX0FlYmMxdmxpMHkxVk1VeEZpYllFcHJZODF0aFBsT05QNmpjUWFBQXpkRDRrNGRUR0xiV1NjUzE1V3EzQlRxVFE1cG9Eb2llcjRCWDB2bw?oc=5"
+    },
+    {
+      "d": "07 dec",
       "s": "Euronews.com",
       "c": "Mercado",
       "t": "Bolsas dos EUA passam a negociar 24 horas por dia",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWJ5dVBBUFdKdjU2NlE3TENCSDctY3R6a0JxU1NIeENpQUhPbWx5eE92clVZdFFULXRFZ1YxNzlYVVZHN0tONDBkZEF1eHpES3BSR2RXcDhXek84Qmh4RlM2UTN0MUlvRGlNMHFXSTBvR0ZGdDdyMV9EZ2VJVGZPNFlxckQzYkdvSHYzZXowd0hMWVQxNVBNdHdHem9zVnZuWDNJ?oc=5"
-    },
-    {
-      "d": "07 dec",
-      "s": "ZAP Notícias",
-      "c": "Mercado",
-      "t": "Jensen Huang fez lembrar Carlos Costa e Vítor Constâncio",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5reEZtQWJ2bC1oX3p6VnpoalJSN1RDeE9fV0tITGhMTVZsUllIcGtuYTF3S3BPSkVEd2thRU0zR1RXSTlEZDNTWkNZd0J5b2lFaHJUUi0zLVB5Y2EtS1VydlRlcXY4bmsyaTdHbVFXQ1cxa1R0Zzk5Wm9B?oc=5"
     }
   ],
   "stocks": [
@@ -103,25 +103,25 @@
       "v": 1.04
     },
     {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "dn",
-      "x": "Variação de -1.03% na última sessão.",
-      "v": -1.03
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "up",
+      "x": "Variação de +0.83% na última sessão.",
+      "v": 0.83
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +0.29% na última sessão.",
+      "v": 0.29
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -0.96% na última sessão.",
-      "v": -0.96
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +0.88% na última sessão.",
-      "v": 0.88
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
