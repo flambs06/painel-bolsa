@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:01:51.682735+00:00",
+  "updated": "2026-12-08T17:52:25.837864+00:00",
   "news": [
     {
       "d": "08 dec",
@@ -27,14 +27,6 @@
     },
     {
       "d": "08 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Sem IVA zero, rendas moderadas têm IRS de 10%? Nem os especialistas se entendem",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTkpiTlBhWE9PLWpONlBoQzNCZWdGUkdQcl93bnJOOFRhV2tzVjJQTUU0YlZQcWkwa1VpMW5fdEsxanRRd1FtNlFRblVtYU5ZdkhfTzNRLW5PeDVrR1BnbTgwUE9CY2VNeThqbnJKeDI1Q0ZKQ21NVlVBX01Nd0FINkh4dWFxMDB3Mmthc1I5S1QtbHJKeXhVTDAyRmRQTDlROWFsb3JSbXNReDlGSDlYUndJRHk?oc=5"
-    },
-    {
-      "d": "08 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Maior fusão de sempre cai por terra. Tesla e SpaceX desistem de aliança",
@@ -48,6 +40,14 @@
       "t": "Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUpUU1JXVDh1Z0UyMFJKYjlSRzFGVVlPSDNWSXBYX0ZZalB1QzdHSnp6QjB2SUpxankxalJuR1F6Z0pfTkxLQy1xM2pjS09KUGpLUG9iLTVuc1ZPM2pXODdTNzRYUkRWOU1naDktOFV4M3l2ZDhhQWJvMkF2aThmZmx3N2pQVzVpR1BLZkZyWHF6ZC04dlFBenpBLVVmdVRaM1F2Q0d1OUYzNnBYWHF1NVkyc3g?oc=5"
+    },
+    {
+      "d": "08 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Sem IVA zero, rendas moderadas têm IRS de 10%? Nem os especialistas se entendem",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTkpiTlBhWE9PLWpONlBoQzNCZWdGUkdQcl93bnJOOFRhV2tzVjJQTUU0YlZQcWkwa1VpMW5fdEsxanRRd1FtNlFRblVtYU5ZdkhfTzNRLW5PeDVrR1BnbTgwUE9CY2VNeThqbnJKeDI1Q0ZKQ21NVlVBX01Nd0FINkh4dWFxMDB3Mmthc1I5S1QtbHJKeXhVTDAyRmRQTDlROWFsb3JSbXNReDlGSDlYUndJRHk?oc=5"
     },
     {
       "d": "08 dec",
@@ -68,60 +68,60 @@
   ],
   "stocks": [
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "dn",
-      "x": "Variação de -3.28% na última sessão.",
-      "v": -3.28
-    },
-    {
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "up",
-      "x": "Variação de +1.91% na última sessão.",
-      "v": 1.91
+      "x": "Variação de +3.19% na última sessão.",
+      "v": 3.19
     },
     {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
       "d": "dn",
-      "x": "Variação de -1.30% na última sessão.",
-      "v": -1.3
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "up",
-      "x": "Variação de +1.30% na última sessão.",
-      "v": 1.3
+      "x": "Variação de -2.55% na última sessão.",
+      "v": -2.55
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +1.25% na última sessão.",
-      "v": 1.25
-    },
-    {
-      "k": "BMW.DE",
-      "n": "BAYERISCHE MOTOREN WERKE AG   S",
-      "d": "dn",
-      "x": "Variação de -1.21% na última sessão.",
-      "v": -1.21
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -1.00% na última sessão.",
-      "v": -1.0
+      "x": "Variação de +2.15% na última sessão.",
+      "v": 2.15
     },
     {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "up",
-      "x": "Variação de +0.96% na última sessão.",
-      "v": 0.96
+      "x": "Variação de +1.88% na última sessão.",
+      "v": 1.88
+    },
+    {
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "dn",
+      "x": "Variação de -1.39% na última sessão.",
+      "v": -1.39
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "up",
+      "x": "Variação de +0.91% na última sessão.",
+      "v": 0.91
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "up",
+      "x": "Variação de +0.88% na última sessão.",
+      "v": 0.88
+    },
+    {
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
+      "d": "dn",
+      "x": "Variação de -0.34% na última sessão.",
+      "v": -0.34
     }
   ]
 }
