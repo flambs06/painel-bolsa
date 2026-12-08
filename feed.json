@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:57:31.186442+00:00",
+  "updated": "2026-12-08T16:01:51.682735+00:00",
   "news": [
     {
       "d": "08 dec",
@@ -43,6 +43,14 @@
     },
     {
       "d": "08 dec",
+      "s": "ECO",
+      "c": "Mercado",
+      "t": "Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUpUU1JXVDh1Z0UyMFJKYjlSRzFGVVlPSDNWSXBYX0ZZalB1QzdHSnp6QjB2SUpxankxalJuR1F6Z0pfTkxLQy1xM2pjS09KUGpLUG9iLTVuc1ZPM2pXODdTNzRYUkRWOU1naDktOFV4M3l2ZDhhQWJvMkF2aThmZmx3N2pQVzVpR1BLZkZyWHF6ZC04dlFBenpBLVVmdVRaM1F2Q0d1OUYzNnBYWHF1NVkyc3g?oc=5"
+    },
+    {
+      "d": "08 dec",
       "s": "Notícias ao Minuto",
       "c": "Mercado",
       "t": "Confirma-se! Combustíveis ficaram mais caros esta semana. Mas quanto?",
@@ -51,77 +59,69 @@
     },
     {
       "d": "08 dec",
-      "s": "ZAP Notícias",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Jensen Huang fez lembrar Carlos Costa e Vítor Constâncio",
+      "t": "Wall Street volta a ceder ao peso das tecnológicas. Nvidia desce quase 6%, Tesla afunda 10%",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5reEZtQWJ2bC1oX3p6VnpoalJSN1RDeE9fV0tITGhMTVZsUllIcGtuYTF3S3BPSkVEd2thRU0zR1RXSTlEZDNTWkNZd0J5b2lFaHJUUi0zLVB5Y2EtS1VydlRlcXY4bmsyaTdHbVFXQ1cxa1R0Zzk5Wm9B?oc=5"
-    },
-    {
-      "d": "08 dec",
-      "s": "Jornal de Notícias",
-      "c": "Mercado",
-      "t": "Natal aperta a carteira dos portugueses mas só até aos 524 euros",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFNwNUJTM1ZId1VaMG1jWEk0ZUh3Y1k5NW9aVDVpYjZ5N1JFdUkyNEY1NnBKSHBvUUNXWFhuMmFESG9tRVByRzFWQWJPMFhrMWYwejFsZ2d2MEsyRFdsM0VnS1pVZy1UOV9Ga0xQMW1wb0pkMlNQTm9jemRIcFdwaWhYdjBfQVhJUm1fc29lZ3FWVkdGdTVtZFdYR0EyRkJsTmRZSUZkbG1icFXSAZsBQVVfeXFMUFlFZDhiUm9MSHFBWUtlVFNHZnFvQXJiekJ4QkxXMk0zSmd4akFPUmFhVVdtbmYzRVRYcV9BaUthX2tCLUZKVnpuWkJXc3k3czV1S0w0eFViVHZzN3E1N1JyblpKVFFLOW5PWnhReWM5SG12THdLel83a21PVWl1WVBCSDVsdENHdm5rLTlrSWczXzVkTUEwYmZFNXM?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRzJLcTJxQjhrLVNvc2h3SXAydzctTENNVzgyVWQ0dWlLNEUwVjdTcnFzdnpwd2tPTnlXN25PUlhpV1FpN0g1ZzlOU09VLUlPenZsdG83NEJtcWdOZUFLdWZzT0c5MjNIeHZScUpuSVN6V3pMZzV2dGtLMVRFN3MwTUVOUTZHTGIxblZwR28tb25rcjNCOVplQkNuaXdZZ3ZYQ3pCWDBUb245Q3pmVjNjcHdZbXl5bVA5UlFCcXN1M2FaN2hnQk1YTkxiaGRBOVMwcVJFQVF6ZVBxZ9IB1AFBVV95cUxPSGR1OVB2aENLeklLTzctc3RTOVhXaTk0Vl83cnlEcXFSTFdib2ZMbjBZeFpsMTBnSjNsS2h3bW5ZX3lfM1JsUjFOOTBzUTZHVExYWm9NbmFvS2g1UzdiNmdObG9FekhhV3VoRnc1TnJiYzJmbmV4M0gzMldVQ05ISm1ZUGIxWlRSSkJmcFdkMm5SZEhxb1BMNWFVSGhIM1BtcGxITEtzajRvaTczWXNXM1QyeEdieVhRVU5uQksxNXUxZ05rQ2l5d3FSUWJ6aVlucnNhRA?oc=5"
     }
   ],
   "stocks": [
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "up",
-      "x": "Variação de +2.98% na última sessão.",
-      "v": 2.98
-    },
-    {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "dn",
-      "x": "Variação de -2.64% na última sessão.",
-      "v": -2.64
+      "x": "Variação de -3.28% na última sessão.",
+      "v": -3.28
     },
     {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
       "d": "up",
-      "x": "Variação de +2.31% na última sessão.",
-      "v": 2.31
+      "x": "Variação de +1.91% na última sessão.",
+      "v": 1.91
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "up",
-      "x": "Variação de +1.71% na última sessão.",
-      "v": 1.71
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -1.30% na última sessão.",
+      "v": -1.3
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "up",
-      "x": "Variação de +1.57% na última sessão.",
-      "v": 1.57
+      "x": "Variação de +1.30% na última sessão.",
+      "v": 1.3
     },
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +0.79% na última sessão.",
-      "v": 0.79
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -0.78% na última sessão.",
-      "v": -0.78
+      "x": "Variação de +1.25% na última sessão.",
+      "v": 1.25
     },
     {
       "k": "BMW.DE",
       "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "dn",
-      "x": "Variação de -0.38% na última sessão.",
-      "v": -0.38
+      "x": "Variação de -1.21% na última sessão.",
+      "v": -1.21
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "dn",
+      "x": "Variação de -1.00% na última sessão.",
+      "v": -1.0
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +0.96% na última sessão.",
+      "v": 0.96
     }
   ]
 }
