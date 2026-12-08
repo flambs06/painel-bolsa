@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:52:25.837864+00:00",
+  "updated": "2026-12-08T18:54:39.963275+00:00",
   "news": [
     {
       "d": "08 dec",
@@ -51,19 +51,19 @@
     },
     {
       "d": "08 dec",
-      "s": "Notícias ao Minuto",
-      "c": "Mercado",
-      "t": "Confirma-se! Combustíveis ficaram mais caros esta semana. Mas quanto?",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlVoYjVBUVZpUkpNNGZXTWNiek92SlB2RUFJdlg0Z3Y4dkVnRjRKdF80T0Jac21sMXBCV084VXRVNm13U3hTRTFFUkFtWV95cmp6ZkJxemg2Q2pvSFpINmROY2VOQTAzbzA1ZkRnRkQ4NDhiSWtsdmQ1OFQ3MXhVWTdlaVhkdUdTRnR4UFJ3?oc=5"
-    },
-    {
-      "d": "08 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Wall Street volta a ceder ao peso das tecnológicas. Nvidia desce quase 6%, Tesla afunda 10%",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRzJLcTJxQjhrLVNvc2h3SXAydzctTENNVzgyVWQ0dWlLNEUwVjdTcnFzdnpwd2tPTnlXN25PUlhpV1FpN0g1ZzlOU09VLUlPenZsdG83NEJtcWdOZUFLdWZzT0c5MjNIeHZScUpuSVN6V3pMZzV2dGtLMVRFN3MwTUVOUTZHTGIxblZwR28tb25rcjNCOVplQkNuaXdZZ3ZYQ3pCWDBUb245Q3pmVjNjcHdZbXl5bVA5UlFCcXN1M2FaN2hnQk1YTkxiaGRBOVMwcVJFQVF6ZVBxZ9IB1AFBVV95cUxPSGR1OVB2aENLeklLTzctc3RTOVhXaTk0Vl83cnlEcXFSTFdib2ZMbjBZeFpsMTBnSjNsS2h3bW5ZX3lfM1JsUjFOOTBzUTZHVExYWm9NbmFvS2g1UzdiNmdObG9FekhhV3VoRnc1TnJiYzJmbmV4M0gzMldVQ05ISm1ZUGIxWlRSSkJmcFdkMm5SZEhxb1BMNWFVSGhIM1BtcGxITEtzajRvaTczWXNXM1QyeEdieVhRVU5uQksxNXUxZ05rQ2l5d3FSUWJ6aVlucnNhRA?oc=5"
+    },
+    {
+      "d": "08 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Natal aperta a carteira dos portugueses mas só até aos 524 euros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFNwNUJTM1ZId1VaMG1jWEk0ZUh3Y1k5NW9aVDVpYjZ5N1JFdUkyNEY1NnBKSHBvUUNXWFhuMmFESG9tRVByRzFWQWJPMFhrMWYwejFsZ2d2MEsyRFdsM0VnS1pVZy1UOV9Ga0xQMW1wb0pkMlNQTm9jemRIcFdwaWhYdjBfQVhJUm1fc29lZ3FWVkdGdTVtZFdYR0EyRkJsTmRZSUZkbG1icFXSAZsBQVVfeXFMUFlFZDhiUm9MSHFBWUtlVFNHZnFvQXJiekJ4QkxXMk0zSmd4akFPUmFhVVdtbmYzRVRYcV9BaUthX2tCLUZKVnpuWkJXc3k3czV1S0w0eFViVHZzN3E1N1JyblpKVFFLOW5PWnhReWM5SG12THdLel83a21PVWl1WVBCSDVsdENHdm5rLTlrSWczXzVkTUEwYmZFNXM?oc=5"
     }
   ],
   "stocks": [
@@ -71,29 +71,29 @@
       "k": "MSFT",
       "n": "Microsoft Corporation",
       "d": "up",
-      "x": "Variação de +3.19% na última sessão.",
-      "v": 3.19
+      "x": "Variação de +3.20% na última sessão.",
+      "v": 3.2
     },
     {
       "k": "TSLA",
       "n": "Tesla, Inc.",
       "d": "dn",
-      "x": "Variação de -2.55% na última sessão.",
-      "v": -2.55
+      "x": "Variação de -2.34% na última sessão.",
+      "v": -2.34
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +2.15% na última sessão.",
-      "v": 2.15
+      "x": "Variação de +2.29% na última sessão.",
+      "v": 2.29
     },
     {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "up",
-      "x": "Variação de +1.88% na última sessão.",
-      "v": 1.88
+      "x": "Variação de +1.90% na última sessão.",
+      "v": 1.9
     },
     {
       "k": "BMW.DE",
@@ -113,15 +113,15 @@
       "k": "AAPL",
       "n": "Apple Inc.",
       "d": "up",
-      "x": "Variação de +0.88% na última sessão.",
-      "v": 0.88
+      "x": "Variação de +0.85% na última sessão.",
+      "v": 0.85
     },
     {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de -0.34% na última sessão.",
-      "v": -0.34
+      "x": "Variação de -0.39% na última sessão.",
+      "v": -0.39
     }
   ]
 }
