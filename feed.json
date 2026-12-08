@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:56:36.523880+00:00",
+  "updated": "2026-12-08T05:02:33.354114+00:00",
   "news": [
     {
       "d": "08 dec",
@@ -27,14 +27,6 @@
     },
     {
       "d": "08 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDkzcG52SV9xSVdsZk1NR2pfRTI4VFQ2dzNPM1RKTFQ1Ny1VMjZyMnhGNFlFeFItcUFyWG5kbWdpRUhZc0ZZdEhvaFRHR1dyczVtU3RFcGg4LVI2QWs3WURwNkxMOW9OY1hNekEwNDZOaUZzSzQtSEotVTlqYWlEWTNVYzJwTklGaWFSWHNFbmdqX3Fnbk1GVjlRelBISXh6ZkF0STNrVnJfcFo0dzJqV3lhekdTelV2Q2R6QVZKaWhMeFg4MTlmT194RQ?oc=5"
-    },
-    {
-      "d": "08 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "Natal aperta a carteira dos portugueses mas só até aos 524 euros",
@@ -43,11 +35,11 @@
     },
     {
       "d": "08 dec",
-      "s": "Euronews.com",
+      "s": "Público",
       "c": "Mercado",
-      "t": "Bolsas dos EUA passam a negociar 24 horas por dia",
+      "t": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWJ5dVBBUFdKdjU2NlE3TENCSDctY3R6a0JxU1NIeENpQUhPbWx5eE92clVZdFFULXRFZ1YxNzlYVVZHN0tONDBkZEF1eHpES3BSR2RXcDhXek84Qmh4RlM2UTN0MUlvRGlNMHFXSTBvR0ZGdDdyMV9EZ2VJVGZPNFlxckQzYkdvSHYzZXowd0hMWVQxNVBNdHdHem9zVnZuWDNJ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDkzcG52SV9xSVdsZk1NR2pfRTI4VFQ2dzNPM1RKTFQ1Ny1VMjZyMnhGNFlFeFItcUFyWG5kbWdpRUhZc0ZZdEhvaFRHR1dyczVtU3RFcGg4LVI2QWs3WURwNkxMOW9OY1hNekEwNDZOaUZzSzQtSEotVTlqYWlEWTNVYzJwTklGaWFSWHNFbmdqX3Fnbk1GVjlRelBISXh6ZkF0STNrVnJfcFo0dzJqV3lhekdTelV2Q2R6QVZKaWhMeFg4MTlmT194RQ?oc=5"
     },
     {
       "d": "08 dec",
@@ -59,11 +51,19 @@
     },
     {
       "d": "08 dec",
-      "s": "SIC Notícias",
+      "s": "Euronews.com",
       "c": "Mercado",
-      "t": "Janeiro traz (mais um) aumento: preços Via Verde vão aumentar entre 50 cêntimos e mais de 5,50 euros",
+      "t": "Bolsas dos EUA passam a negociar 24 horas por dia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmpoc1hPdFFyd01lcV9faW9XWjFRR094alBES3dRUzFfM3otUlNGU21OblBWMU5VbmhoNk5OT0FGRUhzX1Y3dU40YkVvV3Q1VDlLMjhvdmQ1bExTM3FmMHZvZ0cweG8ybE95M18wZm1OTm5ybmNwdl9kNnVGS193WVY0b084NEljb1JPUjN5X1J6bHpIaFQ2aW5BMXF5REx3SUp3SDI5R25HTUhiTlZaaTNoU0RoX1VEYzRSZUdzUmZya1RJSmc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWJ5dVBBUFdKdjU2NlE3TENCSDctY3R6a0JxU1NIeENpQUhPbWx5eE92clVZdFFULXRFZ1YxNzlYVVZHN0tONDBkZEF1eHpES3BSR2RXcDhXek84Qmh4RlM2UTN0MUlvRGlNMHFXSTBvR0ZGdDdyMV9EZ2VJVGZPNFlxckQzYkdvSHYzZXowd0hMWVQxNVBNdHdHem9zVnZuWDNJ?oc=5"
+    },
+    {
+      "d": "08 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "A IA ameaça a criptografia? Mensagens e homebanking estão em risco? O que justifica o alerta urgente da NSA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVS16VkhGemh1R0xxU0VRRHdEQktWT0NlZFd2V2FxX1NPakpPR1JoYjZoQ1oyMzFCSGVrSGJZYUhMbGp5VGRsTl9HeDlxRDFSVnpKQTk2SUxYU01CTjNvcnZuajh0ZkZyYms5TlZKdlBoWVVXQlhwUHJCSUpMRU9HdFlDekpBR3NFZTlvcG9jellhNTRtX3EyaU1Lai1JWkFkU28tWTZXZnFGSWx3dXhHVVJpU3UybncyZlBJUWtRRnY2VWVsTHY3MzAzZXRneVVadUJhbnBWMFU?oc=5"
     }
   ],
   "stocks": [
