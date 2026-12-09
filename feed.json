@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:03:00.190165+00:00",
+  "updated": "2026-12-09T23:56:00.940248+00:00",
   "news": [
     {
       "d": "09 dec",
@@ -11,27 +11,11 @@
     },
     {
       "d": "09 dec",
-      "s": "CNN Portugal",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Trump exige à Fed as taxas de juro mais baixas do mundo e aponta meta de crescimento económico de 25% nos EUA",
+      "t": "Trump sofre nova derrota política: Fed sobe juros por unanimidade",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORS1NMTVUTU45T3JocHNHamdpdEVLN08tRXJuWC1mQ2IzSTZZNEF5UnlUMmI0NExRTGpwZW1ZbHV5cWYzZkQtal9TNHNRUzNwSjdkRUY1ZDByMW84bTFGMFMwa1prZUNua1hmWFZZYkRxdC1Ob1JlS09PTFR3cmo0TWVFc3djelJoVWxKcW1vaEVnV2dheWUxMXhxbWpISkw0Q1FqMUIyX2l3aDlGOEVZRWFZcnctVEZfaURtN1g4T2tmcjdPZjYyNWhYM0NESHVnTThnRXdNNTlDX3F5c0RtSU8zVVdRVGNELUV6Z3NOQXhlOU9VUFUxMTBuUnB6MWdBM1BPU0lLa0xYbXowUmV5WkhUaGY?oc=5"
-    },
-    {
-      "d": "09 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Agência Portuguesa do Ambiente dá ‘luz verde’ a megacentral solar Sophia na Beira Baixa",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEprcFd3Z1FDT0JmaHBFZDBqZDRBU2l3aW9NN04yaW8yZ253UVlZSHJlZUZiOXN3N2hTTnlsbjVFQWdfcm1sYkJSY2lGSS1zYUNBZkV4eGJjOUw1MjloOEdmQVZRMDBmaVJvRk1zWk0teWFzY2g5dl9nUUJIT0ZoUTRrWGg2VFFqXy04MWJoM1FfSlJxdWRFQ0Nray0wX3VPZFFrd2lwYktxZy14LW9uSXlTeGtjeW1G?oc=5"
-    },
-    {
-      "d": "09 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Renda média pode ser actualizada em 42 euros em Lisboa ou 32 euros em Faro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVd3RVpiUzhtSnhBNXFMZkszU0s1SHhpWnFSVzAtWmVDN0Z5QjNkVnJZdjNVbVZWaDBGc256VFRUMFd2N3ZONE93cmtqc0RtWGdhVXMzcVVreUNXcGQyV085c3V4SUZ0bDNfSHU5N1dzX1pZeXlZbHBsbldsQ3ZYWkFTNVlxMzJYU01iYndRLWpaTmtuOEd0MlNwZC1EajdhTVBLVmdKbEN4M293cHRVeFFB?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeF83WkpTVlBwNzFMYVJoZXRMdWtUSHFNdFFzdXV5ZTJjRU5nY0kyTnJOZ01WM0UzYlZJYWowcjN3TUlRazRTS004STZZSjJiNlpqa3JYc1pSRlRSWGh5ekpnTUhlajkwOFM0ZXZZb1NCZGlTVUV0NUgtNWRGVjZSZWFZbHJzZ2ZXdnIzZEZCcHpCTnFVc1RJSzRkRzBmU09WR0lXeEcwNS1oc2RMSnVIZWZRVQ?oc=5"
     },
     {
       "d": "09 dec",
@@ -43,27 +27,43 @@
     },
     {
       "d": "09 dec",
-      "s": "ECO",
+      "s": "Público",
       "c": "Mercado",
-      "t": "Tecnológica Anthropic bloqueou assistente de IA Claude por segurança",
+      "t": "Renda média pode ser actualizada em 42 euros em Lisboa ou 32 euros em Faro",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVYwXzl4Wm9aY1IzNHJULUZLT1ZzdWVMSVhTc0hzZHdWanYxLTJrakw4Qm5qYXpoT2FtQ1FpTWxLbmhfQmFTX1JsejBHbzNqV19JWVl4c1hteU10cjlBbllsd211cGFNaENvRkpFcnlydHVfUUxsSFREblpRc2dDeldqaVZ2VG9pVVhCUG0teXo4cVkxV0FoUVlnVWxNTEpwZWc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVd3RVpiUzhtSnhBNXFMZkszU0s1SHhpWnFSVzAtWmVDN0Z5QjNkVnJZdjNVbVZWaDBGc256VFRUMFd2N3ZONE93cmtqc0RtWGdhVXMzcVVreUNXcGQyV085c3V4SUZ0bDNfSHU5N1dzX1pZeXlZbHBsbldsQ3ZYWkFTNVlxMzJYU01iYndRLWpaTmtuOEd0MlNwZC1EajdhTVBLVmdKbEN4M293cHRVeFFB?oc=5"
     },
     {
       "d": "09 dec",
-      "s": "Tek Notícias",
+      "s": "Observador",
       "c": "Mercado",
-      "t": "Alegada fuga de dados com 11 milhões de registos de cidadãos portugueses está à venda em fórum de cibercrime",
+      "t": "Hacker diz ter dados de 11 milhões de pessoas em Portugal",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWHZJNGxNYjMtbG40aDJWZ0dyV0wzeTZmLXEtYzE1T1VQTi1WZk13RlVEMlF3SGNlWnVobGh2NWJnWTVUdjAtVXNuR1ItdXJ5amxDS3pvc2xfNy13RFRCZXBLd0VWZ09xT0x5YnFaQnh5NktKRERhcWpOckMycTFVRGRXOWlYUlcxS3ltMHBTVDJ0V3ZWeENWdzkzcktfdTdXSkFHeGs0OFpaS1NKV2JkZVhZQ25YeUoydXhMMkwwVzBVRzZSQ3VWRlJJeVROeUpZcFZkQ2J5OHFmaU9UQjdJ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTU5faWV1QzVNZHhnM1o0eHZjT0tmaVJ2UUFiMk1HeUxjX1M3MGhEdXNHNlhtR3c1WkpoM1NtYUhzUkJIZHZDaS0wdzBGVUZweTc0OEdGSW55VG9qYnpvU1ZVRUVVVFZldEZFRTJZc3dlU2NMbTluN0YxaHZxS0hxclZ2UnJtLTdRZUprVFFNd1VUZy1VUDZmRXRST25XNnIxTUYybFNWUHlZUi14VDUzMk9zdHBubDZtUURLVVBfVlVzaG9xWWVxR1lVSHkxZGJMNjNXS3JibUwtUHpuem0yM2RXcw?oc=5"
     },
     {
       "d": "09 dec",
-      "s": "Jornal de Negócios",
+      "s": "Razão Automóvel",
       "c": "Mercado",
-      "t": "Departamento de Justiça dos EUA acusa executivo ligado à Megaspeed de desvio de chips para a China",
+      "t": "Novo Santa Fe é o primeiro elétrico com extensor de autonomia da Hyundai",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQTRhZG5HZkNFSnRaQjVFMHhDZTYwempURkRTLVhXd2g5dnFjRVdFNTlXcWVWbkg0cTlkS0J5em5LT0dDZE43MEc2VGdiMjhZWXJ6ZklZcDNiTDYxOUhYTkhBYThYcFlOQktBTlFVUzZBYW51OVB0RWNPR1BfQnNZX1Y0S1c1RU15WE81VVQ4STBaYWV1LTd2aldYTnZvZ0pwa2tsTktZRXBaUDZYM2tkRnNFcXBleHRJUmU3X0VLa2Q3dTJyR2ZCaWxaNkdSMjZUM0xpS1pBZE8xOUU?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0JadWlpLThMZmZ0cHl4NEg2djlUQjhjSFd5ZmdzRU14TDZLZFNwOG95bWl0a0xqWHJ3ejN0RXZYdDJzNDhnVXVjRHg1TEVyekdyZHp0aUt0Wkc5QWUzSTV4QWRSeHpuTl91eG0tN2tySDY5NlI5WVV0NWNiWkZkbnY1NkdpS1BCLUE?oc=5"
+    },
+    {
+      "d": "09 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Anthropic aplica bloqueio no assistente de IA Claude por questões de segurança",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWlU4WnBZZmxPdE1wYTVrZTVLdEhSQTlhYzNpRlRJUGlCNDlrMW94ZjF5QnM0N0QwdGlyNUFsZ21mcGc2MlluZG84VHpMUnBqSTRSa1YwYWs1ZDkwQjNTeTRIeHhXdFY0T0p4Q281LU42dEVQR2ZoTVZzcGdxWVppTjBxeFJXOFNPRnc3TXVPMVJTWnJkaUpCVFhYM0JjdkxSelFNYXpyaEZMWVQ2a05CWVJfbGJfaTdsVzJVNjlFdHlIUXM4Rzd5ZjZQOFZmMnRRaWduVmFpTV9uR0RZY1hScFBPdXF0TVFrMnE4?oc=5"
+    },
+    {
+      "d": "09 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Tarifa municipal em estudo: quem gastar demasiada água pode ter de pagar mais na fatura",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNk1NSl9IQ3Q4a1lTVEtyS3dUaVFrYmp1aVZ2cHJEWW9xRjRzd3N6MGF3cjJSUU9TUWZ4Vl9adUtYeWFFQVU2YXBqSV8xZDl6UjM4WW5OUFU3TVpSV2hITWI1RllWRmJuT0RtMlhySzFKQWZYQ3RteHJ2MGtWZ3YwdU1WcmhjRENBM3hSaHFZeUFDcUtFWm1SVTkwNkR3MHlkMThxMGJoYkhrWXUwdThsY3JPVkZYYzdON0cwWlZPeWFYdFdCa0E1aS14ZmYwTEtncUZiRHkzcWlZQzA?oc=5"
     }
   ],
   "stocks": [
@@ -89,13 +89,6 @@
       "v": 2.28
     },
     {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "up",
-      "x": "Variação de +1.57% na última sessão.",
-      "v": 1.57
-    },
-    {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
@@ -103,25 +96,32 @@
       "v": -1.43
     },
     {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "up",
-      "x": "Variação de +1.19% na última sessão.",
-      "v": 1.19
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +0.79% na última sessão.",
-      "v": 0.79
-    },
-    {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "dn",
       "x": "Variação de -0.72% na última sessão.",
       "v": -0.72
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -0.71% na última sessão.",
+      "v": -0.71
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.50% na última sessão.",
+      "v": -0.5
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
