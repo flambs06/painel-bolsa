@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:24:26.510369+00:00",
+  "updated": "2026-12-09T07:37:22.158658+00:00",
   "news": [
     {
       "d": "09 dec",
@@ -8,14 +8,6 @@
       "t": "Lisboa segue quedas europeias sob pressão do grupo EDP",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlE5UnpnVkhXOWYtOTlkdDczanlUd2EzdnprU3k3V0pIaTVnVS1Yc25JTU84VG82T20xWjRKSHBvdEFzMlVCWlNCaE1JekFvZGpETE5SZ3BUdmQtRmN0dGZzYWdMZFNFTF9oLUhDU200dFpxVXFMY1NZa3AtbkVyNHZvTjlsX0FGRm5ZVlJzSzJrOFBoN04yTEZGV29ETmNabHBkUVhlQkZtbkh2a3fSAagBQVVfeXFMUFp5QmhGYTMzODVzNkx4RnlrUmVFcE5kNnUweElTVmRHdXJkOEw3NTg0VWhJeDRXM3BMVEFlTUwzMVp2V3pmZGltbE43SmlSaVpOeFBhT25UcmZaQzJtTFZkUzdFVEU0Znp6Y0M3ZklwdzQ1Z1dERmtPNGg0YlR2RFVyeUdORHRrblAyRXZBTHJvNkctQXp6Nm1WTUtTWDktZ3RSdV9JQnNz?oc=5"
-    },
-    {
-      "d": "09 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Empresa de Singapura DayOne assina acordo com Abrantes para investir 5 mil milhões em centro de dados",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0ZmR3V6N3hreHZfb1IyZzJmWTJwRmhJNzJ2QjhERDFjc1FJcFV2Q2pqdTZkUVZoQWlvaWpaSnBTVzJoQUIzQ2ZHRnIxVFpHQzBoN19abGFueG1OZEFOa3JKc0NDeVc4ZS0zMFE3UC1yQ19wcXY0WHRMSkRSNG9LeVNaYXRiRUx6ZWFyZTFrZ3VHVU0tXzJpZ2QtV3dreVdhOGY5TEpySzJ6VlNpbTRodzE1c2dJX0ZWRm52QVJwQlVibWhHY1dGYjYybnhmZzNG?oc=5"
     },
     {
       "d": "09 dec",
@@ -32,6 +24,14 @@
       "t": "Tarifa municipal em estudo: quem gastar demasiada água pode ter de pagar mais na fatura",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNk1NSl9IQ3Q4a1lTVEtyS3dUaVFrYmp1aVZ2cHJEWW9xRjRzd3N6MGF3cjJSUU9TUWZ4Vl9adUtYeWFFQVU2YXBqSV8xZDl6UjM4WW5OUFU3TVpSV2hITWI1RllWRmJuT0RtMlhySzFKQWZYQ3RteHJ2MGtWZ3YwdU1WcmhjRENBM3hSaHFZeUFDcUtFWm1SVTkwNkR3MHlkMThxMGJoYkhrWXUwdThsY3JPVkZYYzdON0cwWlZPeWFYdFdCa0E1aS14ZmYwTEtncUZiRHkzcWlZQzA?oc=5"
+    },
+    {
+      "d": "09 dec",
+      "s": "Observador",
+      "c": "Mercado",
+      "t": "Empresa de Singapura DayOne assina acordo com Abrantes para investir 5 mil milhões em centro de dados",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0ZmR3V6N3hreHZfb1IyZzJmWTJwRmhJNzJ2QjhERDFjc1FJcFV2Q2pqdTZkUVZoQWlvaWpaSnBTVzJoQUIzQ2ZHRnIxVFpHQzBoN19abGFueG1OZEFOa3JKc0NDeVc4ZS0zMFE3UC1yQ19wcXY0WHRMSkRSNG9LeVNaYXRiRUx6ZWFyZTFrZ3VHVU0tXzJpZ2QtV3dreVdhOGY5TEpySzJ6VlNpbTRodzE1c2dJX0ZWRm52QVJwQlVibWhHY1dGYjYybnhmZzNG?oc=5"
     },
     {
       "d": "09 dec",
@@ -59,11 +59,11 @@
     },
     {
       "d": "09 dec",
-      "s": "Expresso",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Sem medo de subir juros, futuro presidente do BCE está \"pronto para agir de forma decisiva\" no caso de novo disparo da inflação",
+      "t": "Stadler quer adiar para o verão entrega à CP dos novos comboios",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONG9rSGZlX0lJem04bzNDM0liUlZhWEJ0bUdLaklIUGkycFRRSG0wZG05UktEUUVOSXB5Y25wbFViSE9qQ2d3ZnM3RGUzRnB4b2ZCbDBLYnBSUzRRXzFkMWlhMUxhSlNaTm5ybzhHcUZ3d1ZRa1o2NVB3LWt2X3lDWTV0N0Fpb3pLcVRvYmhveFNPT3NIZTRGQnVOOU5pM2UxUzVRWUI0TU5ydWxEMF9saG9pY0c1bmtIN2RxWUlmZlBFNVBfU0NoazNyWnhuZTBHaV9lVmVSRHhzVG5Ta0tnaUhDdzZKdmpZOVF3U2wyNTdsR3l2MW54Q1BfVml5VlFvamtSWDV3bl9RWHktOFg4VWZLci1oMEhBaUpXSmJWMU92TUhhS3pBaDB2N0tFbUxHM0ZXY2xqcw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTXhQU3VPZ0RnQzBkMHhFRXJPSVVxRmlCTHBHdHBSOGVfdDU5VXk2QVB3a1lpclVfcmZuMGsxT2VoMXdOMWJtMTVrUnJSUTRwb29nX0V6a1pOZ3lrc3MxSzUzTVpITGc1bDlUVVBMa0JOU2stYkFfQ081c3AwVlBYUkJHN0NQamFVa1owTW1kS21TSVcwSVBuWTBFR2xYc2FiYnNXV1RIUU5na19welhJcm11YmhlbTF1Z3pIdlJ5cVVjdw?oc=5"
     }
   ],
   "stocks": [
