@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:13:02.502476+00:00",
+  "updated": "2026-12-10T21:06:37.290610+00:00",
   "news": [
     {
       "d": "10 dec",
@@ -11,14 +11,6 @@
     },
     {
       "d": "10 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Petróleo avança entre subida dos juros da Fed e novos ataques no Médio Oriente",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTXA0a0ZRNzVsd3FaUG8tcUxUaTROaWt1Z2RxX1cxTHpjcndVNXdaZXY5el9oUWF2VXRJZkc4U2V1eWQxckYxOThmNlJiZzVuM0dCTzhWU0lEeC1lVjFpQUc2TFo3djZWSWVhTHpTSkl1OU9iYXFMMVUxc2FYUFd4c1N5QzlDU0RvQUZCZ0I2U2V0d0FYOTRORmUyVG5Na293V1d6MmcwSTJ4NE9aaUh0UEdYWHhxc0szQjZycmJ1Tk51dlhwVEJSaFFvRGhZb1ZBQ0QtSGNB0gHQAUFVX3lxTE50MVczTUZVWWthM04xU2hVVGczb2xSWUhrUkVXbnhIdDhrYTQ5em54WDhFWkZEeFdTNU4xbEdfbFdqNnZzZXNvYTJQWHNHN0h2WDBiRm10azNUYjhxUGZMVEcxTWZodTdYWkZTTFZaUHJCcV9jYkk5UVJyN0ZiSVc4ckhmWXBTM210MWJ2Z2E4RU14Z0JYQXZaNkxpVjFyYnZPWWw1a2V3UGZvWTN3N25Ba29qRmhrZVBEclhBYjEzVFFOXzVOdlJTaFdaOG9XRGU?oc=5"
-    },
-    {
-      "d": "10 dec",
       "s": "ZAP Notícias",
       "c": "Mercado",
       "t": "UE prepara \"botão de emergência\" em caso de guerra comercial com a China",
@@ -27,11 +19,11 @@
     },
     {
       "d": "10 dec",
-      "s": "Observador",
+      "s": "A Bola",
       "c": "Mercado",
-      "t": "EUA. Reserva Federal sobe taxas de juro e Kevin Warsh garante que pressão de Trump não o \"apoquenta\"",
+      "t": "Jensen Huang reduz salário a um dólar na Nvidia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExTcWtVQlNacWlSX1B5RmlOM2ItTGN3R1pzZ29qeHVDU0IxZF9EMnJpT0R2Q1NLY2Q0Ni1jbTNmWnhvRU1mSVAzUEhxVFlnMjNvUUdVQllWdDVJU1dqY19yb2pweXRwR3VGZmlZOFA5bl8wRi1WQnJwdTVaaDNWNGMzbXZpYzdkMVdsZ2NLOHI2NmFld2xBY3lhU0V6ZlJjZ0N1SDdDbnd0bTFFZEV2Ty04SW8zeWpieVhZ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZHdEQyVmZPQzg5RTZsa3ZCbUNwZUZESzMtR3pxaWlpVlh6dmRTRUtLeG04SXB5UU9EMlFib3EtLWxHeWJZOGJoYkxlZHlOaUQ0c0lvWGZuMHNBQkdFX043eTZtUW1qVldFeWQxM2RNMXVlU3JPS3Z2Q0JXWDA0TUZpNXBYQ2MxQlQyS0lmTWdvNGtWOTRPMnZvWVdwQQ?oc=5"
     },
     {
       "d": "10 dec",
@@ -51,19 +43,27 @@
     },
     {
       "d": "10 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Terminais rodoviários com novas regras no arranque de 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnpYR19Od2k3VVFCbXJPdEJiUC1YTzBwLWsxZEZIRHRnTV9jSzk4TURIc1BuWjRxZjdINlY0M2RpQ1l4T3ZSVnpmWlFCaWFBOXpCV3BxS1BCemlxZmhwS25jcUU3M1Z3T1YtQ2pkTWFLckFleXhTRk94OTZHbzlWQk52Zy12UXMzYVVPdHlWVENHdklhZUlXMDk5OWlVdU5sWHRtS0U3UkpTeFhDbGR0T25FdDZrMVkwZ3RJ?oc=5"
+    },
+    {
+      "d": "10 dec",
+      "s": "Observador",
+      "c": "Mercado",
+      "t": "EUA. Reserva Federal sobe taxas de juro e Kevin Warsh garante que pressão de Trump não o \"apoquenta\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExTcWtVQlNacWlSX1B5RmlOM2ItTGN3R1pzZ29qeHVDU0IxZF9EMnJpT0R2Q1NLY2Q0Ni1jbTNmWnhvRU1mSVAzUEhxVFlnMjNvUUdVQllWdDVJU1dqY19yb2pweXRwR3VGZmlZOFA5bl8wRi1WQnJwdTVaaDNWNGMzbXZpYzdkMVdsZ2NLOHI2NmFld2xBY3lhU0V6ZlJjZ0N1SDdDbnd0bTFFZEV2Ty04SW8zeWpieVhZ?oc=5"
+    },
+    {
+      "d": "10 dec",
       "s": "dnoticias.pt",
       "c": "Mercado",
       "t": "Madeira mantém apoios à compra de carros eléctricos",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHh6NURJeXVmaHE4VE02anNSOW94SVZmVjV1c3FTLWMwR1ZTbzhZOVJIQWpvQm95WFU5c01uYWhJTjdaY0FFancwZW1JVjBwM3NjbDBlUXpDU2ZOZ19UN3Y3RkkzRXNYYldBM2NOc2R6UV9yR3hsbWloVlpyTDd2cFJ2bG9Ia0hkdTduTnVrcjNuN0t0TURBNm1qcw?oc=5"
-    },
-    {
-      "d": "10 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Nvidia reduz salário anual de Jensen Huang para 1 dólar",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1VodWR0bXhXR2M1cURxZTBzd1hXU0NGZHFLdWVvTF91RVJuM2J4Y3RoYTFuckp5cGtHdE16WXFkb1REczZJeEtkUTRUUEVRRTRqZ3VTZ2Rzc2JCV3dzdDBnenN1WU5tM2tON1hOLXB2YVhCcjZESU1rZW8yMTZGaVYtLVJyUGo4Z3hSWWJFLWhpZVhQLWZ2QjkzZlkzQXF5bEE4a05rTDkwZS1kOGc?oc=5"
     }
   ],
   "stocks": [
@@ -71,15 +71,22 @@
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de -4.83% na última sessão.",
-      "v": -4.83
+      "x": "Variação de -5.46% na última sessão.",
+      "v": -5.46
     },
     {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de -3.76% na última sessão.",
-      "v": -3.76
+      "x": "Variação de -3.74% na última sessão.",
+      "v": -3.74
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -3.56% na última sessão.",
+      "v": -3.56
     },
     {
       "k": "SAP.DE",
@@ -89,25 +96,18 @@
       "v": -3.43
     },
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
+      "k": "AAPL",
+      "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de -3.29% na última sessão.",
-      "v": -3.29
+      "x": "Variação de -3.08% na última sessão.",
+      "v": -3.08
     },
     {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "dn",
-      "x": "Variação de -3.06% na última sessão.",
-      "v": -3.06
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -2.65% na última sessão.",
-      "v": -2.65
+      "x": "Variação de -2.97% na última sessão.",
+      "v": -2.97
     },
     {
       "k": "ALV.DE",
