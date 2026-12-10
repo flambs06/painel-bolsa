@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T07:44:54.788628+00:00",
+  "updated": "2026-12-10T09:58:11.500527+00:00",
   "news": [
     {
       "d": "10 dec",
-      "s": "Expresso",
+      "s": "Observador",
       "c": "Mercado",
-      "t": "Trump sofre nova derrota política: Fed sobe juros por unanimidade",
+      "t": "EUA. Reserva Federal sobe taxas de juro e Kevin Warsh garante que pressão de Trump não o \"apoquenta\"",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeF83WkpTVlBwNzFMYVJoZXRMdWtUSHFNdFFzdXV5ZTJjRU5nY0kyTnJOZ01WM0UzYlZJYWowcjN3TUlRazRTS004STZZSjJiNlpqa3JYc1pSRlRSWGh5ekpnTUhlajkwOFM0ZXZZb1NCZGlTVUV0NUgtNWRGVjZSZWFZbHJzZ2ZXdnIzZEZCcHpCTnFVc1RJSzRkRzBmU09WR0lXeEcwNS1oc2RMSnVIZWZRVQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExTcWtVQlNacWlSX1B5RmlOM2ItTGN3R1pzZ29qeHVDU0IxZF9EMnJpT0R2Q1NLY2Q0Ni1jbTNmWnhvRU1mSVAzUEhxVFlnMjNvUUdVQllWdDVJU1dqY19yb2pweXRwR3VGZmlZOFA5bl8wRi1WQnJwdTVaaDNWNGMzbXZpYzdkMVdsZ2NLOHI2NmFld2xBY3lhU0V6ZlJjZ0N1SDdDbnd0bTFFZEV2Ty04SW8zeWpieVhZ?oc=5"
     },
     {
       "d": "10 dec",
@@ -21,9 +21,33 @@
       "d": "10 dec",
       "s": "Público",
       "c": "Mercado",
-      "t": "Renda média pode ser actualizada em 42 euros em Lisboa ou 32 euros em Faro",
+      "t": "Empresas podem recorrer ao FCT para pagar despesas com creches e pré-escolar",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVd3RVpiUzhtSnhBNXFMZkszU0s1SHhpWnFSVzAtWmVDN0Z5QjNkVnJZdjNVbVZWaDBGc256VFRUMFd2N3ZONE93cmtqc0RtWGdhVXMzcVVreUNXcGQyV085c3V4SUZ0bDNfSHU5N1dzX1pZeXlZbHBsbldsQ3ZYWkFTNVlxMzJYU01iYndRLWpaTmtuOEd0MlNwZC1EajdhTVBLVmdKbEN4M293cHRVeFFB?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFQxTThocTBDdlp4dk1FdjFQaVZBTTd0ZldaYmxwakRaZVJnMGlBdzNOdzJpbUlkZERxeGN5N3pVbVY3Y2dta3ppUkpQLS0xUE9wWlY4YTV5alV3Ulh3NE1QcXlqOHhsM3VaalRvVUdHbVZ2QndiY1VnUVNlOWJXb0RjZm1XT2l2OEN2OThNcWgtelJ3d294OVBmY0wyazJ1aUlGUURGaHMtSTVyZ3UtSHQ1SkZ2UzVCWnlGRg?oc=5"
+    },
+    {
+      "d": "10 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Jensen Huang aceita salário de 1 dólar por ano após escândalo na Nvidia",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1FOZ1ZITVEtUTJlNHVaNFg3VXNpZ3JMc3JXRXFXU3lQVUlWRlZjazlWQTY4aUwyNUtPcE5Pb25JREpkYXZfTnpCWEpOYV9FSWRDSDFnRkRvY3pudVItYnZzUWc4QnJDUnVIMkxlVWhLbktXRDhscV8yNzNLcFl4YVJEcnJBTlNHOE94Z0JRTzAxY0pVSDNHbElTU1dLcktGaXhSOHBuQ0duOVlqRXRSMTdINjhXUXBIMkVWX0cwWG4yUQ?oc=5"
+    },
+    {
+      "d": "10 dec",
+      "s": "Tek Notícias",
+      "c": "Mercado",
+      "t": "Alegada fuga de dados com 11 milhões de registos de cidadãos portugueses está à venda em fórum de cibercrime",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWHZJNGxNYjMtbG40aDJWZ0dyV0wzeTZmLXEtYzE1T1VQTi1WZk13RlVEMlF3SGNlWnVobGh2NWJnWTVUdjAtVXNuR1ItdXJ5amxDS3pvc2xfNy13RFRCZXBLd0VWZ09xT0x5YnFaQnh5NktKRERhcWpOckMycTFVRGRXOWlYUlcxS3ltMHBTVDJ0V3ZWeENWdzkzcktfdTdXSkFHeGs0OFpaS1NKV2JkZVhZQ25YeUoydXhMMkwwVzBVRzZSQ3VWRlJJeVROeUpZcFZkQ2J5OHFmaU9UQjdJ?oc=5"
+    },
+    {
+      "d": "10 dec",
+      "s": "Notícias ao Minuto",
+      "c": "Mercado",
+      "t": "Hoje é notícia: Renda média vai subir; Mais reformados pobres",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lPVGlBbWlaS1FuNGxfbEZ5ZDZjRTlKcWltNWF0ZVU0UGw3T3phRjRBSDJoVnhlRkgyV2ItM0hmQldGckUwMWQ1LUViVWNaWnZBcXplekM4Z3JYLVFnQ014a29MUGdxdi1fWkk3Q3JIeWtpQTNxQk1tdko5VXV0YzJYaUowbDJqVDF0d212cmwwbmNXejNfV0JJc1luMDFoUERMNUt3N20?oc=5"
     },
     {
       "d": "10 dec",
@@ -35,35 +59,11 @@
     },
     {
       "d": "10 dec",
-      "s": "Jornal de Notícias",
-      "c": "Mercado",
-      "t": "Até ao final do mês, um PPR pode valer até 400 euros de dedução no IRS. Mas há regras.",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTZuWDFSYnUza2RVYk5YVGUyNHhzaExYMXpqX2tSNUV5MkVPei0tOHZTNHVKVGJ6QnYzNjdDc3VzMThYQ3JJNHQ0S05xbklQb000Nkw4ZTNnMmgtVGRheVhfRGFZVnVnUEJMM1pMbW92a1V6aHVRZG0tSUJkQm9hamJwRDFxMkpWTmlmcEU0Rm4weUpfSlFkSWRvRWxkLU1mV2JWTGZwX2pGaHMtWExpUmhDMTZJRDdSQ3UtQ0hHY0JQMGZ1dnfSAbQBQVVfeXFMTzNiTjNyQTl0Z0ptcGVEQm9pTjZXa3lpQl9CUFVzNW1VdFhnSzRXNGtQdFVSd2dON2NqdDhwci1yMmRPNFJmUmhRNTM3QmJVZ2llX0cwOTFITDZRMFV5YzBPTnFpRTFmRDFWWUhIdnJRMjEtMEpHX2VwcHZ5bVV2MDE2ZlA1RzY2ZElTanVHZmVtSUNyeXR3dVdWc3RUOEdocFVNZ1llV216N0JHcGFsVDZFa0hw?oc=5"
-    },
-    {
-      "d": "10 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Tecnológica Anthropic bloqueou assistente de IA Claude por segurança",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVYwXzl4Wm9aY1IzNHJULUZLT1ZzdWVMSVhTc0hzZHdWanYxLTJrakw4Qm5qYXpoT2FtQ1FpTWxLbmhfQmFTX1JsejBHbzNqV19JWVl4c1hteU10cjlBbllsd211cGFNaENvRkpFcnlydHVfUUxsSFREblpRc2dDeldqaVZ2VG9pVVhCUG0teXo4cVkxV0FoUVlnVWxNTEpwZWc?oc=5"
-    },
-    {
-      "d": "10 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Mercado de habitação teve \"funcionamento normal\" até ao final de 2024, conclui BdP",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUENFQWJhVXB0Rm5hMWxKazJaX2lLWFZRODJZWUZNUUNxQWV0MFlhMFhJUWwwcWhfNVJXTzRwdVBURFU3MU53c2hTTHhGenpQTTBjVU5MOEY5d1hROWs5bE92VnJyVXNNOXdvVzRNWG0xVGNkYWVMSjFlMUNiY3U5QTNfaG50cXp5bUo1U0hhLWsxeEtlZHplSVJNNVlYT1dsSER3d0VKTE9HcDR0bXczX2lQa1VWWHdIeEJoRXpOb2RSWjRoNEpZ?oc=5"
-    },
-    {
-      "d": "10 dec",
-      "s": "Razão Automóvel",
-      "c": "Mercado",
-      "t": "Novo Santa Fe é o primeiro elétrico com extensor de autonomia da Hyundai",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0JadWlpLThMZmZ0cHl4NEg2djlUQjhjSFd5ZmdzRU14TDZLZFNwOG95bWl0a0xqWHJ3ejN0RXZYdDJzNDhnVXVjRHg1TEVyekdyZHp0aUt0Wkc5QWUzSTV4QWRSeHpuTl91eG0tN2tySDY5NlI5WVV0NWNiWkZkbnY1NkdpS1BCLUE?oc=5"
     }
   ],
   "stocks": [
@@ -82,11 +82,32 @@
       "v": -3.98
     },
     {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de -3.00% na última sessão.",
+      "v": -3.0
+    },
+    {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "up",
       "x": "Variação de +2.28% na última sessão.",
       "v": 2.28
+    },
+    {
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "dn",
+      "x": "Variação de -2.25% na última sessão.",
+      "v": -2.25
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "dn",
+      "x": "Variação de -1.92% na última sessão.",
+      "v": -1.92
     },
     {
       "k": "META",
@@ -96,32 +117,11 @@
       "v": -1.43
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
       "d": "dn",
-      "x": "Variação de -0.72% na última sessão.",
-      "v": -0.72
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de -0.71% na última sessão.",
-      "v": -0.71
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -0.50% na última sessão.",
-      "v": -0.5
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -0.87% na última sessão.",
+      "v": -0.87
     }
   ]
 }
