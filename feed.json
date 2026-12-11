@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:08:50.395060+00:00",
+  "updated": "2026-12-11T23:58:25.566698+00:00",
   "news": [
     {
       "d": "11 dec",
@@ -27,11 +27,11 @@
     },
     {
       "d": "11 dec",
-      "s": "Jornal de Negócios",
+      "s": "A Bola",
       "c": "Mercado",
-      "t": "Lisboa arranca a perder mais de 1%",
+      "t": "Euromilhões: confira a chave vencedora desta sexta-feira",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlJXaHdBQjFDWkt4SFBLdlRrYlJsVy03WjlmMnQwbTBrR0phVFJpcmw3aU82OGE1Z0x3dEc4VldPQ3N4ZXFydk5Ib3VTM2oyUFVPcUZiaG9Zekl4SHhHZjdDaENDaXpfR2VGUXFWOTBkTVZRbk1MTkZhb19ocmZ3VUhZRVpOUmJsTHZ1YU9ndTNJQdIBjAFBVV95cUxOX0Y5cUdqRjM1eFFseGpvWE5KcU1pMXBrcmEtSDdMUWltbWt1XzlnWnNpMEt4NGx5LWE2SFNmRXd2cnV3bnZxZnVPdnRNbVJMWmhnWW5NQ3NBdmd0YnF5ZlBKeTRtRk1fNkxqZ0R3QWlhZlhDY0ZtRHNlU2thZVdjOHZaYUd6V3d0dlRieA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmh4eXB6NmQ5QzBSOWVWNEZpNDJNRW10RFY4cU9WSWU1a1c4b0tUczduMzV5TUEtSVV3ZWRja21vNGI0SThBQU54NW1HUnhfY3MzNkhvYm5RbHRUWlJWX0V0aklXdGNGMURRWnBPeVN2VmE1SHc4d1I0bHFxeEFIdGwyX0V2U2VSMXpmTjdNR1NCbldzRndtcFhOOXVrQjNBYVRUY2c2Yl8?oc=5"
     },
     {
       "d": "11 dec",
@@ -43,11 +43,11 @@
     },
     {
       "d": "11 dec",
-      "s": "A Bola",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Euromilhões: confira a chave vencedora desta sexta-feira",
+      "t": "Lisboa arranca a perder mais de 1%",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmh4eXB6NmQ5QzBSOWVWNEZpNDJNRW10RFY4cU9WSWU1a1c4b0tUczduMzV5TUEtSVV3ZWRja21vNGI0SThBQU54NW1HUnhfY3MzNkhvYm5RbHRUWlJWX0V0aklXdGNGMURRWnBPeVN2VmE1SHc4d1I0bHFxeEFIdGwyX0V2U2VSMXpmTjdNR1NCbldzRndtcFhOOXVrQjNBYVRUY2c2Yl8?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlJXaHdBQjFDWkt4SFBLdlRrYlJsVy03WjlmMnQwbTBrR0phVFJpcmw3aU82OGE1Z0x3dEc4VldPQ3N4ZXFydk5Ib3VTM2oyUFVPcUZiaG9Zekl4SHhHZjdDaENDaXpfR2VGUXFWOTBkTVZRbk1MTkZhb19ocmZ3VUhZRVpOUmJsTHZ1YU9ndTNJQdIBjAFBVV95cUxOX0Y5cUdqRjM1eFFseGpvWE5KcU1pMXBrcmEtSDdMUWltbWt1XzlnWnNpMEt4NGx5LWE2SFNmRXd2cnV3bnZxZnVPdnRNbVJMWmhnWW5NQ3NBdmd0YnF5ZlBKeTRtRk1fNkxqZ0R3QWlhZlhDY0ZtRHNlU2thZVdjOHZaYUd6V3d0dlRieA?oc=5"
     },
     {
       "d": "11 dec",
@@ -75,41 +75,6 @@
       "v": 5.85
     },
     {
-      "k": "BMW.DE",
-      "n": "BAYERISCHE MOTOREN WERKE AG   S",
-      "d": "up",
-      "x": "Variação de +2.83% na última sessão.",
-      "v": 2.83
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "dn",
-      "x": "Variação de -2.27% na última sessão.",
-      "v": -2.27
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "dn",
-      "x": "Variação de -2.14% na última sessão.",
-      "v": -2.14
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de -1.86% na última sessão.",
-      "v": -1.86
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "up",
-      "x": "Variação de +1.83% na última sessão.",
-      "v": 1.83
-    },
-    {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "up",
@@ -122,6 +87,41 @@
       "d": "dn",
       "x": "Variação de -1.15% na última sessão.",
       "v": -1.15
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +1.00% na última sessão.",
+      "v": 1.0
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.81% na última sessão.",
+      "v": -0.81
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -0.38% na última sessão.",
+      "v": -0.38
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +0.37% na última sessão.",
+      "v": 0.37
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
