@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11T13:22:55.996273+00:00",
+  "updated": "2026-12-11T15:28:52.689696+00:00",
   "news": [
     {
       "d": "11 dec",
-      "s": "Contas Poupança",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
+      "t": "Preços dos combustíveis descem na próxima semana, especialmente no gasóleo",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGtPcjcycEEzTVZZYTV5OE9JQVMyWWVtZWVGMTlMak4yWDBCX1RMaXFrZ0JZc0p5MHJmQnFqckRiMUNtTV8wbGc1eF85NzFLV0lJVlR1OVdDTTRKZHZyUlFqVnBiNjZkSEdqdXBkcGV4eUMzbHJ6SFN4bV91Q0dlU2FlaWRwRWRZM21sRzAxSnV6QkdROHpPWU44U2Y3STNncjI4ZWhZRlBSTzJjQmFKbnB2TTlkR3NMTzlSM2J0YTdvVnYwenc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc2pzZVFQWlpTS3d3VXVJNVMwaHByUXFDekdyXzFOQzVyX3NpU2pnbXRGVDZZNUZlZ1J1Q3BXSGVUUW15aUVqZTVpT1ZOaVQ4aERKeURXeEl1Rm1JTlVXTXcwUVFmVVFxMmt6SjhIekJROGZWVzJ6ckQxT2VBMkZPeGkybGxMdTUzV1BHRlpFMUdVX3hsMC01TWdxWU5VLUtaSXdvdG9oSHhZTkFSVER0TWtsNVVEcnlYbFkwNEFnSGRwQ1BlVWRtcEIyRy1jenRVYlpDV013?oc=5"
     },
     {
       "d": "11 dec",
@@ -19,11 +19,35 @@
     },
     {
       "d": "11 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Azeite com campanha recorde deverá congelar preços em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3hTYjlMMGNBb2NkVGNqUGtEdG0tUjZhNGdvWlFJaVhCQWRUMm5HZ1o1X3psMjMwVVI0UUh6dGJQd1E0RDVQYUZWWUYwZGFmSVpqV01nVUE1TG1lOVBLT0dHY05yT2d4bEtWMlloOVFTTzdodW8xVHZEMnpKTHFLSEk0a3VtWTdWYzc3bGVTcGpva1phbDI2ekZPcjh0LW5aOHlDMDAwZ3FJUEnSAaYBQVVfeXFMTUl1cXpvd3R3QkxCTnBHN0ctQUxRUFhJcXVmZkhoOFBNR1gxcjNoM3UtQUlZSDF6dFZNdjE0VGJtX1dYc3VVcVpjM1RyTVdueFRsNGZoZml4LWFVX0t2dnd0V1BwT3N2MDVnVDZDRmJfUDBDTXNYTl9mS2k1MWZMTjQ2M0FleVVJamlydHFYb0JBZ3A5ck5od1VtSmFfd3FZbl83d2NFQQ?oc=5"
+    },
+    {
+      "d": "11 dec",
       "s": "Idealista",
       "c": "Mercado",
       "t": "Francisco Moura Veiga: \"A crise da habitação é um sintoma, não é a origem\"",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdWl6b0ZyRTludUxSUmJtUVRNeFdFZjM4WTRFaEJTNlZ2dnVYYlY3a0dhVXE5WGtWMkNaMklDNTRTclB5ZG44X25nOHpOdXFHVmEta0F0TU1NVUFZT0dlZVBpTG9XU2lOcVhWeGt3bm5uU0x5bWtVd3U0QncyTjlvaWtGMEFoSFFsQnZ0Wm4tUVV4SC10dkl6TFIyX3ZVU2N6U24walVORVhDbEYtQTdIakRtSXVBVWVlTUFQZDZ3NHBMdDBvdzRaUC1zUkRPSnlHSWlCbUJ3?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Quem são os 5% que renegoceiam o crédito de casa? Têm acima de 45 anos e escolaridade mais elevada",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2tYaWpobGtzaHRJeFQ0NVBFb19NX09yRmNkSnNUOWJFa1VLamhrc0Q2aEhFa1pyaGtDV3Q0TUhTZWN4OWlPUG9fZmxmV2tHajhWcTZzakJFbjg4aGZGb0oyU3VKR1RKX2s1d3FKWWNjaG50QjQyN19FaWlLajdQV2gyRmtBWEJfYldZN05pVkZGZ3E1STByZXJWZkxTcDVPbzFkb2hqa2IyNWx5VlFlSk9TbkFxYktpZWJkQV9lenV0WWk5V1E0V1N5YjFqWmx2SXBKT015S1prMHYxRzF2akVWbTg5ZlN1QmZLcnVLaF94aUs3?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Contrarrelógio no Parlamento veio a tempo de taxar a Galp",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUxXUTV5Qll0VXFYSjg3a3dPUnJ1bDRBZV9iYl95YWFVT0hxaGx3UF8zQTN3d0cwbmFhVTBHajZaTWRmWlhOajFxMTNVWGs0ZHdoOGpWUGFPV21KSnRURXhGVTN3Z3hjRFpTeXVCTUJYc2ttdXBtVjd6YWdZMUlCdWluRU9QY2ZVSW9SWDZLNDNydTNmTy1WcmstLXA1Q0U0cDJTYmhtclBhRXJpdDlmRDJQQ2U?oc=5"
     },
     {
       "d": "11 dec",
@@ -40,88 +64,64 @@
       "t": "Vem aí o euro digital. O que já se sabe? E quais são os próximos passos?",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0RFUFlZZkFxaElub2xzVlFYVDJZWklrNko5NWlKelBySDNVdF94ODJ4MUJyZnZtVDN6WDdSc2ZZRjNXVXA3TVZMODd1RHhRMmVNdFRSQ0FpMFdQX2tWLVFNekJnZUhoaUs3R2g2TTh4bTd6a2pBYTAxMnFHREZFdFlPajB5UkFJVmo3TW5kX1NITFJsbG5mRTd5VnZTV0JnVUd0RndCRUl4eExEWnJVbVVqM0tXd2VsSVZDWExQTEk1WVMzU2I5WElqNA?oc=5"
-    },
-    {
-      "d": "11 dec",
-      "s": "A Voz de Trás-os-Montes",
-      "c": "Mercado",
-      "t": "Preços baixos e aumentos dos custos deixam produtores de azeitona apreensivos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcDNPalZSaUcybjcxclF3NF9pZXdvTkpWT0Z6bHR0LWNHZFUzbW1rbGN4d2paSkp0dEVzOTlTREdkMmRPNzV6bkJYUS1oUVB0cC03OUE4ZDl3Y1hheDczazVtakVDTGRsbWRDa2x6X0FxaWdCRWJrX29vQUZHVEhuY2RtNjNHaHo5bTVjWHFjREw1c2lBMkUtOUxVeVVSWnpuOFVPZVFZX1RPX1ItYV95WHRn?oc=5"
-    },
-    {
-      "d": "11 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Bolsas europeias caem pressionadas por receios em torno do investimento em IA",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHhSZzR0b2pTd3E1UUpnWHFTNjlxV1ZBNUJoY1pzby1wdVF1bEVpTk90THhhWmlBYnZ3b2hCS202TzhxX2RjOG1jVnpFUlVETjc3M1o5cUV1T281eWpRTTNlYzlzSEdRT1ZoVU1ULXpzRWZtQzVjME9FMmF0czF4c0NGT1BBcWtIUW4yOFVoMXpMZ05QblM1WjViV3JCTml0OGZlcGRRekgwRGczaEdISEdkMmY5aWlmRlNSSXhjX3FxYkdQbk5z0gHCAUFVX3lxTFBBSjVLZTRaTGFmdGNILW9seXBIUFR4bkFkX0dxenBCVGpYaWdoVUw3RGNpeFhJNURrWGxEeE9QR2VYTWFUNTVSMzlCTEsteGthOFlPNEZ0cW94LUxkdVlVWUpWd1o2U0JlMW84Y09iN2hITUZ0cFA3SDB0cENYQk1EeUMtcGVwOHZRX1dHd1JkWVhiM1lyNUNJWVFkVWlpbEZuM2pRanQtdVNDbjVuRlUzWVFTeEVCdkdpM1NIOE5WZHdB?oc=5"
-    },
-    {
-      "d": "11 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Quem são os 5% que renegoceiam o crédito de casa? Têm acima de 45 anos e escolaridade mais elevada",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2tYaWpobGtzaHRJeFQ0NVBFb19NX09yRmNkSnNUOWJFa1VLamhrc0Q2aEhFa1pyaGtDV3Q0TUhTZWN4OWlPUG9fZmxmV2tHajhWcTZzakJFbjg4aGZGb0oyU3VKR1RKX2s1d3FKWWNjaG50QjQyN19FaWlLajdQV2gyRmtBWEJfYldZN05pVkZGZ3E1STByZXJWZkxTcDVPbzFkb2hqa2IyNWx5VlFlSk9TbkFxYktpZWJkQV9lenV0WWk5V1E0V1N5YjFqWmx2SXBKT015S1prMHYxRzF2akVWbTg5ZlN1QmZLcnVLaF94aUs3?oc=5"
     }
   ],
   "stocks": [
     {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
-      "d": "dn",
-      "x": "Variação de -5.46% na última sessão.",
-      "v": -5.46
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de -3.74% na última sessão.",
-      "v": -3.74
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "up",
+      "x": "Variação de +3.83% na última sessão.",
+      "v": 3.83
     },
     {
       "k": "SIE.DE",
       "n": "SIEMENS AG                    N",
       "d": "dn",
-      "x": "Variação de -3.71% na última sessão.",
-      "v": -3.71
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de -3.56% na última sessão.",
-      "v": -3.56
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -3.08% na última sessão.",
-      "v": -3.08
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "dn",
-      "x": "Variação de -2.97% na última sessão.",
-      "v": -2.97
+      "x": "Variação de -3.57% na última sessão.",
+      "v": -3.57
     },
     {
       "k": "ALV.DE",
       "n": "Allianz SE                    v",
       "d": "dn",
-      "x": "Variação de -2.55% na última sessão.",
-      "v": -2.55
+      "x": "Variação de -3.20% na última sessão.",
+      "v": -3.2
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -2.58% na última sessão.",
+      "v": -2.58
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "dn",
-      "x": "Variação de -1.98% na última sessão.",
-      "v": -1.98
+      "x": "Variação de -2.39% na última sessão.",
+      "v": -2.39
+    },
+    {
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "up",
+      "x": "Variação de +1.50% na última sessão.",
+      "v": 1.5
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +1.33% na última sessão.",
+      "v": 1.33
+    },
+    {
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "up",
+      "x": "Variação de +0.98% na última sessão.",
+      "v": 0.98
     }
   ]
 }
