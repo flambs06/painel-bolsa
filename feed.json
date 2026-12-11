@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-11T03:32:18.053109+00:00",
-  "news": [],
+  "updated": "2026-12-11T05:31:22.051731+00:00",
+  "news": [
+    {
+      "d": "11 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Amazon.pt chega em 2027: Portugal vai ter loja online própria",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3dHMXJjLS1ZTDBuTU9ldDN4andBNmtJYTNrcEtLaEJ3UkVKTHUzX05uMGxsZzlDb0ZRNE5UVHRINHdPNkJncG9HMWlTSFh4UzhOQzYyeE9KTWxJc3JCTlRGeURIOFQ1VE9DMDlvSmNQbjFUQzZRU3FCNGhEMnpWeXd4LTRtX2R4bHg2VmtOZEs2aGJBUU8tdlFDcHpwS0dZSHB4eDk4bmdBWmVJ?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Idealista",
+      "c": "Mercado",
+      "t": "Francisco Moura Veiga: \"A crise da habitação é um sintoma, não é a origem\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdWl6b0ZyRTludUxSUmJtUVRNeFdFZjM4WTRFaEJTNlZ2dnVYYlY3a0dhVXE5WGtWMkNaMklDNTRTclB5ZG44X25nOHpOdXFHVmEta0F0TU1NVUFZT0dlZVBpTG9XU2lOcVhWeGt3bm5uU0x5bWtVd3U0QncyTjlvaWtGMEFoSFFsQnZ0Wm4tUVV4SC10dkl6TFIyX3ZVU2N6U24walVORVhDbEYtQTdIakRtSXVBVWVlTUFQZDZ3NHBMdDBvdzRaUC1zUkRPSnlHSWlCbUJ3?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Nvidia reduz salário anual de Jensen Huang para 1 dólar",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1VodWR0bXhXR2M1cURxZTBzd1hXU0NGZHFLdWVvTF91RVJuM2J4Y3RoYTFuckp5cGtHdE16WXFkb1REczZJeEtkUTRUUEVRRTRqZ3VTZ2Rzc2JCV3dzdDBnenN1WU5tM2tON1hOLXB2YVhCcjZESU1rZW8yMTZGaVYtLVJyUGo4Z3hSWWJFLWhpZVhQLWZ2QjkzZlkzQXF5bEE4a05rTDkwZS1kOGc?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Wall Street tem pior dia desde novembro com receios sobre financiamento da IA e juros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY1lGNHBqdUtmRmwwR0drVGwzN3VvZVNkMzh5V0JURDFOYlBZU25kNEtxbnhhTDNCbGExWDZiQTVTLVVtS21TUDNyOFJFbUJ3RlZTU2JQeXlub283U1VJNW9sNzd0TDlLVy1fbWhScVhOOGhMb2s4SFhqQzh1QjJObEVUWXN0TlFpVHhiNGZDaVg1LXBxV2YyOE9xbHV2d0w5b0xRUnJWeF9idVZqZWh3Mzk3MXNkZE1yblFNZWdiVzlvQ05oS2ZLTGs4UG91dGFLRm9TanFrTdIB0gFBVV95cUxQczZnQ1hIcElQWk53WHJqZ1I0cXNROXZoMUdaRFVFeVdxa01uN2M2d3RKU3d0M1hhRnozR0JFTjE4MC1OY1FPbndXYWFzWGNwZXJYOGpfYk5fY0NBMERtRXFzdmVLX3dIU2ZmWjBsM1NKZlhwLXIydkFFXzJpenpucG0xVl82d2dlT1h6bWxlWWx2ZVBWeERHb1lJcTJhV2RVOF9vajlKbS1DSEEwUnRtTnJLbURwOVRiQ0ZHZ2FqdkU2SkgxNGVIa1JhLVRsckRfa1E?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "CNN Portugal",
+      "c": "Mercado",
+      "t": "Europeus vão passar a ter um limite de euros digitais que podem ter",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1lwUmFZUHJQd09xS2dHNXhfTW9nSi1PNXdZQWVCMjFUcnhmYUtTSkFQOUpvajRLMnFxbjN3Yy1TLWJrcDlrRHRqOWdURVZUZjRoZm1NUi1wTHZ3STZobVVMYm9PYVo4NGQ0VEdhYXUtVWZrdDV6dmw5SlU1Nk5Ub2o2QVJEbU5yM05OQTJkNGdienpTMW1CVzFYR0NiTTl4ZU83RDItVWtPUkJJTF91Q0xJeFh2Vm5wZWdndy0xTE5jZzNSY3NoYUhIMXFMbk1SLXl4d3hlenBKN2RyMS1j?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "dnoticias.pt",
+      "c": "Mercado",
+      "t": "Madeira mantém apoios à compra de carros eléctricos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHh6NURJeXVmaHE4VE02anNSOW94SVZmVjV1c3FTLWMwR1ZTbzhZOVJIQWpvQm95WFU5c01uYWhJTjdaY0FFancwZW1JVjBwM3NjbDBlUXpDU2ZOZ19UN3Y3RkkzRXNYYldBM2NOc2R6UV9yR3hsbWloVlpyTDd2cFJ2bG9Ia0hkdTduTnVrcjNuN0t0TURBNm1qcw?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Indiferente à pressão de Trump, a Fed de Kevin Warsh subiu outra vez os juros | EUA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNElnWDFpVVdQNkM5ZXkwMkhfdkRfQUNBcWctbzE5d0NMQmVUaU5BZjMxcUF3SW1JUVJ0cHBPOTBQRXBXa2JIc0p4VzBieU0wVlgzUGxNcHVWTHZzak4tRmdXb1FMODhHUHhEMWRrNVg4cmpvV3RWWlJZaWIxMzVkVDFTSldqSmFXSUVaU0VMRTUyRS1kZG5sQVE4TE9yalJXcWdPeG9CTkpoNEV2enV4b1BB?oc=5"
+    },
+    {
+      "d": "11 dec",
+      "s": "Idealista",
+      "c": "Mercado",
+      "t": "Habitação: incerteza afeta senhorios, inquilinos e proprietários",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTA4NlhkSk5VZW5POGQxNGdPS1preHBIZmRTN25lZjB6S1U1MjRGWjZKbjdrd2l0Y0RNS2FfQnNVRkI4U0ptUGFwRExFLXJRamtHWWU3cXpLMFZtTlA3LXViYUJfdURqSnJvd1BmUVZ3aGVydWpHMWxSSVRiLU83NS1OQ0xjZUlXUnBGQ2JtaGtsYy16dzE5LW1DbWJ4ZUI5eE9DUkNHV0lrV296Nm1YcVA1REFZbVIxSl9zXzV0VlBZNjJZOHd1QUpyUQ?oc=5"
+    }
+  ],
   "stocks": [
     {
       "k": "NVDA",
