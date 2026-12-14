@@ -1,71 +1,6 @@
 {
-  "updated": "2026-12-13T22:40:52.859863+00:00",
-  "news": [
-    {
-      "d": "13 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWJrYnk3UTc3SWFDdVZNdGctZzlBeExlelVoOU1ZLVdLOGpOd3Z3MGRjMEtyUklHdEtnNEtMNUFqcVNVZ1VmbXg5OXlPa2x2aWd2RUVWbkJ6VXZGeTNvWURGRmthenZ2bUZmdWVsbFoyc0hObVU0VlNfTmp6X2Jhd1FxQUdNNlR0aHRXdlhzRkthU2V0dDB4QkNqRGZZZDNJdW8zZUlNc3ppN3AxUWtLTzFiY3NyQQ?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "Euronews",
-      "c": "Mercado",
-      "t": "Portugal: tripulantes de cabine da Easyjet e Ryanair anunciam greves para a quadra natalícia",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjJYOGN0NkRPQkVuVTc3RFFhcFZWdjJnTnFHcU9CWHc4MXpQWUNUN1d5RWdWOTRKNXc4d25lU0c5SFotRmxYcTFza1BwMzhIOVdqampEOXVycmNvaFJYNGtxeC10RlNZSF9DaTBZYkI2Ry1OX3U3Ykd5MjJQbUdWWFNWbzlGREI0bWFFaFU5ekNYc1N4dm5uU3V4T2U5YS1MUVhxRDc5RmhUdlBmb3l3NUxibDN4djEwbUdadVdHWDZTTGs?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "Contas Poupança",
-      "c": "Mercado",
-      "t": "ATUALIZAÇÃO ISP | Preço dos combustíveis na próxima semana (14 a 20 de dezembro)",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNQTlMZEZmZFJ6c3lfSmVTQl9RdHg5enA5TFVmQXZIQ2JkOGw0TlQ5dWQwdVZrdFliUzZ4MXdPd0hkZThLQURpdGZUNjZZcEZ0bG52TmNHVkNOejQ1eVJNeWNlSEplTkFRNldDZXRFd1l6dkMtTFlSYWtmNHJxNnptYmtSSFdWSEV3TUFzTUVDN2w5N3RPTl9yVDlVY2NhWGs5NFRtczRGMmh3VDIydlZaSzNzRkZueUU4R1JSd2xuWFlXQzMtRDJOMGhZSHYyMTJmX1FtS0VMUjljWWl0MWZoUlhSSVVRelByV0E4eDVpelZqaFhuUTJXVF9ET2hVMEhMR1EzTGNIWFhDOGJMcjFpdXJMMHpyLWVnaWVtR3IwZlRnMHJBR09xemxET3lBdjVKTzIwa3VPd1NOVkJwMVJnam1Xby1qOHN3N1hCcGRMNzlCLWpvVWhvcEhGWERlZHpndnp0SGktSUpjOTBRV1FLdzNBWF9pRzJSdV9kcDZsZnV4ZXBDQkdDUzFzMWptS0taMzlRMHB1Rm9UUXhER18xSDF3?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "Pplware",
-      "c": "Mercado",
-      "t": "Ciberataque aos Jogos Santa Casa expôs dados de apostadores",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDc0U3NJMUdRbUduakh5dkRVZDkxUURRT1dZclVfbkZuQ2hZM0lMT3hFb0ZjS0p5SDRidThndnVOX3c1ODl5bllYQTJiTHpudlpPWXd6NXo0OFlIUVRxMHcwRDRsV0o3SEhNdFB4aGtwUlNSQkd4d1dheVluYy1tQ3Y3OFJWcVh2MWpLSHNtZUpoaHpxRjVNZFd2SdIBoAFBVV95cUxQZ044d2NHRld6eHRQbko0dHJJdmNvazN5clpHMmROM0FpQTkwSjdSY3h3cE5WSWVnaEFvcm9vX2laQkNNTDVnUEFJSENERXN1cXQzRlZhY2ZFdzF0UzVnZkYyOTdmZUZNalhEbGxGY3NmVlVIVEkxc3dkcVU3YkNRQ0VqdXVSVE44Um1rb1lhQU5nRmZOQlY2cUJ2eEU2bFVS?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "A sua semana dia a dia: Últimas reuniões dos bancos centrais e o dividendo da REN",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjFIbHBxZ01mODYxY1dyYUl2TFhMNlBkVXR2NnUxOXFpQ0Job2FtaTRxYjl3OUZiclBDdHBOS0RvMmNNM00yMzczOHlWNHJUWHJiVUZHWFItbzh3VV9rMk1LR2FZdVYxQWJvNFBvb1hXR0JkbkM3ZUZ2TXBXcHFaMTFZczh4MVZkZEIzRVFGYXcyWHFSNi1MV2EwT1otYXBUSkxYODJ5R3BQWmlVTEZvTy1GQkZLYzk4TDhYSTFUX0JtTEhkelowLQ?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "JM Madeira",
-      "c": "Mercado",
-      "t": "Viagem para a Madeira termina em agressão a bordo de voo da Ryanair",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGlhSEJGTTdCOFNQcWlCZEd0aGROMUJPUGdITDlBOTJIemlfQi1ERnB2eHhtdFFwWEFHU0FjajJJUDgzZ1dldU42MXhEcXdDUWVVRHQxckdDNVpvLVdTelRHbFJ5WkZGTy1wU2xuS28tbk40c2E1MkVIMU9OT0FRdVVkLU1JSkZGWGxEQnF0TmJlZ1FhVEF1Q1VMQm1aZGtkOHduUWd0dDI1Q1dXTDNXMXRCR1FCMm1uREwwal9OeDg5eGduYUdR?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "O euro digital em cinco perguntas e respostas",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzNwdXZQQ2Z3Vjh3V3E5aWJYSkNvaVdQdzEwdXRoVElfVlRrUjhVN3ZlVmRuY1lBb2dVXzdzTldReHYxWUMyZEFaWDYwRm5HdllaLUxFUU5reEctLWxvSUJWcDFuTHAzUm1TVHNtUTlGNmJKdXpBTFp4UnJhTktWaTdJNzRLaXZyTm5TaHFCSm96ZUY2cG0yXzBlSXhYQU9Jek9GSTZqV25yNTjSAaYBQVVfeXFMTkRHdVBvWVBaWnFQWncyUV9tMU0xZWpCbHFiQmJRRm42WWliNnJTYWI5aWd6bWJ5bFBibk5WWWd4Q2drVWZjR2ZYSldONm1WcTZmWHczWXVQNTJmRElHU2k1dDBESmQ4LW9ZQkpYSExlamoxRUNFQW1BYXZLZkl1MUx3YTFIVVBCREJ6NkloSnZCalpyaGZtam5hd2c4X2VmV0pfSTJYdw?oc=5"
-    },
-    {
-      "d": "13 dec",
-      "s": "ZAP Notícias",
-      "c": "Mercado",
-      "t": "Vem aí a Amazon.pt – queixas aumentaram 63%",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDVk5sWmVmaTBHd3dNeWFNN0g2VDNiTEtuQ1p6TzRzYS13OUUtTy00N1lib0JvaXF0akdoc2poVlBPcjAyWlEySjUzNnNFMGdNTndVR1Z1TzU?oc=5"
-    }
-  ],
+  "updated": "2026-12-14T10:32:22.406413+00:00",
+  "news": [],
   "stocks": [
     {
       "k": "META",
@@ -78,36 +13,15 @@
       "k": "BMW.DE",
       "n": "BAYERISCHE MOTOREN WERKE AG   S",
       "d": "up",
-      "x": "Variação de +2.83% na última sessão.",
-      "v": 2.83
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "dn",
-      "x": "Variação de -2.27% na última sessão.",
-      "v": -2.27
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "dn",
-      "x": "Variação de -2.14% na última sessão.",
-      "v": -2.14
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de -1.86% na última sessão.",
-      "v": -1.86
+      "x": "Variação de +3.41% na última sessão.",
+      "v": 3.41
     },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
       "d": "up",
-      "x": "Variação de +1.83% na última sessão.",
-      "v": 1.83
+      "x": "Variação de +2.86% na última sessão.",
+      "v": 2.86
     },
     {
       "k": "NVDA",
@@ -122,6 +36,27 @@
       "d": "dn",
       "x": "Variação de -1.15% na última sessão.",
       "v": -1.15
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +1.00% na última sessão.",
+      "v": 1.0
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.81% na última sessão.",
+      "v": -0.81
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -0.38% na última sessão.",
+      "v": -0.38
     }
   ]
 }
