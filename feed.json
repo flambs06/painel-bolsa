@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-16T22:56:17.098004+00:00",
-  "news": [],
+  "updated": "2026-12-17T03:06:24.146805+00:00",
+  "news": [
+    {
+      "d": "17 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Lisboa segue maré vermelha europeia antes de decisão do BCE",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUR4Z1doSnV1aE9xelZCeWZ3YlhmQ2lfVVpTWWpIZkpHTlVPTXBJWU1xWGNhaXprejgzY2E1ZVZYZGEzTnF3cmZCUnNSN3R3bjg2TlhiVlNVanNCdnRqYTRiSm9kRWZpSEVZc0ppS1oteHdIOVFESG04MVAxY2pkbjhpVU85aU9jQmt1ZjJzSDdWakk5R0JPWUc0NEMxaGp5OHVINU0wc1EyemtlZ2VUSFN1Nk3SAa8BQVVfeXFMT0lRZS1MeER4andQazBoV054ckU0MFp5R2QtbU1lRUxlQ3dVTWRQZ1VvTm04NHpvRmNfQVg2TUV3NTNDQXRzbmdpNlNaSXhYRWFmZC1ZUno2bzcxako4WTZXWTBwRm56dDFDN3ZjNzJieF84UE9UeVF2LTZzeWZ6MnQxX1o4TW13b3FHR01iUkRxQ0Z4X25HYmw5U1FSMDcxQk52enBmNlREa180WGdSTQ?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Televisões propõem fim da TDT: quem vê TV por antena passará para a internet e o Estado pode encaixar milhões",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVm1NMUhyRkxROGxiNHAzbkdRNG51U1RhWlRicmdFYVBRaGo2U1FGVUY1bThMY1pBVzBGRVNSU29IWGxta3NlSWZ2VjZlbmlmS3YtZjhaeDZLV3lfYjBvZmJNNFllcWtmWHFRYWpva0Z1X0ExZ2xhSlpIWGJjM1BwanM5OURENmxUeU9fT0UxVzJDdjQ5WmlpRkZuOWgwRTJtZmRjVjA1b0pDeEJaZjdod21qaWJ0T0R5YVhNeWtDS1ByV1J3MGxoWEk1SUYyYi1wUEEtMTdYS0JlakdY?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Observador",
+      "c": "Mercado",
+      "t": "Salgado, \"campas\" e a guerra à Sonae: tudo o que disse Bava",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQclpURmtvSUVqeEk1VTgzQ2R3QXZOR3EyZ3Y0XzF4X3E3RVdDVk5xNjZNbXlGWkx6dngyT0FZbFh1eUtnN3BuOHByc1RjN3g0bWVUTzBDUGtiOE9LZ3hXcHR6RG41S1FrRWluTVdRUHdqRXo0VllvVTMtYnRQYWplUHlqZDNIQm0tYXdyanB4UzNSbTY1bkJxWWE5RUdtZHgyZEJVdlptRjIxSUVDM2hlWnpxSVRBTzU0SDF6cFVSVmlIRk1zOV8yV0docndTcmo4U1pDQUlRQ3hyY2FDdzE0SWd3R3F2ZUpmX0hYR0V1VkRMeHZ2dU5uQVlBSQ?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Jensen Huang admite ter tido mais relações extraconjugais com mulheres estrangeiras",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmxIVWFYLVVFTG95Wmt3ODI2ODhvam01cEd5aDQ4X3hvaDVnYjU0U2xIaHRvU3hhZ2MzY1dEMGR2ZUxIWWVhYnVWUGo4WldtaEEzeHN1akN2aHZralRrTkVSQmtzcEd6RElMY2VSMzRkSU1GS3RyZF9pVEZzUnY5dXliZkUzRmFWcGxOampqdkhrT0FqRF82bFdvT0wyQk5pT0lEel9ObEE4Zmppc29jNHdfYlZqRUp0cHBaY3dn?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Eletricidade e gás natural mais caros em 2027. Médio Oriente pesa na decisão da ERSE",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN3BzbmNuRlhKd3lHalFUSS0xb3dFZ0o0NkxQU3VuemFzbmxTS2liRXViOG9zQVZOVHZxR01MUTMzQXJiZlI3Qnc3WTVPN3NZOWJDSXB4R2lEMEo4eF8zeGs0VEQ4Nms3SXo2RFBqeWU4cUdzaFp2aGFJb01qNWVoX0F3cXBKMjFrSWxmOXRJOWNxVTlNYXZKUVZIelZ2cE9KMlViZlpvZmFpazdoLTVpYlEtdldKcXZOZVBUbTlyMzJqd2EwdmhVVw?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Planos do Governo para a Defesa fazem regressar peso da dívida pública aos 100%",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnJFdVM5Q1JFcTlVY0YtSWk3M2FObS1WMFA3N1hncFl4RlRyR01uVVRPTVpabnM5SnRmcWNLSlVPSy1jTzlzOG5GbHRuZm11Q3A0S2NXT0dKeG5uU0lFc05RdkdRVlR1SUJuSXR4Szk2clUzZnh6dkdpRFV0eTNtNmszS0QzWFhRUFQ1bVZFQTZuX0xGZW5pVFpLT2tXd1Juc3lLeHpn?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Flycarreira chega em 2027: nova companhia aérea low cost vai voar para os Açores",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMVNzZEdPRWFxZmRvYU83bmpnbERBM0JsUjNIR01JRGZpZEhKY1Q1VVF0N2lNX0M1Q3VINTNRNnk4TDAyLWNCWVpYMjhydC1RcURFVVlSdGFBOEVYQ1lWbjZmcWpyY3h4Nnd6eWtCNHBnV1M5Mmo5ZDd4X094d0JrNlFDRlVodGZhc2hPZGtYYXFOaWE2NUprWTZEQjFvQ2h3TG04dS00TjczdEhDZTBydGpPOXRmTm5XZU9BRnFEUXctYnYyVTdHY18td0JHVUJZbEdfdFFqSWxUNDhMTU5aYmxR?oc=5"
+    },
+    {
+      "d": "17 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Estado sai dos CTT enquanto grupo espanhol se torna no maior accionista | Correios",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObmZmVDhhLUJsYThEbk9fR0t0VFdqZldXNnR5d1dsNWgxWVVQWTZ5bllIX3paRWlBNEg0STR1ZVFfU0V5bUlVWDdqMUc2UElyVTVxMVlkNHl1NVktYzF6aUJ5U1BMenVGR1R5VzVubnJEVjdyOU55SVRUSXl4WWhMUnhtaFRTTFdESE9DTVFhVnVGMDZEYXpTY1hBYnZvczhjcFptYjg5eDB1Qnk2dFY4bFR2M29lZFZlNm1z?oc=5"
+    }
+  ],
   "stocks": [
     {
       "k": "NVDA",
@@ -17,34 +82,6 @@
       "v": 3.07
     },
     {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "dn",
-      "x": "Variação de -3.03% na última sessão.",
-      "v": -3.03
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "dn",
-      "x": "Variação de -2.56% na última sessão.",
-      "v": -2.56
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de -2.45% na última sessão.",
-      "v": -2.45
-    },
-    {
-      "k": "BMW.DE",
-      "n": "BAYERISCHE MOTOREN WERKE AG   S",
-      "d": "dn",
-      "x": "Variação de -2.40% na última sessão.",
-      "v": -2.4
-    },
-    {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "up",
@@ -57,6 +94,34 @@
       "d": "dn",
       "x": "Variação de -0.72% na última sessão.",
       "v": -0.72
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "dn",
+      "x": "Variação de -0.34% na última sessão.",
+      "v": -0.34
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.23% na última sessão.",
+      "v": -0.23
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "up",
+      "x": "Variação de +0.00% na última sessão.",
+      "v": 0.0
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
