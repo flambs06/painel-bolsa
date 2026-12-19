@@ -1,24 +1,16 @@
 {
-  "updated": "2026-12-18T23:25:01.283738+00:00",
+  "updated": "2026-12-19T04:17:42.330637+00:00",
   "news": [
     {
-      "d": "18 dec",
-      "s": "Diário de Notícias",
+      "d": "19 dec",
+      "s": "ECO",
       "c": "Mercado",
-      "t": "Novo alívio: preços dos combustíveis voltam a descer na segunda-feira",
+      "t": "Preço dos combustíveis recua na próxima semana",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXpsYzFlTlN6NHZOQmw1NjRhOVp6N0l3NXVoMUdkZXF6YW1qeDFiY3JfYjhXaWl4aFFibVphb0lRblFMQWEzYmNuaFhfTU9vZk9LVUpZSjFDdTVPbmNEdWZjUEdWMnlmQnBwSXNUTVZEU2tXWmFFTWRJb3ZjWnN2SDRyRFRuTHhDeUc0VGtPU0dfZS12eC1R?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmV1ZGdFbkhNdUg4c2d4SHQ1TEpXUjZVMlRtcGxhMW94OGF5bnBUcW9QTFliM1V6SU9xcm1La2dvNlE4WWxfeEcwQ2wwZy1IS2hKd1p4dHBsTjhlZ2FEY2daV2xBanFoUlZMbU80c0NKaGhKNVBmZlhUYjRkRVZrUkF3aGE?oc=5"
     },
     {
-      "d": "18 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Sindicato indica que greve na CGD fechou dezenas de agências, banco garante que são só três",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckladlpCbE1jLVBKeHdJbXhpNVZYYzZMdEVxZGpFcnVjMzNHV0Ziazk0UUtUcjBVTEZRZ1FDOEhqUThVbFQ1Yk5pSmhUcUhLQVAwbmZaTXk1elhEalMzQ1piR2FMTWpRNEtKUFhGZndWZnlXOHZQT0w0QmNseF9DeUxfejlSOUhmTzVmUUdaZThqNk5Ld1BJcFRqR1g1MFJvSVZRRDFWVkVKRDJRTXYzbUV1bnV6WDIzS2Jua0M1Y1BHS2JTY2NtRGVJLWJPMVBwWHc?oc=5"
-    },
-    {
-      "d": "18 dec",
+      "d": "19 dec",
       "s": "Público",
       "c": "Mercado",
       "t": "Prestação da casa vai continuar a subir e acesso a novo crédito fica mais limitado",
@@ -26,15 +18,7 @@
       "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFdHYl9xVktCUVpjWWMxZHQ3a1dxSG1rVUVRSzN1a0RtRFhSb3FSNXJWeGJJVWR0Y3lMUU5iaHZ0UllIRy10ZnNVcVlQTmxBeEJJNWZxLXp2Y2FDM2o4YS02WEtkUmhrYXdwZzZiSlZTcThwdmFhN3l1WGdUZTU3d2JkcEV1NS14YzYtYVg4c2hYTENhWXVFMTl4ZE9ZV3pjVlNmWW54V05aTkdGdzB5ZEZHR3N2Nl8xcFFKSWVIZ0Zpa3U2NlE?oc=5"
     },
     {
-      "d": "18 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Inteligência artificial: Deco alerta para riscos de usar o Muse nos pagamentos e na gestão de emails",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeE52aXlid1NDWVk4Y0ZHNG43SHU3WjBuOTFrOUYyY0hXQ0R0Qmh1WHZodE9LNmxWSElZVHl2cG83TTBaaGNwMWRSVU1ITXVRVmdmTnZFenRnMTFKSUEyakpzNFQ0NVlGV01Vd3NaM1EtMWNlaWp4ZEJIdTNvNXpJNkhwWW9kVFNBWTI5Y2RhOVdpbWJnanJzSEUtOFJjdmJUeF9CbWtTOThmbC1sMEowTDBOVkZxVHRtSjBYakN0ODJfV0R6dmFGUWhYUXpoNTBIZEE?oc=5"
-    },
-    {
-      "d": "18 dec",
+      "d": "19 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "Lisboa segue ganhos europeus com impulso da Galp e BCP",
@@ -42,7 +26,31 @@
       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMU15Z2tPWFVKRWlyWjg4V21BZG1kTmRucGEyNG1xTnJvbXNlTXBzX3lRQlRpNWh1VnRUTGw5YXB1MkJzbng2eU10bHNVMnVHY2Fqc2dSMUMwQlhGd1JZTjlmeC1PVS15b28tMFItT3ktNE5JMkIxZktvZ2s2Y0U4TFBqbkoxMzJnOWppYmpvRVRkWmU0WW5MX0FfMEtBcW1uM2lJN3NhUjJSNjdxamfSAagBQVVfeXFMTzRQZUN0M1NjaDJRZU5fR05pTksxZHUxSE5wc3JmR09VNGcyX2xNZS1RSEJMcGN3YTAxTXFnZ0t3WWdncF9SNmNjLXNLMTN0eUNHMDdzMFRzUGNYM0NIQ25ySjVDVXo3RmRIRERkdTB3OEVGVGhIVWJNaWMtLVNqa2JNQTdWbkdaLXpzbVE1U1BXUmE1LWxwQWhmOTV0Q1NXQkphNHJaVjl6?oc=5"
     },
     {
-      "d": "18 dec",
+      "d": "19 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Inteligência artificial: Deco alerta para riscos de usar o Muse nos pagamentos e na gestão de emails",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeE52aXlid1NDWVk4Y0ZHNG43SHU3WjBuOTFrOUYyY0hXQ0R0Qmh1WHZodE9LNmxWSElZVHl2cG83TTBaaGNwMWRSVU1ITXVRVmdmTnZFenRnMTFKSUEyakpzNFQ0NVlGV01Vd3NaM1EtMWNlaWp4ZEJIdTNvNXpJNkhwWW9kVFNBWTI5Y2RhOVdpbWJnanJzSEUtOFJjdmJUeF9CbWtTOThmbC1sMEowTDBOVkZxVHRtSjBYakN0ODJfV0R6dmFGUWhYUXpoNTBIZEE?oc=5"
+    },
+    {
+      "d": "19 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Sindicato indica que greve na CGD fechou dezenas de agências, banco garante que são só três",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckladlpCbE1jLVBKeHdJbXhpNVZYYzZMdEVxZGpFcnVjMzNHV0Ziazk0UUtUcjBVTEZRZ1FDOEhqUThVbFQ1Yk5pSmhUcUhLQVAwbmZaTXk1elhEalMzQ1piR2FMTWpRNEtKUFhGZndWZnlXOHZQT0w0QmNseF9DeUxfejlSOUhmTzVmUUdaZThqNk5Ld1BJcFRqR1g1MFJvSVZRRDFWVkVKRDJRTXYzbUV1bnV6WDIzS2Jua0M1Y1BHS2JTY2NtRGVJLWJPMVBwWHc?oc=5"
+    },
+    {
+      "d": "19 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Os números do Euromilhões que valem 28 milhões de euros",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0kzcGlLMTBCZGpJeEhWVVBpVDFoandHSkdpNkVyZ2p6N2xDeHNDZjZ2ZEYzOFFvT1BucFplMHU0S3FYRVNscUh2c3NGbGJuOU5YZ0dMTWxiZ1RZTXBrWXFNTGcwaW54eXRsWXpNZU5HSFR4bVIxOFpPWkFMYjB5eEtEV0NxSVlnWlhSUnNXWXA4d2RYVUxEVkZHRDNjTlXSAY8BQVVfeXFMTkw3bnRGODEwV2pkckpDUHRodDFLQnBPM3dTaEdpaDZQbkFMaGFER2NfUW9seVBhbW9qcVZ1a3JsNW1CWHJsaHlLU2hkRFo5OEY5aktHdmxTRF9RNWt5cldaWFdieDhEYVQ1aUk2SXEtUE9EYXlGZDVYR0dLQkFzcVJZeHZXYzk4OFA5bmtvOG8?oc=5"
+    },
+    {
+      "d": "19 dec",
       "s": "Jornal de Notícias",
       "c": "Mercado",
       "t": "Sindicato repudia fim da TDT e alerta para criação de \"TV-excluídos\"",
@@ -50,20 +58,12 @@
       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFNPcTRVNzZVSkVoUElDWTJWWDBEdUZ0ejNudmxIdGl0VFFHbmREM0xqSFMtUEx6cDBlZVdPSjNPWlpocXBBazhwSGl6cWVoWFF2NnM0X1N1M2dXd05MVHc5dl9GTTg1d1dudnNvZm1JbEJMM2ZSZjJiTm83VlJFUjR0RDRpM0xMUXdTSUFDSnJyWXFid0YtYm1PSXlkR3o2VVZndTdvc3hPQdIBngFBVV95cUxQbFc1UnpSY3VVZW9zbFhPMTdEVHRoUzdmZjlqenROU3Jma1JfSzRBTmhwZzR4N3J4dXdqLTFSb1Qyc1hUUk1XcmswSmRBR1ljdjB6RlFYTHBON3hGUF82amlfc2QwcHBaN3BPX054YnlvUWVKQWRpSGltbkdZV3FaUk80WFllVzJjZ2lFdXFFS2RlODUyR2xuMXljR0xSZw?oc=5"
     },
     {
-      "d": "18 dec",
-      "s": "Público",
+      "d": "19 dec",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "GPT-6.3 usado para reconstruir 182 documentos de Epstein que tinham sido triturados",
+      "t": "\"Chernobyl da Inteligência Artificial\": investigador de topo na Google demite-se e lança alerta dramático",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVNtX0dTWWVpQTdNb05ycHJtT19TTURzcEVuei1uMWlIaWF6TEpTOGVnbS1GX0NQN016RUxOWlJwUWtZVjNMMzlEU3ZscUVNMW04ejVrbGxuazVOYk91eUxEMTJyY2Q0c2RIYzZseS14YVYybkxOWWhDN3c2c0ExbUFrVFFKN2FraVJPLTNsd3ZmWkRTall2MzNqMnFFaTVZTU1lMDBkMnRTc2xmNHlXdF84TQ?oc=5"
-    },
-    {
-      "d": "18 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Câmara dos Representantes dos EUA proíbe importação de viaturas chinesas",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkFRZTFzbnotVlczUVdNUk1STmFBLXhfaEMtYjRSNDNBcC1KTllYNFFYdVZncUtPM1ZoWXQwT0lvX2N1MDkwZjgwT2JIdVZpZmdJMGRrV3FZNVM3ZHZMV3ZFTUNIdWVtdWh4LUY2Z2EzY2JqWll0cmxMN2ZhaGtSOE1tUlFpODkwcnhtWlhkWGpEQ1BIUVd2aUdYTXNmcG8zV1ROM0ZTRnh2dw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMWY5TkdnZkpySzlHYkV6NDV0NXl4NFVoNk41LXV4ZkVqcmxUYnhvMWJnSWllU25CdUtueVhfM3VWRGxORm04ak9vQ1dKb3FnM25vbndaU0FfUlo1Q3B1M3dENF9QTEdLQkFJTEdFRHEydlZCd2FSazk1Z2hFZ3FMbDR6NkxoRVRTRlBMRjdpcGZwVXdvcE1oeXVqTWdKQ055eGFqX01SUEFXakh3eWtTNHcxUE1vMHJmUHhjc19NNVc0UlFPemhxM1VmUW1JSTdaYV9Za05ERUtGelQ0eTlzNDZlVFdZeWY2QjRIaVNzMA?oc=5"
     }
   ],
   "stocks": [
