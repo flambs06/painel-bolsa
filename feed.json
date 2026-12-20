@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:43:06.367388+00:00",
+  "updated": "2026-12-20T14:08:38.745615+00:00",
   "news": [
     {
       "d": "20 dec",
@@ -51,19 +51,19 @@
     },
     {
       "d": "20 dec",
+      "s": "SAPO",
+      "c": "Mercado",
+      "t": "France Football",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XeTNydnhFRGh2eGhka2xSdUJjaTVWOGk5aFNkQWxGMURLTWNrMzh1NkNaZzRGdl9KWEdaZ3hTOWJleGFLdmVZeVJRNzZ5UzM3cHBSa25KMmVzUWUtSnJ3WV94OUFWWGhFNG1WT3BHWURvSDA3TEZodXhUWQ?oc=5"
+    },
+    {
+      "d": "20 dec",
       "s": "CNN Portugal",
       "c": "Mercado",
       "t": "Ainda tem até 31 de dezembro para pagar menos IRS e talvez menos IMI em 2027. Saiba o que tem de fazer",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWjk2SE01OFY0QklFZV84RkRQNDBIN3Q2c1JXUEwzOE9tLW9UN0JvMFU2VTlXRXJ1aG5ra25USnFtaG16RXJCRjcySDBWajBHWnJTXzZPWFlGYXd1UHpLVmxOaGdpSDhKcG5nQ2tBQnV2bTRFWWVURWszQUZZTzRDZzlsNUFkeEltcTMzT1hnNjZNQjIxQmtPaEl3alBMM2VzSUhkWUcxUFFoaldYaExCWmduLUFROTRRMXNyZWdIbGpYdWpsbVM5QkpJWDBCU3JkLXJ6TkwxeDZDWHhuSGp5ZEtJTElLS1ozT2pYZVlJdllnWDdvTVdfelUzbXZaQ0FuS0VNdWpSMS1HYVNE?oc=5"
-    },
-    {
-      "d": "20 dec",
-      "s": "SAPO",
-      "c": "Mercado",
-      "t": "Nova Gente",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhSllHeUJ6YU1YenVxYWVkaE5NQVQtVk00T1VnUHFLQm1KU293ZWNmTHFkWGQ4dVBkOEVpT1ZYVU9zVUpIZmhzdjVqQTFvakktU2ttdUZ5YlBKVUo3UHp3dHNuakozcDU5Y0t4Y2JrR1lXTjNK?oc=5"
     }
   ],
   "stocks": [
