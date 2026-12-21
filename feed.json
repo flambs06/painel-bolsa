@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-21T04:30:31.056921+00:00",
+  "updated": "2026-12-21T12:41:58.851555+00:00",
   "news": [
     {
       "d": "21 dec",
-      "s": "Expresso",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Site e app da CGD em baixo pelo segundo dia, AforroNet também está inacessível",
+      "t": "Caixa Geral de Depósitos alvo de ciberataque. Banco suspende acesso ao site e à aplicação",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV1Jrb3BsX2I0UkZwTS05Smljd3RXWWN0UHgwN0FqVjZTNlBWNTFiaDFWdURhQlN0YUhpWHEzSW0yY0V1RnByVzctYmpnMnFrR1luaG1tNk4tU0FIZjBqekdLY0dFMktXWUp2R1lQYzc2VmlVTm5BdHpSYUNDQjJZR0YwQXNLcDhsQmVsZ2MwT3FHTXU2Y1hUNnltSUNwMDJvY0xGMWI3RFVfWW5HSlpkYmFCdTgxcFhmM1JjSTljN1FzT21nM0E2cndHdXZrRThsb2g1RlJzSmhxejQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTG5VaU1kSWc2M2JuZHd6emJUb3dBT3FBRnZBTVZ4enZ4NGJzZF9vYmJYZmI4TU5HRmVaaHhrcjRxZUZERnpRcEIxNFNPQzBRd2tiY0NpNmdsYzRNejYwSG45Qi1CR3h0V1A5cERrR01iY2JvNi1VUVJxX25lNVdWOTVUQ3VrSW02R3l1c1JqT1JhbkNSN0MwV1ZhelY4UjNTV1ZJT3R5bG4xaDJBMXl0dVhBVE9iNU1VQXNJQ183enJoQlJmMDU5RzF4NjdZTjdBa2lBc3phOWYxVENvY1U0aWhWRUwyTGRLeGfSAeQBQVVfeXFMTld6X1dUdUR5Z1o5NTRSOTBfb1F5S05MZkFOS0NTLW1ZOTI3XzE4WXJSaGlRX2VnUERXdzJxWVNYdEdZRkJVOTUwWUxEYVAzckQ0by1xVmFLelRnNU5MUnZ4RGlUTUIyLVA2dmtTMGhpOU1keG91Vk5LN3REUENtZFQtRlhqMG9XNnZNMUJ0YUdKMzdudDkzbWhrUEsybE1JYkx2OWl5anBlMUM1ckJJaXB0cWdWWDBBUUg3WE5QQTQ0aHR6emZVS0pxanE3WEFpQTNtaFNJaVM0d0tmMXJ6Z3hwRXV2?oc=5"
+    },
+    {
+      "d": "21 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Banco de Portugal espera défice de 0,1% do PIB em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0gweXhpN2l6Z1pfX0RmdUU2b3pjTkJsUDNHNHVhRFBvYVR5ZU5yZVpPa0trQ3BzVVE5NTF1Z3p3Z0VQcDdrNzVXUG95c3ZMR1ZxZzhoU2NrcVJ3dDYybkxOSFFFajFHNDZLLWp4by1KcHE0ek9uSlJ1blZnZFFyam5OTkpmSlFpSnlMaGpMd0lCZHNUR2JSbUxENExzUzY0?oc=5"
     },
     {
       "d": "21 dec",
       "s": "Expresso",
       "c": "Mercado",
-      "t": "João Leão defende promulgação do Orçamento e pede “ponderação” na venda total da TAP",
+      "t": "Grupo CaixaBank, dono do BPI, compra Cetelem Portugal ao BNP Paribas",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT010V3JqOVJMMTBRX3dYa1RLREpOZExaM3VVUlFEbFF6bjB1WnRuY1oxbHJfMEdfYXNYZlNqLXFkWmRENmJNLVpqWTdwVW9CZWlMa2hFTUNzN1lQdFZCTGJ6SzVZVlBxQmI5dmJVTkhmQ1VMLUNveWQzaHk1aldGa2FCb00wZkY4NGFiNHZLUGpfLW9DOV9EeG9FMjRZcTRmSXZhbVFCZTJCSDFUTkxCZWpEVDdDNU9oWjhGRUhIcjlUcHVpWVBRcTY0ZnRfSU1aV2p5bmkyQlZYQWdtbktwdFA4TWctYlNpR2hMQTJ2b2dINUV2cnQ4b1RFYw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWh0TlJfN3YzYVIyM2poTFFTMnp2Q2pOMFl3cW5uTkVCcmR1UE5xamFlZTRPZzlSajFBY2FrbFJlX0hiY0toVnYzYUdBQ0cwVjBiTUdQaE9uZ01YeWo2OWlqc0pVYks2VkNKNVR4WWJROVlyWFlreVVWRy1GQVNyVGhhUGxaRm1ZTUVEal90LWQ1WGpEUEREQ1ZTZ295Y1hwNHJvTDdicC1jdHpLNTl0RnJEaS0tZw?oc=5"
     },
     {
       "d": "21 dec",
-      "s": "ZAP Notícias",
+      "s": "CNN Portugal",
       "c": "Mercado",
-      "t": "\"Vem aí o Chernobyl da IA\", diz mais um dos seus criadores",
+      "t": "Alerta na OpenAI: agentes de inteligência artificial começaram a agir por conta própria e obrigaram empresa a desativar modelo experimental",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUNUcE1yMFRHbDMwWG83TUtwQ01HODZZUURwdU8zNUJrUWJqdFJVaWQ4aE9aQ3RKaU5Cb1RpMXFUVmU2Z0xPR3c4WXBoZ0FxSkFENkRIMTZKak03b0cyLWJTd1loRW5BUjY2Umh5U01rb1dtT0kwUV9mT2gtWm1nVVpLOEc3VDREUFlF?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPTlROdm80ZHVKTDdhRHk4Z2FBX3N1WGR6X293aTdydFpZWG5aSXAwR01tdnJCMkhob2dUMWdKNHo2dlEwNjRkS3hQMldGWWNMbVlBRzhNdFFldUR2SVdGMmxRX3RwYXNjNmFtVkxfemZpVU9qMUl1YjBpTmpvX2NFREVmZXA0VnMzWk45TzVFYVZGZHQtdVpXb1hHTG5pc3F1MVdRZWJQUzFodVcyOV94T1dyUmRBT2NzUlBodnVReTBEc3JjdmFSOERRZUIzQ3lQMWFFMlR1ekRaVThzeGw1aFdVSFhqWjlZeDdWMGlPa0NONUhrTHFyYUtrSF95ZEdrZXFNSGpjQzJwSXVmMFVIRWhtdFlGVXF3N0xCVFZaM1lVVjVEc2hwMEluQWJubWVfSnZBbERlVnAwU1ByVV9EMHh3aDFIUS1PYXc?oc=5"
     },
     {
       "d": "21 dec",
       "s": "ECO",
       "c": "Mercado",
-      "t": "Inspeção automóvel: o que muda com as novas regras europeias?",
+      "t": "Portugal é a terceira melhor economia de 2026",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXFYdjV2cDAxUVFyR3RJX2RxWDA2ODNHLVlUZjllSHh1Rm5jMWV4WUR5ZXVtelJDbEFIN3RwQktJOG9qM2wyU0FkbXA5ZVYzUHFseHZ4V2hYMlFHTnNHTGloV1gzRUFuYXdsbExkdmI0b21XWHVXbS1PM2paUlNvcGtaemU5SDhJaC1qS3JLcjlUbklLQmtwUEVUNA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3V3ZkVtU2tabFNuaFVGNjZUM0ROOVFYWDh3T1prQVVKYlZmYm1NT1pTVFlhREhWa05hekVOQWZPR09sSF95amVFZnoycHhFQjhJa1lKUkNlNmhLWk16ZG1vZWZ5TU1kWVBUVG9mWW5ibUF3blZZWlJDZkxNSWRVZWk5Zw?oc=5"
     },
     {
       "d": "21 dec",
-      "s": "Jornal de Negócios",
+      "s": "SIC Notícias",
       "c": "Mercado",
-      "t": "A sua semana dia a dia: Dividendo da REN, Anthropic no Nasdaq 100 e contas nacionais",
+      "t": "Senado norte-americano aprova restrições à exportação de chips após caso Nvidia",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRURnSGdTTm1qSWh5U0NDOWpKanIwZklmQTJxZTVVNFo2LWw2M0VZdnBCTkE4NE5hRGw1Um1sSjAtZE9feFl6RXlGT0RVaDRMeFAwX2d1WkgxLU9KZHh3M084V29pd0hzRGJoNzRpdVBFUVRieFhJYzRhZF9BUmduaGlBcXlQLS1xSXJ4OFNLQ3VRQWRRSm1WLU9FWTloOWpfa1kwRnVZelQyUzdnYXJUbnNlelpENEZGR3Zjd0NHdzVpR0JPNktPZGFuVQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2J5Q1VmZlZ6ZmdpRDc0aTVyNVQ0dFJla0dnMnY1QlVUdlNmWlEzTzJsTUxVNllBR2F2SjZtNGZHRE9ZRWFfQ3pnSk9GOFo0WGk2Nm5CU2ZZZDdLQlZXb0E4QzhRQzEzaHJ5bDJvUElqQkNOSGVUY0hSbTVTWmtJX0Jla0NRMlBWM2p6NmRQcFpDTVlOWm1TZV9ZT0tzSGhBXzRyMEloTWctZWJyVE5YTjZYMjRMZV9CTkdyaTNjT1c2SDBPb3dNSmJySkc?oc=5"
     },
     {
       "d": "21 dec",
-      "s": "Observador",
+      "s": "Expresso",
       "c": "Mercado",
-      "t": "Marquês. Como Bava tentou descartar culpas",
+      "t": "E-Redes obrigada a devolver €3,2 milhões aos consumidores pela venda de imóveis",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMXhITXJXNkttTDJMakRiZ1ZGMU10eHY0SThaZHJLTXVXbElEd2hoSTV3WEUwd1VVWWxTT1MyTkJ3Ym83TTk4U0NubE1VQWpEb3dyakJacGxWajVKV0E0MzRtbXhpU05NUWQ3Szlldkp0RldYQUZlZXpOOUpReU1qVWVfZ3pFWHM3eU1LazVvTlFrOUxyTW9kcjYtWVRGazROTDdKUGtNVms1V1hZZ3NQNnhIT0xkMWxUYlNWMzVwc285VXlodXJkRm96MzJfQ2Zmcm9aRXUweWtycDhkQUR0OTg2U1M0MDZYSXQ4?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWXVXOXZTdTg3MGhDaUdTOGgtaG1NNk5EVkl3RmJFZFdrSFNQNGtXZlNfT2t6MlpyUDFOak5sR1FURkQ2aVpNTDAwdVRTaXlGSEVyeFpVWEp1aVBBY1luQXo0bGJqYkllZEdOYWl2cktUSFZ2TmotN2xlNk5NYnRIdHk2UFJpaFNRZE9QS052VElMNWItaUZGMHVpTUt5eFBwLWFhb2RPZ0hlSWQwdEtfbGdOdUIyNG5aVDRHX3JLSGpLRWtxVVJmMVhoaThkYXZzRTZVRjZpanNzWkNCcDZqdllBWHNEdlItTU9NVG5XbEp4UG5qZ1E?oc=5"
     },
     {
       "d": "21 dec",
-      "s": "Notícias ao Minuto",
+      "s": "Diário de Notícias",
       "c": "Mercado",
-      "t": "Atestar antes do Natal? Faça-o amanhã. Preço dos combustíveis vai descer",
+      "t": "Grupo Valverde investe 23 milhões na requalificação do Palácio de Seteais em Sintra",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFVWcUtOSlQzakRjSzVzcTNFdUFYX1dJMXkwYVc4NGt3WjFUaWk0SGhqbGt0RG05RzZ6dnRsNXZOd29iSG9nbmUyTi1aQnR5MW5lWmpmamJYM1lsdFYwck43cXJuNDN2WlpvVHUtWUh3dlZFN1E0bnMtbEhxTVloSzJaNUQ5VmlHR0dybko4SEE3WFJhODctSHhieWUzRWFmcXZwVEhKNjVFTEx3RTZEUTh6SXZ0Zmd3MWRTTQ?oc=5"
-    },
-    {
-      "d": "21 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "“E-car” português BEN vai custar 10 mil euros. Os primeiros 500 chegam em 2027",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUtjQlNJUEl5OE5JY25EX0syN2czRElEYjZmdXZMRXo3MFhKcE5zQjc5RTE3b2Nyd3NZaWRIVXM5dkNQNE90dTNsVDhrOFp0Z3JKMlpqSmF3YjU0aGE0NE1KMVVIMlFpVFZva0FvVFdsNTFtQ0E3eGFRZU50N0g3UVJpekFyemxBcXhWR2lkSHlHZUlSUDhmeHBPTEZyY0kwS2pEZEFJVk9lNkRLQWpVV3FtRjRJVFJfQWxhakJxM2lvcDZLNDJpZWhrX0Jyalk?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZm45d0dTbURIOTNTR0lvTGZqcTl4cjNuUW1MaU00bC1BdVhGd2dEcm9VUFRJaUExZ0hxa3dYQnk0bEh6bmFOTFpFa2pqd1B1bHNySEVPckJkVTNsakthbURUMHBTcmRKcGRMdXJZOHU3ZDRWUEtycmJfYU5jdXFVWTUtY0xVTm9iODZreTd2WjgxZkRIT0VCdTQwaE0?oc=5"
     }
   ],
   "stocks": [
@@ -96,18 +96,11 @@
       "v": 2.5
     },
     {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
       "d": "up",
-      "x": "Variação de +2.11% na última sessão.",
-      "v": 2.11
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +2.00% na última sessão.",
-      "v": 2.0
+      "x": "Variação de +2.06% na última sessão.",
+      "v": 2.06
     },
     {
       "k": "AMZN",
@@ -117,11 +110,18 @@
       "v": 1.91
     },
     {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
       "d": "up",
-      "x": "Variação de +1.23% na última sessão.",
-      "v": 1.23
+      "x": "Variação de +1.76% na última sessão.",
+      "v": 1.76
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "up",
+      "x": "Variação de +1.34% na última sessão.",
+      "v": 1.34
     }
   ]
 }
