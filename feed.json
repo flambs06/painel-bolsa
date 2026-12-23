@@ -1,71 +1,6 @@
 {
-  "updated": "2026-12-23T05:08:21.187581+00:00",
-  "news": [
-    {
-      "d": "23 dec",
-      "s": "SIC Notícias",
-      "c": "Mercado",
-      "t": "CGD garante que ciberataque não ameaça pagamento de ordenados em dezembro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3UyTWZIWWxvR2d4Y1pHci1KQVJwZDVjVEdMckVrVldpYVhNNmhiOVhUNXRiVHVVOGZlR01pT1owQXhKX3AxZUstbHBYdnNaVkJmdGdtTUpSQ3pxdndoNUpRUy03MzNfUF9rdG9yTVFBNHpLRi0tUDVINjFLRDJ5eXFBMzd5Q3dvSzJpTU00ZV96ZGc0RDFqNFlGbU5XdGNaeUwtajJoZjBlMHNDakNwZFdRYXctVldDUjV3elJKSUh2cWQ5TXpN?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "EUA limitam venda de chips, China diz que comprometem ordem económica e vai retaliar | Tecnologia",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNck9hU0FEMHZONUI2ZUFPa2VLanFDd1huRXoycktxaC1ua1dOUVpsZFhobVBYQ0hEanJzLVF4TmVYWUVWNlhUVWJpeFR1UnNPaHpVUUEzTXZRTnZBYmNhRzVWSVVnbFMxM0l0RGo0TDJMNWRNRkRYX2ItVVFzeGhtTHNXTEN0ZXFIVklPY1pTWURmUEpJaE52Z2xVRnZaU1REVFZxdGJJNFNBQXZHUjl0OE1CZmQ5WXN2SUFwZTRmekNmMEtNaUNvNUYxYWRZYnM?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Tribunal de Contas critica Bruxelas por empréstimo da SATA com juro de 38%",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2RoOUJPQ081QjJGb0tETzUtVlkxelRmTzhHMGJOSkZlTDNvVkpreExrZTdUVGNDNktQRi0xS0ZDODBubzM1SUtoNHczUG5VMWVUWmJWZGItM0UxUl94TFFlbEFnRUw0QzVaaXJrbUhrSVFMamVEMUE2RkdXWXMxblNOSVNCS3JDTF9uaFJpV3RwQzBxMDYyanEwdkd0bTktakt3cDQ3OHc?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Preços dos alimentos de marca branca sobem ao dobro do ritmo dos mais caros",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzZBUDdfUVZFMWFUNXJDTzRsTC1PU0RmSlFiYk5UZW9fdGthQ1FkcVd6UU9IU1d5OTV6OXVFcXVpX2poQ1h4NEszTEN5bWU3V0tocVRtaldQcmFMRVRrZC10Q2Z6SjhJdHMzRlpqYW9mSU9PYy0xS1hZZnI0Y1pDaEtYWVhPTW9mU1F4SFRNSXhYX3Y1TG52a2o4dWgzUHBsSktjVWhoZ0YtMjloaHljUzF1b2J6b2dhNklVam5QdEtmMHMxWEQ5aWdBWHF2LUxq?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Valor de referência para cálculo do IMI das casas novas sobe 5,3% em 2027",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0pWZURSUjFfRnZ2RUpwUjh5T1U1MmY4WTFJb1N2Nkt6Q1BCbVdCMnZuZ2ZqdXB6NzdyMWF2bUhDU1J0RjRQWjNENnpsNXhnR1lBYkdycmhmOG9WcURIVnVTSG1VM2V6UzQ0Tlp5VFVvUEZOdFk1VVUxOHhiTXlKS2pPdlpyRmRTM1NyZm1paGxQMHU5cGx5aTQ0MG5OcDJTRWp4dGIybklOYVdRMUdrWGNFa1FHdmtqbVVoUnVOdHMwclpidmptelRNY0VMN3M?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Dona da Efacec entre quatro candidatos à privatização da Azores Airlines",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDNsczdVUzZiQlYzeHMyeWZLSFFfei1yanBPbDdXRWVZNjM5aEl1RjNsNTZEMW04VF9WSlo4cGVKTU0xWG1MS2NqeTBaejduR01zQjNpc25BeGRyV01QOHRoZENlckZLU2ZZekJkaHFteF9OQ3NXMEFVZktzekhCYk56NHEySzFrOV9nTjNtUTdkZGhlN2lZQ3NYMGVrd1FGeUlyUWpZREt0MVNiRUlxa2tDZ1hJUE5xOEtPNXBB0gG4AUFVX3lxTE1EejZlQnZjcC1IdE95UFJIc3k5bThDRGMzSTRyTWk1MXQxV1VpOXdwZF9pN21FUnM5YVdOclBUYzIweXJacVV5Z3JqLWNzRlFjSVpKVUh5dzJvZzBnSjRMUktCaXVQUGw2bjV1U1owVVJGdjNnVldidklLVGxScU1JM3hnbENBQUUxSVlGTHNfX1ZYLWJRZzBvdHU2eW9xR0FlT0hwbDI2N18wQ2piclprR2RtVGpEWkU?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Anacom estende por um ano licenças da MEO, NOS e Vodafone que caducam em março",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVJBUW1zcXVibnB6eDlCVEtEQk53UVRZVG9YblZmVHJnWVl2djNaOGxybUxvZmw1NXY3RHZjdmNrWXlrUVVUOFR5ODFEZjFnc2xLSlJLS09SNW5ITVBJbEo4clM2V0tSbjV5MUJRbmpjXzlLTUFvLXpsSFF0azVSSktsSnVBOUFuVXJCVmlPRE05a1JsWllXMW9MejJXTkw1a2c3TnpEZlI5RnVPQkRfT3JrTk1DdFhXeEZPbG1KYjRlbm9Y?oc=5"
-    },
-    {
-      "d": "23 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Montenegro na sopa dos pobres: previsões do BdP são \"um estímulo\" mesmo para quem tem mais dificuldades",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQk4wVFBrd1pHLWZERHFRaDVhMjh6cmtxTXA2SUtXQ1hSSGRDSDRyRFNGRndhWVprSFBwWVdCYWN4em5zVjlRdkhyWlI3a2NrMTc3b2Z1U1hmMndicUI3azkyV0FKVThtT3BRRUxrM193amJhTnF1MFhWSUZJS2tSYnUwQXh3enhvNU1qbzhOeEpmVGpDbWxNbnhUUEFlRU9zYjExTEhHNTFIVlhHYjZwZ3BEa2dobVhycEZlcDBybkZhTk9kZnprZm4xLU9KWDN5Z1FxNEdSWnBxRHc2YkNKY0Vn?oc=5"
-    }
-  ],
+  "updated": "2026-12-23T13:16:31.704136+00:00",
+  "news": [],
   "stocks": [
     {
       "k": "AAPL",
@@ -119,9 +54,9 @@
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "d": "up",
+      "x": "Variação de +1.86% na última sessão.",
+      "v": 1.86
     }
   ]
 }
