@@ -1,62 +1,127 @@
 {
-  "updated": "2026-12-23T13:16:31.704136+00:00",
-  "news": [],
-  "stocks": [
+  "updated": "2026-12-23T19:48:44.565037+00:00",
+  "news": [
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "d": "23 dec",
+      "s": "Tek Notícias",
+      "c": "Mercado",
+      "t": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRHRlY0NxZ1R4RWhsbjVoV056MFB2UzVreXRBZDI4NmpjWm0zQnpBSFFyM1ZqNE52amduREpCVTgyLXRiMXhzWTE5QVBsbzYzODYxcWZtQ1c1V293Mzl4blo2QjFham1hckZKYWNNQm5GWlBFVlZ3RGxMVGdSSERPeVl3djNpd192WV9vLXk3MnQ2eEF5TlNDYTZ2NDUwX1pGVFhjaGktdlZ3R1l5UDEyd2ltLUJhdk9Qc3Z5VUNtMXZUWVlxVjRYVWFfV2NtLXJqRF9XQUR4VFdfTno3ckRmVVhlcFE?oc=5"
     },
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "d": "23 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Preços da habitação desaceleram entre julho e setembro pelo terceiro trimestre consecutivo",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLXY4S3JteDFEc1BySmhVbGEtUWNMUGZzYjd4cGRTeGVrZjMwQm9HOFhrclVTeFU5TUlSTE9rOGtVVlZXS3I1RS0wYkJ2M1N3VVJBVzlzYXhTVFExb1NMTVQ1Tjhkdkt3MlN2RXc5VUwtZk9XMDRhWkc4YkR1MEpBb25OZ2V6anRUMVAzSjdoOThVLVhSUF93ck1LM2ZOV2JZeklPUXhuRzZwMG5kSFFIb2FCRmJBcWZ1b05YbHdRcXEtVFdjemZxeTUwZzJvN1pjNFE?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Mais receitas que o esperado garantem excedente de 2,1% até Setembro",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1YzbWNMLVpHVVJJcHFyM01QQ0k4ZXlhbkwwZXl0TzZmRFZnbHM1ZUhYYndCVUN4UE9XajNGTmNKMmdrenhUTmdud29xZkdhWHMxUU1XNGZpeEpEWkc3bEJQbVpyX09EQjU5MkFqRkZzQXdWOV9VbGNMSTNoZDg2ckRrUGVZTjBSbXdzbzBzZ2RETTNxVWEtS0I4RDZkZDZjOElQMTYxaHF1S3BPRXJGdw?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Idade da reforma aumenta para 67 anos em 2028",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nQUd5dzRhRHBkckxIWURkdFFkQzJRZHI1bzZ2X0F6YkRTOC1oT0E3TTVoZmF4SGwwU1lDT3RwVWMxZEgyZ2dMNWtlWFpWOGdJSkpsOUNSODJXbXl6Vjh2MVJYREcwWTRBRFFrdV96ZVRtWXY0MVZFUlZHZ3pPdw?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "A inflação está a ser maior nas marcas próprias e quem perde são os mais pobres | Preços",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbG94RVFYNHcxazh1OU51YVp6MGs0Rm1hSEVVUTQ5OVNsRlRXT0JsenlacXZoUFNrMnU0M19ETzhkcFA5MHNNRTdVb2NGWmk3Wk10M1VGT3pocE5lRzJjbnViUmZ0WUlXVDBxdmkwcUVTU1UxcDA3SWFyZzcwZDJVZmV4cTZPSkR0S1pqZmpBOWZISnVILTNTWURfZGxiS3ItVlZDOFZQTEVjUQ?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "ECO",
+      "c": "Mercado",
+      "t": "Mistral admite investir em infraestrutura de IA em Portugal",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlNKVzV3SWloN3ZpZDhDV2dMMmMwbnhkS0ZiNTl2YkhPb1FvV0hheUVQV1JEMlQ4R2gtejZybmJkeHVOX1llYnZ5TXRvRXVYa2F2cFJldTcxOUIwX0xvazdQZHVWTXpwYjdpUXVlNWs5VzktSEVhbDFUMHRpczFZVTJBTTU5YTlGR1BRczRmWDUzTFI4MVE?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "24 Notícias",
+      "c": "Mercado",
+      "t": "Sacos de plástico transparentes vão desaparecer dos supermercados a partir de janeiro de 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVkI0NG53RUpoM2Jfck43VG5DTEN2enRHYXZna09JaEdHOG1HTC1aQ2xONVUyazBLSTBlWU1nMFVKOFBJaUdWYnhDSHVuUXNpbW5EMUViV0d0UThVSGN6LWdHMDJiNnF0Qk01M1ZraWZlRmFxaVhXbTJ5bGJKbk1sY3hRS3h4TlZvVWQwbkhUaHhiU1p2R0w3ZkcwSENCQUVCMmVHa0xjN3ZtWktvVllBbkZGWnExWnNBNG1sdXBGdFJyRXZzRE1GUnhCRTZKcGlnWmlhNGxn?oc=5"
+    },
+    {
+      "d": "23 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Chips travam Wall Street. Nvidia cai mais de 4% com restrições à China e corte de \"rating\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOF85RlVCZ2dHcVpxU29jUldSZjVjRi1pZWxnT2FueE9YOUVodzUtU0IySUVhbjZUUEJ4dDVqR1FOSUUydXdOOTVHVUxOMkpuS1NXZFNucUpBUXBlcjBXTnpyM2dQb1IwWS1oNExERGF2LUFpeXlPaDRxNkFGdFJPaFZaZnQxOWtCU3M5QllQZ3dhRHdKaDh6bzZNN3dnV05xY0x6cGhTYk9GSElRWGZIYXN4U1gzME1ib3ZUVFJZM29PMk1TZmY0ekNFc2k3aEoyQkxIa1hqOTjSAdMBQVVfeXFMTmxhQUNHMnZWc2dKbjE1c1g0akhDWjF6YzdVVURmbXE4STRiVTdBYnNCRlBSZ3RBZGRMSFE5RFl2S2ZsM1VmMGZaNWxsOC1xRlJGcHlCeUI0aWtLMkN2UUdnRHBwNWdkNlA0MkN6YUFLRGRKbTh6S3o0UlRYelN5VkdLa0c4aDBmZFpva1h1NGpWeTJieGhYUnlwMmhOeWJHZHM4Szd3VHE1eDBZSjM4Q1NmdWpLMEphY1NvbjMzRjV6V2tiUWN6UldaSkJOQTZzaFZuNA?oc=5"
+    }
+  ],
+  "stocks": [
+    {
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "up",
+      "x": "Variação de +2.28% na última sessão.",
+      "v": 2.28
     },
     {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -1.68% na última sessão.",
+      "v": -1.68
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "k": "VOW3.DE",
+      "n": "VOLKSWAGEN AG                 V",
+      "d": "up",
+      "x": "Variação de +1.64% na última sessão.",
+      "v": 1.64
     },
     {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
+      "d": "up",
+      "x": "Variação de +1.58% na última sessão.",
+      "v": 1.58
     },
     {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +1.48% na última sessão.",
+      "v": 1.48
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "up",
-      "x": "Variação de +1.86% na última sessão.",
-      "v": 1.86
+      "x": "Variação de +1.19% na última sessão.",
+      "v": 1.19
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "up",
+      "x": "Variação de +1.12% na última sessão.",
+      "v": 1.12
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "up",
+      "x": "Variação de +0.94% na última sessão.",
+      "v": 0.94
     }
   ]
 }
