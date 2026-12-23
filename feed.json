@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T19:48:44.565037+00:00",
+  "updated": "2026-12-23T23:59:40.588662+00:00",
   "news": [
     {
       "d": "23 dec",
-      "s": "Tek Notícias",
+      "s": "Público",
       "c": "Mercado",
-      "t": "CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques",
+      "t": "Ataque à CGD: clientes estão a receber SMS e telefonemas fraudulentos",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRHRlY0NxZ1R4RWhsbjVoV056MFB2UzVreXRBZDI4NmpjWm0zQnpBSFFyM1ZqNE52amduREpCVTgyLXRiMXhzWTE5QVBsbzYzODYxcWZtQ1c1V293Mzl4blo2QjFham1hckZKYWNNQm5GWlBFVlZ3RGxMVGdSSERPeVl3djNpd192WV9vLXk3MnQ2eEF5TlNDYTZ2NDUwX1pGVFhjaGktdlZ3R1l5UDEyd2ltLUJhdk9Qc3Z5VUNtMXZUWVlxVjRYVWFfV2NtLXJqRF9XQUR4VFdfTno3ckRmVVhlcFE?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzZMNHMzRzBrN2xXWHdQUTZBWVhPTFo2Y2Y3czNrakZrQXFEb0k1UFlUVkE2Z05zbTE2ZmN5Rjl3X3p0azhYcjFQcW9KbEdkYWdYYS1nNjhfNzlHZjY0UkR6VnlxdVhlc3gwRUVDS1FlcS1rSjAza19DLW1zMFdfWVRvY2dBV1liSmtZdGRVN1QzNGN2UGxRVk5DWlFSXzBaVldBNDUtQUEwWkFTUXVhVGVMNm5NaVlfRUNIbHRR?oc=5"
     },
     {
       "d": "23 dec",
@@ -19,19 +19,11 @@
     },
     {
       "d": "23 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Mais receitas que o esperado garantem excedente de 2,1% até Setembro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1YzbWNMLVpHVVJJcHFyM01QQ0k4ZXlhbkwwZXl0TzZmRFZnbHM1ZUhYYndCVUN4UE9XajNGTmNKMmdrenhUTmdud29xZkdhWHMxUU1XNGZpeEpEWkc3bEJQbVpyX09EQjU5MkFqRkZzQXdWOV9VbGNMSTNoZDg2ckRrUGVZTjBSbXdzbzBzZ2RETTNxVWEtS0I4RDZkZDZjOElQMTYxaHF1S3BPRXJGdw?oc=5"
-    },
-    {
-      "d": "23 dec",
       "s": "Diário de Notícias",
       "c": "Mercado",
-      "t": "Idade da reforma aumenta para 67 anos em 2028",
+      "t": "Finanças admitem \"pequeno excedente\" em 2026 depois do enorme superávit de 4,9% no 3º. trimestre",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nQUd5dzRhRHBkckxIWURkdFFkQzJRZHI1bzZ2X0F6YkRTOC1oT0E3TTVoZmF4SGwwU1lDT3RwVWMxZEgyZ2dMNWtlWFpWOGdJSkpsOUNSODJXbXl6Vjh2MVJYREcwWTRBRFFrdV96ZVRtWXY0MVZFUlZHZ3pPdw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ185SDZEck9tSERSODBtakN3SzFHWThFVUw4S2oycm5KVksxcWhGbUJwREpWUGpxQzFObGd5RUpNZFl6SWJXdWl4clFBWEZFbm5JdDd4TzUzajNGZXdKQVlGbTdxb3A5cF8xUk1laGt1YmpoSGNVbzV2aC1DYXFhSWpGT2Yydkd1NWR0aHkyZXJtZXlabmsyZUhrdEhsUGd1ekNwTGU5RHZfTzBnT2pBMHRvMTNxQQ?oc=5"
     },
     {
       "d": "23 dec",
@@ -51,6 +43,14 @@
     },
     {
       "d": "23 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Chips travam Wall Street. Nvidia cai mais de 4% com restrições à China e corte de \"rating\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOF85RlVCZ2dHcVpxU29jUldSZjVjRi1pZWxnT2FueE9YOUVodzUtU0IySUVhbjZUUEJ4dDVqR1FOSUUydXdOOTVHVUxOMkpuS1NXZFNucUpBUXBlcjBXTnpyM2dQb1IwWS1oNExERGF2LUFpeXlPaDRxNkFGdFJPaFZaZnQxOWtCU3M5QllQZ3dhRHdKaDh6bzZNN3dnV05xY0x6cGhTYk9GSElRWGZIYXN4U1gzME1ib3ZUVFJZM29PMk1TZmY0ekNFc2k3aEoyQkxIa1hqOTjSAdMBQVVfeXFMTmxhQUNHMnZWc2dKbjE1c1g0akhDWjF6YzdVVURmbXE4STRiVTdBYnNCRlBSZ3RBZGRMSFE5RFl2S2ZsM1VmMGZaNWxsOC1xRlJGcHlCeUI0aWtLMkN2UUdnRHBwNWdkNlA0MkN6YUFLRGRKbTh6S3o0UlRYelN5VkdLa0c4aDBmZFpva1h1NGpWeTJieGhYUnlwMmhOeWJHZHM4Szd3VHE1eDBZSjM4Q1NmdWpLMEphY1NvbjMzRjV6V2tiUWN6UldaSkJOQTZzaFZuNA?oc=5"
+    },
+    {
+      "d": "23 dec",
       "s": "24 Notícias",
       "c": "Mercado",
       "t": "Sacos de plástico transparentes vão desaparecer dos supermercados a partir de janeiro de 2027",
@@ -59,69 +59,69 @@
     },
     {
       "d": "23 dec",
-      "s": "Jornal de Negócios",
+      "s": "Correio da Manhã",
       "c": "Mercado",
-      "t": "Chips travam Wall Street. Nvidia cai mais de 4% com restrições à China e corte de \"rating\"",
+      "t": "Pensionistas recebem 74% do último salário",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOF85RlVCZ2dHcVpxU29jUldSZjVjRi1pZWxnT2FueE9YOUVodzUtU0IySUVhbjZUUEJ4dDVqR1FOSUUydXdOOTVHVUxOMkpuS1NXZFNucUpBUXBlcjBXTnpyM2dQb1IwWS1oNExERGF2LUFpeXlPaDRxNkFGdFJPaFZaZnQxOWtCU3M5QllQZ3dhRHdKaDh6bzZNN3dnV05xY0x6cGhTYk9GSElRWGZIYXN4U1gzME1ib3ZUVFJZM29PMk1TZmY0ekNFc2k3aEoyQkxIa1hqOTjSAdMBQVVfeXFMTmxhQUNHMnZWc2dKbjE1c1g0akhDWjF6YzdVVURmbXE4STRiVTdBYnNCRlBSZ3RBZGRMSFE5RFl2S2ZsM1VmMGZaNWxsOC1xRlJGcHlCeUI0aWtLMkN2UUdnRHBwNWdkNlA0MkN6YUFLRGRKbTh6S3o0UlRYelN5VkdLa0c4aDBmZFpva1h1NGpWeTJieGhYUnlwMmhOeWJHZHM4Szd3VHE1eDBZSjM4Q1NmdWpLMEphY1NvbjMzRjV6V2tiUWN6UldaSkJOQTZzaFZuNA?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcl8wOUdBTjhicE5UVWk4dWNaUWcwOFA0Nm5xZHIzNjE5WDFZODBtbzREZkQ1QnRIbjJnUmFxekdSQTVZRU1ubnhLSkh4eTJKNUMwLTVQVl9SWlQzLWlTbGVJcnQ1ak5VZm9TM0RFWHVKWTlQb2dNcVRTRExrZFY3R3FDb1FWVmtmbVE?oc=5"
     }
   ],
   "stocks": [
     {
-      "k": "BMW.DE",
-      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
       "d": "up",
-      "x": "Variação de +2.28% na última sessão.",
-      "v": 2.28
-    },
-    {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
-      "d": "dn",
-      "x": "Variação de -1.68% na última sessão.",
-      "v": -1.68
-    },
-    {
-      "k": "VOW3.DE",
-      "n": "VOLKSWAGEN AG                 V",
-      "d": "up",
-      "x": "Variação de +1.64% na última sessão.",
-      "v": 1.64
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +1.58% na última sessão.",
-      "v": 1.58
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +1.48% na última sessão.",
-      "v": 1.48
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "up",
-      "x": "Variação de +1.19% na última sessão.",
-      "v": 1.19
+      "x": "Variação de +1.34% na última sessão.",
+      "v": 1.34
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "up",
-      "x": "Variação de +1.12% na última sessão.",
-      "v": 1.12
+      "x": "Variação de +1.07% na última sessão.",
+      "v": 1.07
     },
     {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
       "d": "up",
-      "x": "Variação de +0.94% na última sessão.",
-      "v": 0.94
+      "x": "Variação de +0.63% na última sessão.",
+      "v": 0.63
+    },
+    {
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "dn",
+      "x": "Variação de -0.45% na última sessão.",
+      "v": -0.45
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "up",
+      "x": "Variação de +0.32% na última sessão.",
+      "v": 0.32
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -0.26% na última sessão.",
+      "v": -0.26
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
+      "d": "up",
+      "x": "Variação de +0.12% na última sessão.",
+      "v": 0.12
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
