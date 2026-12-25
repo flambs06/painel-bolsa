@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:36:00.136157+00:00",
+  "updated": "2026-12-25T13:15:15.640105+00:00",
   "news": [
     {
       "d": "25 dec",
@@ -11,35 +11,35 @@
     },
     {
       "d": "25 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Greve na Easyjet nos dias do fim de ano já provocou cancelamento de 280 voos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2FHNVNoSjk5THRhS0lBdEFsRWN0UE9ia3gyLUZMUm0zNDByVnB5azNyT3ZIWU1ldzRSSklSUmVaOGc4bGZHMHBIT21lZkNVeFllSlNzaFZoYXJmLTJaeWdyb0tGcUFVSUJoTUhiWjFxellXbmd1Vy1fTFRxZ0ZuNGJBdHVBaTYzQXNOZEYzMEE3WTUwQTZGSVAxVUVuV2ZXd1Ywb2YyblBvWU0?oc=5"
+    },
+    {
+      "d": "25 dec",
+      "s": "Contas Poupança",
+      "c": "Mercado",
+      "t": "Preço dos combustíveis na próxima semana (28 de dezembro a 3 de janeiro)",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWNMUFdBc2gxNlhRWDV2RXZoUXYxR29RbUVmZ1Nhbm1NNEdxQVdNSTdtejRiTDRLWjZ5dnVrRklwcFR1ZmZscjdsalhEMFhueGRmaW9ESzhRWllGa1FIWVZScFhPNWJpNG9fRnNXWXNnVnh3ZUtlSTNxMUFaRXBNVmhiYUljV3dGeFAxUWJiVnBZbTNyTVJxSlRhcXNiN3RidnpjbWtnQVB2YzZweGItdE9WM29PTnU1c0xrNk9OZmNKd3hHY3JHNWdWb19aVDZKUVVB?oc=5"
+    },
+    {
+      "d": "25 dec",
+      "s": "Correio da Manhã",
+      "c": "Mercado",
+      "t": "Líder da OpenAI diz que IA atingiu ponto de viragem e pede maior supervisão",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcWdzVGIyMWdOR2hmN0Y0d1Q4LWprRXVTSUNSQVQ3ZjBZZDgzajVLUXk5SGVJNVFVUFJpaDVvNDFNcG9vdXZ5LU0zMHhxeVBZMU96TjlXS29fTTRmbWxhOTVESi0xOFNKZmMwV1duZDBYVWVSSEtSbWRvc3lrSXM3SjFubVFQR2FnWHJrRFh0cXU5Q2lzTGtDSnhubzViT2pIY0gwbDlIQlpHWEhfV2ZQX2JNN3R2MzNZZlHSAbQBQVVfeXFMTmVweDNCOXdIYnhCZ1RBQUI2Ym1SZmxHUzJzY3U3OWxYSVgtUU1waEFWZFlMZGE4TFFqdGtwd1p5bXE3UWYyWjMwNHZRWUQxQll1OXhnR0RaRThwMTlhRnBPS3kzbVdHYlZmTlpoc0c2ckVvc1NZUmJ1NnJXd1Nsb3g4cXdVMl9JU2xIMVJmVUJFdmlEZTdhaHFnd0U1cnRKREpQNlBzLTVfeHluWWhDYjR2TmRl?oc=5"
+    },
+    {
+      "d": "25 dec",
       "s": "ECO",
       "c": "Mercado",
       "t": "O que esperar do preço das casas em 2027 após um ano de contração das vendas",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWxFSXlmelRCZHVPUEJUQkxza2RjZUNyTVVwel9rZFhkVmtINnpYc0ExOHluUWs3VzlQUGRxOVZVME1JZHd0al9Cb1Z3SjFzNEpLejNNeVlJMGNyemFEY0JrWGRydGdFZF84UnpSSzlLTVc2X3prM19pazZENWlGRXNQUXZUMFZWZnhNTDFWbGl1N3d5WmdEYlR3SnBLZ0JFcUE?oc=5"
-    },
-    {
-      "d": "25 dec",
-      "s": "Jornal de Notícias",
-      "c": "Mercado",
-      "t": "Ciberataque ao Banco Credibom expõe informação de clientes",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEJOTFg5R2ZMd1pnRWFSQmhvd0M5UTNYdnBIM1A2QkVDSW55dmdETzcwbU1hQURiSl9pdFk0NTBXTkx0UzJVTW4zRE1pQ1pPenJVRkI5NktfNHNvWDd6M1JuaGlGdHVrOXgyUFRuNXFwc3lodjdDellHbGhQdmdOTmNDckJxQk9lYm9CZV93LUhYeDNKVmpXRnZWRGtkX0VDOTNR0gGTAUFVX3lxTE9BdlZVaUFxcDdpaUJnbkw0MVFsNjdXeDlUeUpMWlByVl94NXpmZElQR0tiZnhTMll0LXh4bXRQUVg0MTk0SVkwNEg4dVJ5Sk15SGhZbFhUWHdQWTlZQzdFcE5OdmpQVzdoYl96RTVOUlZWRV9qZUZrTXZCTEd2TU5qQTA4Zjh1VVZzM2UyRVE2cEd2bw?oc=5"
-    },
-    {
-      "d": "25 dec",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Lisboa dá prenda de Natal com máximos de 18 anos e meio",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmt1VkZQSG9ITG9GbkZDTDg4bFFvUmRqT0VabkFTYVVDV3JHc2YtRzFzbzZVUk9NRlVoMUJQSVZDZXcwcVQzQWJuQnNFa2I4NEdYWTFYX0tvMXU4TU92MGJMeElqRU1aMV96RDRhMzloZzd6X0RQekxlZEFsRWRJRjVqVjNuUklTWlk5bzNGaXk4ak9JRGF3QWdJM1Y2bGxsc0VwOVFjVDBuYlJTNE1B0gGqAUFVX3lxTE90T1Q1aXBFVWw4a195bDhYRlhGRUx6Z3dwR1ExTGktbTJlNlMyNUprV25MOFFxWXozbTQwZTQ3TVdnWlh1aEFrNEV5NGNhckVlWWZJSWRENWMwamNvTDZaVURJVGpvSnNseWhuLTRJNTdDczJNQmt5bzd6aGZVam1iV2U1TUNYcHpQS25EMDZZeXpFaHU0NEVIVFhjZ2VVd0g4SUxHSnpOdDJ3?oc=5"
-    },
-    {
-      "d": "25 dec",
-      "s": "O Jogo",
-      "c": "Mercado",
-      "t": "Grupo de O JOGO tem um novo acionista e reforça aposta no investimento e inovação",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2ZrbGE5Z1FNRE1IZDZhZWlHc09sSGdsN292VWtBQi1lLVBzSnRtbTN2N3F5MnNCVXpINWpHbW5kdEVOaUV0dzJmTVA2NE9tZk03dGhpaFdRLTAwYk9nNUxweXVXY3ByQjVIY2FHaXFmNU1odkctbzFXTW9lY0J6RjJMcFp1WGFPQjg3VFRPUEVacWpnNV9sUFlVa0k3eGdkUkNqbDZ4WkZMT3NFNXZDVHZhTEVWRXVwd1ZGX0lOWUhPZw?oc=5"
     },
     {
       "d": "25 dec",
@@ -51,19 +51,19 @@
     },
     {
       "d": "25 dec",
-      "s": "Expresso",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Portugueses gastam mais em jogo do que em saúde ou educação",
+      "t": "Lisboa dá prenda de Natal com máximos de 18 anos e meio",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTU5jWVRadkQydDN3czBnVnl0ZGIyaTA2US1MU2Y5T2JKVkg1eUhvdUh6aUxqRzZsalFLNjF0OU90V0J1VTBXR2JkaEtmdUZ3NXdIOVhmaFN2c0NqX0pPOUcyM0RmSWRhVi1xY0t4cTg1Mm1hSG8zMDVMb25TMmhuMzE2U3RPYTFmNkhNcmJrUUo1VW9oT1NaYTRuRUc?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmt1VkZQSG9ITG9GbkZDTDg4bFFvUmRqT0VabkFTYVVDV3JHc2YtRzFzbzZVUk9NRlVoMUJQSVZDZXcwcVQzQWJuQnNFa2I4NEdYWTFYX0tvMXU4TU92MGJMeElqRU1aMV96RDRhMzloZzd6X0RQekxlZEFsRWRJRjVqVjNuUklTWlk5bzNGaXk4ak9JRGF3QWdJM1Y2bGxsc0VwOVFjVDBuYlJTNE1B0gGqAUFVX3lxTE90T1Q1aXBFVWw4a195bDhYRlhGRUx6Z3dwR1ExTGktbTJlNlMyNUprV25MOFFxWXozbTQwZTQ3TVdnWlh1aEFrNEV5NGNhckVlWWZJSWRENWMwamNvTDZaVURJVGpvSnNseWhuLTRJNTdDczJNQmt5bzd6aGZVam1iV2U1TUNYcHpQS25EMDZZeXpFaHU0NEVIVFhjZ2VVd0g4SUxHSnpOdDJ3?oc=5"
     },
     {
       "d": "25 dec",
-      "s": "Economia e Finanças",
+      "s": "Jornal de Notícias",
       "c": "Mercado",
-      "t": "Portaria estabelece idade da reforma nos 67 anos a partir de 2028 e fator de sustentabilidade para 2027",
+      "t": "Ciberataque ao Banco Credibom expõe informação de clientes",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeE5WaWFrcjVnNVZfb29xQjBnRDJ0NVhjelRUWjJfTXNpWXg2blRkd1EyRmpleE0wbVhSLVFzazdzRl9aRjhDaWZBVUlGa1ZfeGd2bmdaQUk2WC0tZDBXUHJDUDQ4WDBiOWp1dk12bWlJNms2NTVsaGFLQzlUYzBVLVZicWFLd1JiTE9sZG5VbDMzLXhOcFlKeW8wUWtHdzQyOEE?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEJOTFg5R2ZMd1pnRWFSQmhvd0M5UTNYdnBIM1A2QkVDSW55dmdETzcwbU1hQURiSl9pdFk0NTBXTkx0UzJVTW4zRE1pQ1pPenJVRkI5NktfNHNvWDd6M1JuaGlGdHVrOXgyUFRuNXFwc3lodjdDellHbGhQdmdOTmNDckJxQk9lYm9CZV93LUhYeDNKVmpXRnZWRGtkX0VDOTNR0gGTAUFVX3lxTE9BdlZVaUFxcDdpaUJnbkw0MVFsNjdXeDlUeUpMWlByVl94NXpmZElQR0tiZnhTMll0LXh4bXRQUVg0MTk0SVkwNEg4dVJ5Sk15SGhZbFhUWHdQWTlZQzdFcE5OdmpQVzdoYl96RTVOUlZWRV9qZUZrTXZCTEd2TU5qQTA4Zjh1VVZzM2UyRVE2cEd2bw?oc=5"
     }
   ],
   "stocks": [
