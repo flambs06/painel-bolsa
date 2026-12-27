@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T08:22:27.105603+00:00",
+  "updated": "2026-12-27T15:55:21.337248+00:00",
   "news": [
+    {
+      "d": "27 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Greve cancela voos da Ryanair em Lisboa, Porto e Faro",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HdG5weFFGUWVzbmNNc0FpbHZ1WDNSUnBwZmZiTjhvNkhTVVdicFV0bGU2d2d2bDBXM3pIWWM0SFFQSk5OdG0yV0oyam9FOFF6M0tNVkxFTlJneEszRFF6VEF1MXdxdkZrdXlxVE5CZmhUakpnTkl0T05JaW0yRG8?oc=5"
+    },
+    {
+      "d": "27 dec",
+      "s": "Correio da Manhã",
+      "c": "Mercado",
+      "t": "Do pão às viagens: saiba o que fica mais caro em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjN6blhCb24wcjg4SnNRUzk0WndjbkthajV2Y2szVUN2bzJTd1VMc1hIM0Z4T0xqZE53clU0TjZVS2NaVHFEeXNrNWtpVzByQmhIcWQxMW93ekJyWnMwRUN2eHZjNzZ5UTJqdEIzNWloQ0ZOQWNpUFNXQ2R5WVBNbnpLaDFsWUR0S1BabFNKQjJuTEtiUk9XRdIBkwFBVV95cUxNOFNWZ0VxZjUtdXUteXRENDFLcXd3RExmTDV5cFhCX1pabEF6akFzQzdEVlJEVEhUbzFaZGNyMllpNmQtNTc0bm1id1kxdXd6dV80TkxMM01fb2h5M0FGVXFDN0taZGxPQWJlNFdvbU1VdllrUkRQdXRjWndTZVlYblZZbGZZdmNNNjY4b1dPdnd3dW8?oc=5"
+    },
     {
       "d": "27 dec",
       "s": "Renascença",
@@ -11,27 +27,11 @@
     },
     {
       "d": "27 dec",
-      "s": "Diário de Notícias",
+      "s": "Notícias ao Minuto",
       "c": "Mercado",
-      "t": "Trabalhadores do handling da Ryanair começam esta sexta-feira greve até final do ano",
+      "t": "Vai passear no Ano Novo? Ateste já hoje e poupe nos combustíveis",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeGNXQ2J1OWpWdF9uNlljcFNZNFhmWF9IaHJPUE0xWEZQQWR0WkdyTzZVWF9kaTJWQUY1WHYwNmIzR3ZaM2lEandHZi11SV94WTNTRl9yZTJDNnVkSDQ4UnhiZEpBZWtOZWpMQzlTUmUxZFpLUXJUTkVWVy1ObDNPMDY4VGZXWHJPdy1Ibkk3aVZyZ3oxWXpDMXZ2VDZmakM4WGtuUGFmdDdrSUpFYnUw?oc=5"
-    },
-    {
-      "d": "27 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Da conta da luz ao carrinho de compras, o ano novo chega com aumentos. O que vai mudar nos preços em 2027",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWxTdTFkWUlmUmdBOHE3bmFXYlhqeG5MUUVTQ1BHbFdqSXpEbTQ4Yk9qX2RiSVhiX09rcy1iSE5lNkxiTVZTOWFoSThOUC1LaGVualBQcEFCSDVNYzYwbmlVcU5Ha3A3TC1zQ0NYanlGSmZ5V1hWdWZPb2NEVnJHMXFkZGgxb2RXVUYtRFVUQnEzS3U3Z1pWaEZfd1NaNzZscWhEbE5VeFlRbUxSTjVHQzU0UkthWXZEaDE2djMzMkdDRnRsYVdZZUNJeTY2aWJUQ2c?oc=5"
-    },
-    {
-      "d": "27 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVhzODVuUV9nbFNLMlZnUHh1YUplZGRCTVAxaHhBXzVrYUp3WUM4SlVES2dqbGtGX2dZeXg2anlDYzc5NFpjTXp0aUVFWG5HeUlsekpGYk5obUF1Ul92UXVya2szbllBeGdSQXFwSDlpckcxenVyNS1xSDRkZThPTVpPczZNZnJTV1M5M21DZnFod3pHRktIMkl4SkM1TjhfWU5ScTVERDlNZlRQSjdPYTUtM25oS05yZ2pROVVZbFlEY2llUVJv?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmtIcFlya0ZYSVZ0UG15V0xNUGZJd1QwSWMtSmxwQ3pXcnlmNUFFb1luYUdNT0taYUdJcnVxNHgxQ3ktb01fNnM2U0l0eUJYZ280MXV5cWhEdkV6cWxkalhwWGtkYndBc0VoV1dPZlN0dkdWZ2dyVENLRm9PaWFXNGN4bjc0SEJDRktybFNlMjA1emJrblMwWUs4TWcwYWZlZlhYQ0xWM1VIbkxHVThzRGxhUQ?oc=5"
     },
     {
       "d": "27 dec",
@@ -43,27 +43,27 @@
     },
     {
       "d": "27 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Construção da fábrica europeia da BYD suspensa por más condições",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTB2SHFqTlNhc1hyb3RIX0NMY0FSbUJzSExaUzdWc0NVVWJGTG9LdnFnbU9qdlJTNHExUGJhNUtrbkE4RFlCVEZhSVlOWGhGVVAtMlFyUjlMZUlqOXlFWUhvdTA5bkEtbEU5aEN2ZDNSVDFGOTkyLUg2UVlSM3ZvRDc0TGw5S3dlVTJfZ0JmZ29GNDhGVGozSTdrMzF1NHM?oc=5"
-    },
-    {
-      "d": "27 dec",
-      "s": "CNN Portugal",
-      "c": "Mercado",
-      "t": "Preço dos combustíveis volta a subir na próxima semana: saiba quanto",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN29sZ1gxdGtPVGxWNUNySjJLQlRKY2R0RzlYdUpSY2cxT0kzLTNyaTZiLVBUUzBZSzNFRW5pSzNpYU9EZ2V6b196YkhkeHhfU19PQ3ViVVFVWmhsZlg2UTFrbWw1c1NoWTFtNnhqQUJvdVZxazctSklIVl90Tmt3dHhuNGNJN2dqMHRsZlc5SmZteTBnZElqb3ZBaUZXMDI4czVkYXRZTndlTnVfRWVqS0ZQLWRZUVlWRkpKMk4xT24yTzdTOFNDM3dRbUJydmZZejMzMVkxZWduVjNjVllNSk11X29hb0Q1d29Ud0p2bTc?oc=5"
-    },
-    {
-      "d": "27 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
       "t": "BMW vai ter de chamar até dois milhões de veículos à oficina devido a problema técnico",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORndLZWk2Vjk2XzJrR3RNX3lDei00dkR1VUgwRjJ4dmpRUlhmdGFFYnh3RVJQNVhwcWx2WnprMzJ4X0dhSzBkbnR5cFZUbHhHd2pnSGxranZfR3YxRzQ2clpxZGtJN2NjTFU0blNtdkNmWjV6OEhoTFZoQ1hPOE0tNWg2R05ndjd2MEhtWk1VaGJUa0ktY1h4OG1sTG84WnlsVlhCZkxDNGN3cFd5LUU1bG9aOHV1NUZkc19MYkxyMXMwY2tuYThnMTZBZnp1VUlJ0gHLAUFVX3lxTFBzTGp0b2wyRHJuenBXa0NDcGVRWFhmdm4zUG16ZUNJN1FHaGgtV083SEhkblJRSmVsNlQ1WjZBZS1YNE1kSld0dktnUk9oWXhUd0gwOEtqUU92UEVOQ205NTUtRkNDbFJLRmdkdXRCTVoybENMV2xOY1VMSWVsODBmb2tpZmhGb3BBeGp2dDNtdDRma0wxNHhRcG5GcktZVmlVN2w3OEcwb2wzZ3NtYVdOaEVKQVFqMUVUcmJhWE1iWE5xaklPTzBhTC1j?oc=5"
+    },
+    {
+      "d": "27 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "A matemática ficou refém dos oráculos da inteligência artificial",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPclhQRkg4UUdETnpPTFpTbElCXzFpNW9sMmg5enBLSVVFSlBZU2tYTlN1RzVyOWd2dFg0aTdTUkliakVDTWNjeVdRb21EUjBHLUNwZ3NqUmRSYnFUTWNaa0VBb0NTamF0c2FzcmR6NGlzMTBEMVZQRkFuS2ZldkNGZnNpX0sxUjZkZzhPS1JER013UnY0VXdYUnFCNlFFMFRpdEkzV01GdjZteUE3bTQyeVln?oc=5"
+    },
+    {
+      "d": "27 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMVhzODVuUV9nbFNLMlZnUHh1YUplZGRCTVAxaHhBXzVrYUp3WUM4SlVES2dqbGtGX2dZeXg2anlDYzc5NFpjTXp0aUVFWG5HeUlsekpGYk5obUF1Ul92UXVya2szbllBeGdSQXFwSDlpckcxenVyNS1xSDRkZThPTVpPczZNZnJTV1M5M21DZnFod3pHRktIMkl4SkM1TjhfWU5ScTVERDlNZlRQSjdPYTUtM25oS05yZ2pROVVZbFlEY2llUVJv?oc=5"
     }
   ],
   "stocks": [
