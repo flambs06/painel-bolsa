@@ -1,62 +1,127 @@
 {
-  "updated": "2026-12-28T07:49:12.317287+00:00",
-  "news": [],
+  "updated": "2026-12-28T18:41:40.132794+00:00",
+  "news": [
+    {
+      "d": "28 dec",
+      "s": "dnoticias.pt",
+      "c": "Mercado",
+      "t": "Passageiros impedidos de levar mala de porão em voo para a Madeira",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGluYnNYRG1MR1BacXdEbjVrTFFscG12UHlEdlVVSjFYbVdFQk5PYWxKM1pOdUJvenlQTjltemdUOWE2VHIxd0NydlRLRENzUTdhWW5HNzQ1UVFtemxIRXdGMC1vWjM5NGNHQi1iU19YcFdvRDJTVjZfT2xGUllPM1pIeHZlclhrYUFCZ2NUTGI5Wl9ueGJJcWw5Tm5uZXFpNEFEemJnNVh3OFJIMWRR?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Euronews.com",
+      "c": "Mercado",
+      "t": "Combustíveis aumentam duas vezes esta semana em Portugal",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1FzaTJIUWNaQzAybHczTkNTRWhvc096aml1MDZ4aWoyc1hOZ25sd0hyVUhxNkN1cXh3dDlaSHFmSkxZUFNlMDdpcFBNM2hGMzdVQWd2NlVzTlFrdmlLYmVMdG8yWUp0bzBibGVad2dhcTdKdE1qdFFUMHlwNE0tY3k4X2hTb0hmT29wbFVxS0ZDbDhndHc?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "Trump recua e anuncia que não irá promulgar lei sobre exportações de semicondutores",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVFLcng5Uk5NSlpMT2t2dHRPQmNac1paQWZZMnIwLXF3WmlhQTNuSE9JMThKUjBEUC1uclBJU1VNcW1iQ2VwQXprVmpPcVlHanphZU84bnFCT3Z0WVpJLW9BS2Q0MUN2c0RlYllxUnotNHpFM2tDb3pLSTdOa1RpR21DM1g5V3NLOTVJQ1ZsNlI0NnBvcVA1d2ZlU2h5Z3JMbWUydVR4WFBRSTdDWDRiSQ?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Correio da Manhã",
+      "c": "Mercado",
+      "t": "Do pão às viagens: saiba o que fica mais caro em 2027",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjN6blhCb24wcjg4SnNRUzk0WndjbkthajV2Y2szVUN2bzJTd1VMc1hIM0Z4T0xqZE53clU0TjZVS2NaVHFEeXNrNWtpVzByQmhIcWQxMW93ekJyWnMwRUN2eHZjNzZ5UTJqdEIzNWloQ0ZOQWNpUFNXQ2R5WVBNbnpLaDFsWUR0S1BabFNKQjJuTEtiUk9XRdIBkwFBVV95cUxNOFNWZ0VxZjUtdXUteXRENDFLcXd3RExmTDV5cFhCX1pabEF6akFzQzdEVlJEVEhUbzFaZGNyMllpNmQtNTc0bm1id1kxdXd6dV80TkxMM01fb2h5M0FGVXFDN0taZGxPQWJlNFdvbU1VdllrUkRQdXRjWndTZVlYblZZbGZZdmNNNjY4b1dPdnd3dW8?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Euribor sobe a três, a seis e a 12 meses. Ataque dos EUA a Cuba dá força ao dólar",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNXNPZ2I0MFcyWlZBeUFMVmt1SnZQMGdPVGRaQTdmV1lMRUlLUmZJX0QtWlk2R1lyN0dPclJkYUlJbmE5X0pZOVV5cFVvRURmZHlFaDZDZmFUVE11WHVrMFFwZzZyRjdzOVlzVDNGSS1rUDNJd3F0SEZLUEQzZElxamxTOElFaG9MemUyN19HSVlYXzBwcUFQc3hSc0t0VXNnbEg1UHN4QzlvenlLQjgyMjU0aW81dzNyMy1hQmZJRkhXN0dkek1hcDgyX3VoLXlNNjY4VWZXVDlJajjSAdYBQVVfeXFMT0huRUYwUmc3OEhvRkRsNHBWelowMHF0TmNCMVZWUkdGVmhzMDJMVGFoZVBqY3FJcjlISW1WdTFKcDhydm1QWFJhcnp1ai1PMmZQNnBPakplbnVUOFdLcnp1MmxtNGdZR0pkcUtGRnJDbERsckJIVlhRWkd6T3BEd0x1VUJ4YmJyUWRKS002YUx4bHBtQXc4QW5kR0d4OTBDRUk4QWp2UjZscEpJREpPRERfdWhINWFUMzczMFJnOUZNWmNuV2N4T3o3V3JscUJCN3lnWU9BUQ?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Canais digitais da Caixa regressam, alertas para fraudes continuam | Banca",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREhqam41R0NwRGs5SV9PZDR5TUNoMHNhNzhMa3kzRmZfbnpKR3AwTnZsZHloQUYxSk9tNlp3RTNjdUN2YzhiRDNwNjlHdmE4ZWRQYVhadlVaTV9paDQxNTNDRGpwMUNqWkxsWk93dFEyVGxMSVRNaTFEdWRuN3pmQU9lVFdSMExaNl9PcmtSa1dJVDF6bHBoN1RhaUlpSXVNSmdrUjc3OG9sVEoxa0tFY3pGX3NHQ28?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Oitante dá mais 10 milhões em dividendos ao Fundo de Resolução. São já 196 milhões devolvidos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNckVOenV3a2hLNnhQMXdEN0RUNkRRMTdJMC1pN3F3TVJKT1h0cGVPTGRIcVdMaHNkYWxBQ2dNekNDSjlIRUZ2Y2pMdnU0MFhVUDFVLWozZFlSMW1DZUNNeVc0NmZaWTU2RDhrRUZkSV9OaWdzOWdEa1lQbmFKLU5VMGMxN3Fia0FOVXRlLUUxSjRDX1E0a0VlcXEyVmxjT2NjMXpGLW4wRHV3YXp2OTZBamhXZnpudkVzblQxelppQktEUmMzdW5lZVdXUVhBeDJ6VDlhU2ZtSWYtbnUtSEUzVzVpTDdONFRFVE93ZVpVONIB6gFBVV95cUxNajhVUDVNWTdEOHRrY1h1anBDZDVPTGZ3WTBTZHFaYzJJemNWY3dIWG1WcGI3cWtDTGhBRVd5ZklWc3NYV3NobnljdjUxMUVENWhDV3BlVmJVZ3ZwcUw0NE01WU9qbkNIcGZrb0FtQnpYWWFjR3pHSzZJWXI4c2I5QWFHWnBadnJkM3ZrYlRoLUxlLXl2TmN1WXY3eTBrWmpLalhzdm5iYzNGWS0zM0NFVmVHQVdSM2pXTjgyYmtNWmNsWHRsTmJWQ3JEODIwSWozMWFBdjVNRnlJdlh5aEdIc3Nja0RxNHRiTUE?oc=5"
+    },
+    {
+      "d": "28 dec",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Vila Galé mantém hotéis fechados em Cuba: “Não faço ideia nenhuma do que se vai passar\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS29SZTlmN1JpZXNmUGVVb1ZDVF8wbnBaSjhuSDBjc3dmMTFuRnlYVFd4M0t1THNwZDZ1czNKMlVnVzJrZzF1SWt3Sjd6bDF6cjUxOHl6b0ZfZVNreVlHTlJlYkRWQ2UtNDNxTjZmSkFvWVBWTTJkZUxnTmtSMEpaQ0dPbDdjZUd1TmR6ZmpFSk9oRmlQSHBlUTBhLUotb2NVX3N5aFZiZlRLMWlHRl9qd1NVVmFBYjlVNFRHeW1TVUNnTHFuaW5jQ1h3dWhpckh3NVNtVEM1N2JKNWxXbnRYekxmSlA?oc=5"
+    }
+  ],
   "stocks": [
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "dn",
+      "x": "Variação de -2.28% na última sessão.",
+      "v": -2.28
+    },
     {
       "k": "BMW.DE",
       "n": "BAYERISCHE MOTOREN WERKE AG   S",
-      "d": "up",
-      "x": "Variação de +2.28% na última sessão.",
-      "v": 2.28
+      "d": "dn",
+      "x": "Variação de -1.21% na última sessão.",
+      "v": -1.21
     },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
-      "d": "up",
-      "x": "Variação de +1.64% na última sessão.",
-      "v": 1.64
-    },
-    {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
-      "d": "up",
-      "x": "Variação de +1.58% na última sessão.",
-      "v": 1.58
-    },
-    {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +1.48% na última sessão.",
-      "v": 1.48
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "up",
-      "x": "Variação de +1.40% na última sessão.",
-      "v": 1.4
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "up",
-      "x": "Variação de +1.21% na última sessão.",
-      "v": 1.21
+      "d": "dn",
+      "x": "Variação de -1.12% na última sessão.",
+      "v": -1.12
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "up",
-      "x": "Variação de +1.19% na última sessão.",
-      "v": 1.19
+      "x": "Variação de +1.01% na última sessão.",
+      "v": 1.01
     },
     {
-      "k": "AAPL",
-      "n": "Apple Inc.",
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "dn",
+      "x": "Variação de -0.90% na última sessão.",
+      "v": -0.9
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -0.77% na última sessão.",
+      "v": -0.77
+    },
+    {
+      "k": "ALV.DE",
+      "n": "Allianz SE                    v",
       "d": "up",
-      "x": "Variação de +0.95% na última sessão.",
-      "v": 0.95
+      "x": "Variação de +0.70% na última sessão.",
+      "v": 0.7
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.63% na última sessão.",
+      "v": -0.63
     }
   ]
 }
