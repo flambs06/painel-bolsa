@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29T10:32:06.388906+00:00",
+  "updated": "2026-12-29T18:35:33.210832+00:00",
   "news": [
+    {
+      "d": "29 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Avaliação bancária das casas desce pela primeira vez em três anos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWpGSE5ZNGJuSVV2Q0hmSHlWNElNc3RXWk15eE1QZGhMeVZQbU5SWTd4UWt6QmxGeE83RXNoNjNKOHhURW1LeFVOWWVodXhkZ3NGUFJ0X2NzQ2tjcUhwUjVVRTZqZ2JoTndPT1pwMndTSW1LX3Mxbm15S0VkbC1kbElFaHBkR1hVOGRselV1eTVCV1doTVk1OHNYZ2N2MWpjRjRsSFJOMGZvLTZodVR2VURsS2pJUUhUSmZYZHFrWUFZWm10Z3c?oc=5"
+    },
     {
       "d": "29 dec",
       "s": "Jornal de Notícias",
@@ -19,6 +27,14 @@
     },
     {
       "d": "29 dec",
+      "s": "CNN Portugal",
+      "c": "Mercado",
+      "t": "Ao atacar Cuba, Trump está também a enviar uma mensagem à China sobre Taiwan?",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcUtoX1JLeUEtbVlKN2NsdEF0Rm5GMHJoTWd6M2hNSWNxZU1LSFhUWl95OXg0SGFWdGdQR1hXWnN6TmJ2X3phQTBXZTFicVZkVjF5eTZDeU9qSEdiQVZ1VUhlNGppSVdlQlhKSkxhZmxaZTBGUmhPSHpLdUlCSm1nNHJiUUZRdktmZTczcWlRb0RJaVplTkdLNmdNdzcwWkY5NEJMcTFfRnNHMEV5T3ZGSjBGZWxCZFN0T2w0YkdvVDUxbEFxdnpiaFJYZzJkeTBNN2c0TF9PemoyMzZCMkRKM2pzZk1GbVEwbXc?oc=5"
+    },
+    {
+      "d": "29 dec",
       "s": "Público",
       "c": "Mercado",
       "t": "Ciberataque não provocou “perdas financeiras” directas à Caixa Geral de Depósitos",
@@ -27,101 +43,85 @@
     },
     {
       "d": "29 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Trump diz que Taiwan faz parte da China",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2ZSSk94MldQdXdLMVo4NENBZzY4SzgzQXI3c1pwa04yTGhrbDhfdmpGbTdqY3lYaFJuMWRkVWY3YjZucmJWN0JhNl9qOXJfWTBudFBZY3RHbUQ2V2lzR0RqNVR5OEVHM1ctQVR5S1JRZ2QydkJKUDFYdWZoZWZ1UHpMN3N5YXJCWE1HTkNQclg5NHRON2NFTjhVMFkyaHN0aXFTOVR6V3p6Z2lK?oc=5"
-    },
-    {
-      "d": "29 dec",
-      "s": "Euronews.com",
-      "c": "Mercado",
-      "t": "Combustíveis aumentam duas vezes esta semana em Portugal",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1FzaTJIUWNaQzAybHczTkNTRWhvc096aml1MDZ4aWoyc1hOZ25sd0hyVUhxNkN1cXh3dDlaSHFmSkxZUFNlMDdpcFBNM2hGMzdVQWd2NlVzTlFrdmlLYmVMdG8yWUp0bzBibGVad2dhcTdKdE1qdFFUMHlwNE0tY3k4X2hTb0hmT29wbFVxS0ZDbDhndHc?oc=5"
-    },
-    {
-      "d": "29 dec",
-      "s": "ECO",
-      "c": "Mercado",
-      "t": "Falha de segurança no Automóvel Online expõe dados de proprietários de veículos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1BINUVnVDk3V3o4a1RIWjRiZjFmc3hPUWxQcE1CWkotei1iei1yYVRZbmdQeFNKM0V5MFpyS2QtNERwQkxTeUdnemloQkhKUU5zdldabUR3b0REMnBUaDIwckZnVzBRVHA3VU1VbUU1OHpaejAxSGFQRWdlV2EzVGVSUERrN1JMdUY4Tk9CeVlMYmEtTG5ST28xdS1YelRlZE1UX0RGa0NaREdhTnItcQ?oc=5"
-    },
-    {
-      "d": "29 dec",
-      "s": "Contas Poupança",
-      "c": "Mercado",
-      "t": "Pensões devem subir até 3,4% em janeiro de 2027: simule quanto vai receber a mais",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizANBVV95cUxPTDNCRERPYnNKaU11UlFoZVc4NF9hOG1KM2M0eTIxTzJPYklSa0RRc1pka3h4MGVvZ0JDbDZoOGpYd3hUYTcwVHpSdzc1b2FZa3RXZk14NG1nU2EwY09OZVgyMGphWmtTSExMQ05OMGx1eXZNUDNFb1NrS1dhQk1yNG5QbE45UHo2OFlWcmJIckY4MUp0U25Wbm9QMENDTXNmdkhRZXBERDQ1Um4xTC1NSGJfc3l2Vm9MRllzb3JLeHZJeUNaaE5ubGg2N3NkR2F6NzFzSE1WSzFiLThQTnl6YS1CdmYtVG5YSF95RmZocjdFWHg4NG9MMWFFU09IeHlTSmtoTmpPQ21ueHpzZ29iLVFmUlY5emRwNElXWEpJM2pzaDBpTUhKTmtWR3gtdUNwRGJ1dGY3UG1VTTVkYzhQMWVDNUw2NDlNVldhZC1tMVNOTHBSSXo2WHJKNm9LMzUtRmNPTFVZS0FhQUlTclVMM2hDR2IyZDB3NlVHSnQ1REJBWXlETktBMXV4YkxESW9VTDJncndqLUZ0YTNQMFV5VWZQSGFXYUUwUWZ0emtFRkJmdEpWLUVkendUUHRXbkYyOWZZbkdRZFdFdjlQ?oc=5"
-    },
-    {
-      "d": "29 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Francisco Pedro Balsemão herda mais de meio milhão de ações da Impresa. Passa a deter 0,2% do capital",
+      "t": "Calçado dá um chuto no desemprego e contrata 100 dos despedidos pela dinamarquesa Ecco na Feira",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1ESTVYU0pfcTF0aVZNTVVGS2Q5UEthQ3kzUHlLTTNoVmFMYTR0SWljNlNmVzVVQVNfUlN0dmpzam1JSTR3UTlhRm5CVUdFa3pVTGlmVHVLWW42V3ZfQlpQU2p5TEhxZTlfRjRfRDFaTkJkOW5PQTVYODlSYnlqR3E5NWp2RGRhNzRPTkQ0VVF2cWNIeWRYblRwdldRbURTME41YmVZVXlhVFJrVGRKdmdyWVBSamVqbmNYdzNpWTIzZ2M2dXBhRVJqQjY3ZGY1UHZQa3dhdDJkdmZjaGo2UjR30gHcAUFVX3lxTE5hVG9abDdvQzdoaEs1aUxOcFB2aUYxMkJKM2dFUllFcnM5WmVHcjZpdFpfYTlDYmUwOTZ2TTdKaU1SRFNyOUNJYVZYeGIwYlZ0QkVVeG12RjRxclZ6cE5Vci0tVGNOeHFhMGpuc29lY016VDZCZnJQS1N0eUVTREczLWgzcW5BdjVvQ1l1OGRYbnowcnY4SEZ5RXVWX21WZHFYeWpUSUJrMExCYUl3dE5IVWl6MDVkZUFPUzdyZlA1MTRVYmxvNzhQRTk4X2xhOWE4RVNwX3JMdXU5NWQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTWUyWlBaT2JYaF9rZzVuTEo0Q2xsajR4OUdWdS12VXR3R1A4SjUyakJoY0NYS1N0aGtQZmtYaEJLTDg3UldId0ZBWWY1YTlPY3hTZ29IN2J1cU12S1prZVVIaXZKb3l4dWYxdXZjUGFyWXpySG5lRUlNekxCaTk5T19UX1p6RnFCQUV0a0YwX093UWwydkNFaTFwVWtNZEI0NF91UGpDVmUtNHFKQmdZYVVDWVR4Zzk2N0J0WHhDcmp6TTdKdnNCWnF3VURKZEl6aEF1M2U4Smw4TVViLVU2dEM0dF8zY0lYZUE?oc=5"
+    },
+    {
+      "d": "29 dec",
+      "s": "Razão Automóvel",
+      "c": "Mercado",
+      "t": "Volkswagen confirma nome do elétrico barato que vai fazer em Portugal",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUlGUmRSUGpOTk5qN3NNelMzdFV5cHFxUWQwV1dCSllDMFhvNllmQnprSy1lWF9mdTMzU055TVNNdWtjN3h4emV6SHJIZFMyN3pBQ2YzZTZZUzFYbUdtR3N2YktWbllvTm1YakJocjdnekdJMnFET0dtQ1VPM0g1eDhsaw?oc=5"
+    },
+    {
+      "d": "29 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Repsol confirma acesso não autorizado a dados pessoais de clientes",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFBpYmdlczUtQlFaVXRZekNCaW9IaVJJMW9MVWI4RlNUT0IwZkxiUTNwLU1NSVBfQ1dzcWpCSlV2YXl5blI5VzA3SDlwQ1J2MHJ5WEE2Q1pHTGlYYjdSZXZkVm5yN1FuWXRxejZwN0dMQkpWYkNtNC1DVm5CNGZmdWlTNjM2cXplOWZqQ3Y1d2tMT3ZMcWFxQXhvOVctSlk5MmlTVG9NSGsxMzFzYTNieVVqS0FaTFFtWjItaFlwWWhEOUxXaWV3YXRB0gG7AUFVX3lxTE56d2JvUTAtZ2VQTzhFMThBcHRrcVlVMFFJOGRlSU1GLWpTRmtpN1NFRVk3UmdGNHFaWUs0aFZ3R1JqTW1ubDY1ZFZRdWhZWE1TUHo2NDRZOWE0RFljeXROUnRUTHhPY0QwckpsaFlkV25TRjFUTkdvSW01ZG1sT1BLMEZ0ZHFoWVNPQUttZ0NZSU5CNDNqcVJRal95bTNvd3kzZFFsVjByU3MySG9Oa3VRRGgwSF9EdXhET1k?oc=5"
     }
   ],
   "stocks": [
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "dn",
-      "x": "Variação de -1.95% na última sessão.",
-      "v": -1.95
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "dn",
-      "x": "Variação de -1.06% na última sessão.",
-      "v": -1.06
-    },
-    {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de -0.94% na última sessão.",
-      "v": -0.94
+      "x": "Variação de -1.73% na última sessão.",
+      "v": -1.73
     },
     {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de -0.62% na última sessão.",
-      "v": -0.62
-    },
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de -0.55% na última sessão.",
-      "v": -0.55
+      "x": "Variação de -1.58% na última sessão.",
+      "v": -1.58
     },
     {
       "k": "VOW3.DE",
       "n": "VOLKSWAGEN AG                 V",
       "d": "up",
-      "x": "Variação de +0.52% na última sessão.",
-      "v": 0.52
+      "x": "Variação de +1.34% na última sessão.",
+      "v": 1.34
     },
     {
-      "k": "ALV.DE",
-      "n": "Allianz SE                    v",
+      "k": "BMW.DE",
+      "n": "BAYERISCHE MOTOREN WERKE AG   S",
+      "d": "up",
+      "x": "Variação de +1.19% na última sessão.",
+      "v": 1.19
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de -0.35% na última sessão.",
-      "v": -0.35
+      "x": "Variação de -0.96% na última sessão.",
+      "v": -0.96
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -0.85% na última sessão.",
+      "v": -0.85
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
       "d": "up",
-      "x": "Variação de +0.20% na última sessão.",
-      "v": 0.2
+      "x": "Variação de +0.79% na última sessão.",
+      "v": 0.79
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.53% na última sessão.",
+      "v": -0.53
     }
   ]
 }
