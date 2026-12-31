@@ -1,62 +1,127 @@
 {
-  "updated": "2026-12-31T02:15:06.214121+00:00",
-  "news": [],
+  "updated": "2026-12-31T10:19:24.605644+00:00",
+  "news": [
+    {
+      "d": "31 dec",
+      "s": "Público",
+      "c": "Mercado",
+      "t": "Portugal apresenta candidatura individual para uma gigafábrica europeia de IA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEhMa1RUNlpWRHU0VG9KaWYxbDdnZDEyYXhTWjd2TjEyZVBJVmF1b1p6S3pWbkNMRkRuNkt1cUFBR3VJNkwtRjR0NkNBRmFLeENKdWtMV0otY1lBU3IyeTRhNE15SHRSUUNjMWJkQUFfSEtGLUJrbE1raW1kOE05NTh2QkNTU3pSdWx3MVd6dkJsZG9LX3pQd1ZpLWgwcW5pQm0wb0stdXdhSG1VTEZBWXhsQmVGOHlqdmFFZ2ZR?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Jornal de Notícias",
+      "c": "Mercado",
+      "t": "Botija de gás dispara 48% e um quarto do valor vai para impostos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTg2aFZIMzBvaGZrNmlaYTR1VTR4ZHptRm1ZUXpQdGs5cTVrT0QxaC02UHgxZlNqUnk4WXVxMGRkNXU2Ulk0MC1BRzN1SlBndU9zUng5R0dKeTZGVFFzS0JmaUdRNk1uaGpUa18talR6SHQ2ZVdWRDN6akpwdTBfWm5zdFY0bUhHeVF5ZWhHOTRLR1VVcGkyRG1RaXdMSVFpcEh3WkNCMnNuZw?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Quanto vai custar viver em 2027?",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iT1FDM09XUGp6enpheEpaR0dCQTBhR3RpMng4NWdiUGNfUUZFZVlSX25GV3J6YWxmaDFpd2dsbE96RWxZaFN2ZzRhSFItYkZoVU9qM1NmOHBuUlpUQnJURHVIWWREZWU1NmxtdURmMzV4R3AxZHlIRmFHR0RRQQ?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "RTP",
+      "c": "Mercado",
+      "t": "Greve de cinco dias na easyJet leva ao cancelamento de 280 voos",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWdyd0JOTm1WV1ZQeF90V1NSTk5PWDdNMmxwbFpFb2lLbjJRU092aFVoa1YwSkJfeUFhWkszTkljRFctVS1KdTI0VEdIM3REelJxRnlqbTVuRl9oVkNQNUViTjh0WEwzWXRNdnROelVLWEREYVZPMDNCd0s4bzB4dkVmdDlMcEdNenpwUEZzNnN6anlwUXFnVmNad0taa3FsUWI0VklwR1NZQQ?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Observador",
+      "c": "Mercado",
+      "t": "Imposto sobre combustíveis com forte aumento por um dia",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWFkxSUxVMFZ5dGlyajFjR0VJLXBpVDFSbDJtei12TkpnaDJzakNQQmdHMWU5SDV1NWp3MWpEVFk4TnFxUGcxbGtSb0VUY0FZRnVIQ3M4TzlZM0VHSG9pRzZwVU5hOFBLWWZNTUtTLVB2OGw1STl5YTEyMWMyd3llekpOZENxVnpEeUp3X0pzUTFMckJ3dUc2eDVKd1ZDdjJOMDVMaWtpSjNtT3R1X014Y1F1S1hYMm5RMHh6SmhabUFNckVlZnE3WDc3WThYOTZOSHZIZUlnelFGRHY1WFNyVlk2b3JDZXc0UlFCdlY1TQ?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "Uma semana depois do ciberataque, CGD escreve aos clientes: \"Comunicámos através dos meios ao nosso alcance\"",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUYzX1RjeUJHX3dNbzUwZTRibks3OGM2X2JlZ01wdnJGTlBreVhKYy1mNzhscDFINEhjMlpmYzhUTUFVeXBqaWZxVVFZeHBGMEZDMGUwaWVCejd1bGtJbUhhVWFNb1NRV3FGZVlqeXA5Y0dsalpTYUVtMmg5UkhHWUxRVEJsSmdrNzdhb3Qtd2dZcE5iT0Fidk5pX0ZDT1V0UUdkQUZvS3NlOGtQUnc4SFBWNnYzUEdzVkhLY0Q5eEpjSmxwNmtSZTYwS0RtTXlpY2h3UG9fUHN4T1IzX0dDekpiN2xBZUk?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Lisboa segue ganhos moderados da Europa. CTT sobem mais de 2%",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYTdJVTl2d29KamJuTFU2Z2ptVnhqZ0ZNcXdCOEw5NVlCeDRwR1ZxWkhLNUFJSFBJbVd2Z0FWWlRnMWRtVFd2Mno0N05UY2pnX0dOR1FsemM0bEJ0ZHdFOUQyTzVuMWR2VTVlT3p4a2VtZ1NMS3lxVnNhbUtpRmdfMEh1c0ltWm9CRlpwWFBZSTNCd0FFZFRPenpjY3pNcTczYkc0Q3dybEZmakw1NjZObVhwVC3SAa8BQVVfeXFMUFI1QmhGRXRqSTNzVUl1QUFWZVZnVFhLZlhHdnBKejBNeHlyWExUZXF3YzE2LV93aUQxdHlCTXdmVEp5amcyVW9jdFlWRldnRmdFelJUc2RzWlVBQVBGNmFTU2dxNWVoWjhCdXhDLXVVMzdROFdCYkRVeGJ6NXd3M09LVkFYYjY2MmxnM2JHYjNlV3pXaUVRXzVIUGFvekFwVkhnRUltSVhpNmNYS1Z3TQ?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Inflação em 2026 ficou acima das previsões do Governo",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhFRHo0d3ZzRVBaWG9YS09YT3V1M2llNTRvajlOV0xGbnczUWljSWZlcHItNFdra1EtMlNsei1ESkxnVW9vMU80SHVqbEFMMFVqS2JFTmxpUm5kR0l5T1lwUVdpSTFiQmZOcE9kYlRVbUZkVGNJaDBKSGVfSDVDZWllUUdlTWpITzRYWUpWOGJJemJtelE1VTI5WmIxSnhtNzF5dXVGZG5vOGRlUzVueldZdw?oc=5"
+    }
+  ],
   "stocks": [
-    {
-      "k": "AAPL",
-      "n": "Apple Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "MSFT",
-      "n": "Microsoft Corporation",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
     {
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -2.46% na última sessão.",
+      "v": -2.46
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -2.34% na última sessão.",
+      "v": -2.34
     },
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -1.23% na última sessão.",
+      "v": -1.23
     },
     {
       "k": "SAP.DE",
       "n": "SAP SE                        I",
+      "d": "up",
+      "x": "Variação de +1.21% na última sessão.",
+      "v": 1.21
+    },
+    {
+      "k": "AAPL",
+      "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de +nan% na última sessão.",
-      "v": NaN
+      "x": "Variação de -1.00% na última sessão.",
+      "v": -1.0
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "up",
+      "x": "Variação de +0.86% na última sessão.",
+      "v": 0.86
+    },
+    {
+      "k": "SIE.DE",
+      "n": "SIEMENS AG                    N",
+      "d": "up",
+      "x": "Variação de +0.79% na última sessão.",
+      "v": 0.79
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
+      "d": "dn",
+      "x": "Variação de -0.78% na última sessão.",
+      "v": -0.78
     }
   ]
 }
