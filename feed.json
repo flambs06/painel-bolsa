@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-31T10:19:24.605644+00:00",
+  "updated": "2026-12-31T18:28:39.543641+00:00",
   "news": [
     {
       "d": "31 dec",
-      "s": "Público",
+      "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Portugal apresenta candidatura individual para uma gigafábrica europeia de IA",
+      "t": "Governo aumenta ISP por um dia. Combustíveis sobem até 18 cêntimos, mas baixam a 1 de janeiro",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEhMa1RUNlpWRHU0VG9KaWYxbDdnZDEyYXhTWjd2TjEyZVBJVmF1b1p6S3pWbkNMRkRuNkt1cUFBR3VJNkwtRjR0NkNBRmFLeENKdWtMV0otY1lBU3IyeTRhNE15SHRSUUNjMWJkQUFfSEtGLUJrbE1raW1kOE05NTh2QkNTU3pSdWx3MVd6dkJsZG9LX3pQd1ZpLWgwcW5pQm0wb0stdXdhSG1VTEZBWXhsQmVGOHlqdmFFZ2ZR?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUkM1OGtYaG1iRDQzY1BhTDJCbDh3R2tWbFFTWDE4WkZmRHhzd19hV0RrSTRLYlY4TVJwRzZjblc0UGFmQkNUek9RUnpVVGlTbGtXSVgxZ0ZpWjVhVy0xUi1vUW9fa1pseEt1VVh0ZDVnMnZ1Q29SRExXZGVOcFduVUREaHMzWlZBWWRPalExOEZRcUJ2RmJMWUZ1a0x2ZFFGc1RZLUprOU1nTjlIX3pMMlg4MXYzakdGd0tKT0N4UDFsZF9KUFZJZE9zUmRmenRlT2JJeXE4TVBPbHVlTVFmeXlR0gHcAUFVX3lxTE9UTjlTUGYxU0d1T2dETVFyam1zSGlwNkVKMGt4a3JJVTRRZHQ5OVk2cEp1aGtQckZUTXptdlNRZTMyTXlveWpRWDZteUhxVXI3WXBCTFpUckQ2NFFPOW0wUFpiYlhld1M1OTRQOUM4TlJnRGZwQUMtWGVZZXhsc1BpTXBYdnhzS2I3WmxpUUhnTUR6WWhmdFRlanl2NXZfeVhTLVBocEtCVU9rR2ZDZDRTdTk4endTNFVnaE9scE1pVlY5Q2Z0bENyeXlTRkpNNFJ5Ry1OLUZCcGNMU2g?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "LUSA",
+      "c": "Mercado",
+      "t": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRExhTmNuV1FfR3BLTXlpNkFvUS1xSDNGQTBxLVhUSkhtanZVZzVwdjRkX0FHR0Fqbm9IYTNpSnpEREJBZ3lUNDBsWDQxcnRYd2xxY1l3MWJta241YTFLLTBJVEhlazctRW85bHF6NDVpU3hwUkJXbmRGUU5oaHc1UldBdkVBbmpNOXRlWXQxWjNtaGpBUmVrM0pLeF9FRVdQSHRHaVVYTUthZjhkVjdIeklrTHg5d0dPajBmQlBFdHpoLVc3MzZkNFRDdGhqSUhWTmdNcQ?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "SIC Notícias",
+      "c": "Mercado",
+      "t": "\"Consumidores devem pressionar o Governo para nunca acabar com o mercado regulado\" ou preços vão disparar",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORDNUU0RUSTQyZGdyUjYzTTBhUDhURS1QVzZjc3Fsa3V0SUJyanBGcEZ1bl9sTVNwMml4bDlPcnhIeXN4OXg5LUJkX1JKYWlvTmVhOElJNlNuOGdoRnRfZG9HVFhUUHhiUHhCR0RXXzNhWWZRazE1ZG85Y2pEVGktUWJOcVRVZkU1aW1xbno5YmNWTmRvcjdQOHo5MU0zeGRfcEpRbTVlZ1h3QlMyTERFUGlIX3VWU3ppTnBUc0k5UVZ1NEd5NDR3VHZLb21nRlFDUDlDd1YtUHJVOVAtRVViTmdPQlNTaTA0MmFta1RSVWJuTWVBQ2c?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUVuOXdremV1b0x1TGMzcUZaNFdsVDJldmNsUVYwLWs3Qm91bjlMeV94b2ZiRXVhUGh6eVFxRmxocW42VUlxM1BvN1FHdTRUZzlsS0FhdTBmOFBKQU1xdjlnNk9HN2l2d0FCNHFVX09QTXY5Y3B1OUpRbUlheGk5SDRSSEdVUDJabDZ1MFMwYVg5NVlNNndnem1UTDVIZ2d0VjdoN3QzNmVGUjBGUXk0RU5rLUtTdVZ0YjhlZmRUNC1ObHVraG5xLV9VbWFBNTNkTmJQeEtn?oc=5"
     },
     {
       "d": "31 dec",
@@ -16,38 +40,6 @@
       "t": "Botija de gás dispara 48% e um quarto do valor vai para impostos",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTg2aFZIMzBvaGZrNmlaYTR1VTR4ZHptRm1ZUXpQdGs5cTVrT0QxaC02UHgxZlNqUnk4WXVxMGRkNXU2Ulk0MC1BRzN1SlBndU9zUng5R0dKeTZGVFFzS0JmaUdRNk1uaGpUa18talR6SHQ2ZVdWRDN6akpwdTBfWm5zdFY0bUhHeVF5ZWhHOTRLR1VVcGkyRG1RaXdMSVFpcEh3WkNCMnNuZw?oc=5"
-    },
-    {
-      "d": "31 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Quanto vai custar viver em 2027?",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iT1FDM09XUGp6enpheEpaR0dCQTBhR3RpMng4NWdiUGNfUUZFZVlSX25GV3J6YWxmaDFpd2dsbE96RWxZaFN2ZzRhSFItYkZoVU9qM1NmOHBuUlpUQnJURHVIWWREZWU1NmxtdURmMzV4R3AxZHlIRmFHR0RRQQ?oc=5"
-    },
-    {
-      "d": "31 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Greve de cinco dias na easyJet leva ao cancelamento de 280 voos",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWdyd0JOTm1WV1ZQeF90V1NSTk5PWDdNMmxwbFpFb2lLbjJRU092aFVoa1YwSkJfeUFhWkszTkljRFctVS1KdTI0VEdIM3REelJxRnlqbTVuRl9oVkNQNUViTjh0WEwzWXRNdnROelVLWEREYVZPMDNCd0s4bzB4dkVmdDlMcEdNenpwUEZzNnN6anlwUXFnVmNad0taa3FsUWI0VklwR1NZQQ?oc=5"
-    },
-    {
-      "d": "31 dec",
-      "s": "Observador",
-      "c": "Mercado",
-      "t": "Imposto sobre combustíveis com forte aumento por um dia",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWFkxSUxVMFZ5dGlyajFjR0VJLXBpVDFSbDJtei12TkpnaDJzakNQQmdHMWU5SDV1NWp3MWpEVFk4TnFxUGcxbGtSb0VUY0FZRnVIQ3M4TzlZM0VHSG9pRzZwVU5hOFBLWWZNTUtTLVB2OGw1STl5YTEyMWMyd3llekpOZENxVnpEeUp3X0pzUTFMckJ3dUc2eDVKd1ZDdjJOMDVMaWtpSjNtT3R1X014Y1F1S1hYMm5RMHh6SmhabUFNckVlZnE3WDc3WThYOTZOSHZIZUlnelFGRHY1WFNyVlk2b3JDZXc0UlFCdlY1TQ?oc=5"
-    },
-    {
-      "d": "31 dec",
-      "s": "SIC Notícias",
-      "c": "Mercado",
-      "t": "Uma semana depois do ciberataque, CGD escreve aos clientes: \"Comunicámos através dos meios ao nosso alcance\"",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUYzX1RjeUJHX3dNbzUwZTRibks3OGM2X2JlZ01wdnJGTlBreVhKYy1mNzhscDFINEhjMlpmYzhUTUFVeXBqaWZxVVFZeHBGMEZDMGUwaWVCejd1bGtJbUhhVWFNb1NRV3FGZVlqeXA5Y0dsalpTYUVtMmg5UkhHWUxRVEJsSmdrNzdhb3Qtd2dZcE5iT0Fidk5pX0ZDT1V0UUdkQUZvS3NlOGtQUnc4SFBWNnYzUEdzVkhLY0Q5eEpjSmxwNmtSZTYwS0RtTXlpY2h3UG9fUHN4T1IzX0dDekpiN2xBZUk?oc=5"
     },
     {
       "d": "31 dec",
@@ -61,9 +53,17 @@
       "d": "31 dec",
       "s": "Jornal de Negócios",
       "c": "Mercado",
-      "t": "Inflação em 2026 ficou acima das previsões do Governo",
+      "t": "Fundo de Resolução antecipa reembolso de 1,9 mil milhões que pediu para BES, Banif e Novo Banco",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhFRHo0d3ZzRVBaWG9YS09YT3V1M2llNTRvajlOV0xGbnczUWljSWZlcHItNFdra1EtMlNsei1ESkxnVW9vMU80SHVqbEFMMFVqS2JFTmxpUm5kR0l5T1lwUVdpSTFiQmZOcE9kYlRVbUZkVGNJaDBKSGVfSDVDZWllUUdlTWpITzRYWUpWOGJJemJtelE1VTI5WmIxSnhtNzF5dXVGZG5vOGRlUzVueldZdw?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZ3ladXFQSXhwUG5jWENuX3dGSVBvdVEyYWdlal9pUkNJZzRzTkJZVzdnVnBDT1RWVThGMzZYYjRDcVVRT3ZyYmxHamsxNjNFMEFnVy1LWnFBN0NQV3I2TjZwUUFjNzNiaWNxdmwtN1NDSW5wMFlWLTFvYVN2ZDNQTXlRb3BJWXpuangybTh0c0xieTB5RzBCdnp1M2hGb3BSSGg1Y29yMXN1eHQ3UWNsUGhQSV9KeV96VzZ3QkJuempTWkd6cXF0RzZ5X1h6OTN1Q0hHaDVRWFZ1QmtQWGlTSGlTY3J4cXhqS2xtLVdMUnROdw?oc=5"
+    },
+    {
+      "d": "31 dec",
+      "s": "Diário de Notícias",
+      "c": "Mercado",
+      "t": "PJ deteta e suspende cinco contas bancárias suspeitas em operação da Interpol contra criminalidade financeira",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0VfY2lVWHRYRUUzcEFyZmNUU1dDUjB0VHF6RWpHSG9vSFVGb2cyMldaZ3pNRXJYbC1VLUp5alJaVURmRFh5Nnl5aHBnT3RDcEp2RWZUenRGTVd3TVVISE9xTU9VLUNCVTRCMVhSaDNISFpIclR4YjhHRVl5YmI0eE95Zmh6eTJxVmVYWG15NjRnNmZBNXZxLXlSMVJKbWNrcjZlQWpRY0x4QnYxVWM0NDRtemdLemNoX0ktUC1YUWJEYlVtdjQwTWVqUmhHN1k2LWc?oc=5"
     }
   ],
   "stocks": [
@@ -71,19 +71,33 @@
       "k": "NVDA",
       "n": "NVIDIA Corporation",
       "d": "dn",
-      "x": "Variação de -2.46% na última sessão.",
-      "v": -2.46
+      "x": "Variação de -1.75% na última sessão.",
+      "v": -1.75
+    },
+    {
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de -1.67% na última sessão.",
+      "v": -1.67
     },
     {
       "k": "META",
       "n": "Meta Platforms, Inc.",
       "d": "dn",
-      "x": "Variação de -2.34% na última sessão.",
-      "v": -2.34
+      "x": "Variação de -1.38% na última sessão.",
+      "v": -1.38
     },
     {
       "k": "GOOGL",
       "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de -1.26% na última sessão.",
+      "v": -1.26
+    },
+    {
+      "k": "AMZN",
+      "n": "Amazon.com, Inc.",
       "d": "dn",
       "x": "Variação de -1.23% na última sessão.",
       "v": -1.23
@@ -99,15 +113,8 @@
       "k": "AAPL",
       "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de -1.00% na última sessão.",
-      "v": -1.0
-    },
-    {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +0.86% na última sessão.",
-      "v": 0.86
+      "x": "Variação de -1.08% na última sessão.",
+      "v": -1.08
     },
     {
       "k": "SIE.DE",
@@ -115,13 +122,6 @@
       "d": "up",
       "x": "Variação de +0.79% na última sessão.",
       "v": 0.79
-    },
-    {
-      "k": "AMZN",
-      "n": "Amazon.com, Inc.",
-      "d": "dn",
-      "x": "Variação de -0.78% na última sessão.",
-      "v": -0.78
     }
   ]
 }
