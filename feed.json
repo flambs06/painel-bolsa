@@ -1,127 +1,62 @@
 {
-  "updated": "2026-12-30T21:51:56.737389+00:00",
-  "news": [
-    {
-      "d": "30 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Portugal apresenta candidatura individual para uma gigafábrica europeia de IA",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEhMa1RUNlpWRHU0VG9KaWYxbDdnZDEyYXhTWjd2TjEyZVBJVmF1b1p6S3pWbkNMRkRuNkt1cUFBR3VJNkwtRjR0NkNBRmFLeENKdWtMV0otY1lBU3IyeTRhNE15SHRSUUNjMWJkQUFfSEtGLUJrbE1raW1kOE05NTh2QkNTU3pSdWx3MVd6dkJsZG9LX3pQd1ZpLWgwcW5pQm0wb0stdXdhSG1VTEZBWXhsQmVGOHlqdmFFZ2ZR?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Expresso",
-      "c": "Mercado",
-      "t": "Após ciberataque, CGD duplica investimento em cibersegurança",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmk0Ym0yejBndDFsbTRwZ0tCVHNVZm05cm13RVBDWkpGWml3THFKY2Z2ZnA5X211QmZuZ2o5WEVmY09BdTNfZjZOV2dRYUppYWU0eDNCTVVUZVY3amFFZ0szcVhSdUNZUG10c1U5blF6aDJQQm9JNDIyakQwUDdubTk0LTRJUGhEdjNGWkROWDd0a1Z0OGd5VlJ5ekoxZ0h0ampLaEFPTlBRcWgzUGdCanp2VW80NjRkMzJMbDR0aG5NVXZieGp1NHZBdjNTS0tpeEVrczktMWFGQU9aTTNlQUZZcDZwZw?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Inflação desce para 3% em dezembro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmNpYWRuWi1KWEtWVGNYcDR2Rk43WUxjTEQ2SklZdFVlQUtqTTY1MFNOZW1vZWI1c0RGaHc2OWdPeHd3eUFZSkJubkkwdE12dVNyV0tnOHhiVnF3RnplSUZRLVdDVmRlNEJPM2hvLXN0bHJ6TFhGTzdUcXBseEt4QzVtdHNxUQ?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Jornal de Notícias",
-      "c": "Mercado",
-      "t": "Apoio de 25 euros por botija de gás prolongado até março",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGRpMFE1UG9zYTZzUGswNHVrQms5ODM1VDU3SVAxVm9BM2xSN000bmVIVjhUMEFadE5WUnlWcXNZR3I5RUpVc3dwMXVNaWNROHd2RVNBaEtUVFFHTG9qZ0xqTUN0UmNTMjBaVUI1b0s1RU80V3ZJTUtpYzBYbTZueE44Y1hkYURUTEw0YXJ6a1pxdmNOMURoeVdoOHZkZ1Bk0gGQAUFVX3lxTE14eTFPZWVxYUcyTkRNQmdfSkRTQmxnWWlLeE9Jdk1WNmgxZzJ2OGFhcEdOYy1Fcmk0dklqQTNZazNibkJ2TmprbHN6bWJYdHAwcklwX0ptbUJicGVzVE1zbzAzSEk2cEttQ3N3N3dKd2JzZzBOOHJGcWxHWlpvYXdlVTNpUzlYb3puNmtTcGlldA?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Diário de Notícias",
-      "c": "Mercado",
-      "t": "PJ deteta e suspende cinco contas bancárias suspeitas em operação da Interpol contra criminalidade financeira",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0VfY2lVWHRYRUUzcEFyZmNUU1dDUjB0VHF6RWpHSG9vSFVGb2cyMldaZ3pNRXJYbC1VLUp5alJaVURmRFh5Nnl5aHBnT3RDcEp2RWZUenRGTVd3TVVISE9xTU9VLUNCVTRCMVhSaDNISFpIclR4YjhHRVl5YmI0eE95Zmh6eTJxVmVYWG15NjRnNmZBNXZxLXlSMVJKbWNrcjZlQWpRY0x4QnYxVWM0NDRtemdLemNoX0ktUC1YUWJEYlVtdjQwTWVqUmhHN1k2LWc?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Diário de Notícias",
-      "c": "Mercado",
-      "t": "Turismo regista maior quebra de dormidas desde abril de 2024. Mercado britânico sofre recuo acentuado",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOU53UnZwb2JtYW01UGFJSWd6ck9OMVNOXzdLN3UtTGl4VWpqS0FiMEIxMHlxQ29iTmNRQmtxM3NkVEVMNGdWNHlnWkN2em04WEFVazc0c2djaFlKQ0c4aGFEVmRCTnlXLVpDR3JwMzF3c1lWMGJTc3ZRZXdSZ293Z1FqSjdYeTR0OFl2MEN5MzhzZ05WUDJCLWdBTWpPVTlsbmRMWnZ6cUtQbGotel9JcFdDeVVEbXVWV0NmZTQzdC1uYnZ3T1E?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Now Canal",
-      "c": "Mercado",
-      "t": "Inspeção automóvel aumenta em janeiro. Ligeiros passam a pagar 38,54 euros",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONE04WXBVcDEyaTJnNUYzLVNXTlZqaFBPbEJXWWx6VElCbDRDR0R1dC1DdnlrZUljRlB1Ny1oRmtqRXhIWkZ6UW1DMTBUOFF1OFdPQ1RRX1B4aHZNbkZsRFVDSVMzdGZtTjBHdlhQaTB2bTJVWXBWX2Y2YU95a0xIVEVPejNSR0NIYjZoSE94QjlwYUtwY1J6RUI5S1JoSGI5MUhBcUwycGVXWlBMd0xGSVk2WQ?oc=5"
-    },
-    {
-      "d": "30 dec",
-      "s": "Público",
-      "c": "Mercado",
-      "t": "Viver numa casa, andar de carro e acender a luz: 2027 vai ficar mais caro",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSndzQ0FXYWJac3dtNUxleDRZTmZPVUxNVkNLaWJ1bjNMVS0xcTI3bUZlWE5fN3JrdFZYYUtXZGtWcGNRcTgxeTR0MW56Z1NpRzdwa1VuR1BmM3d6TVFDSDZHVkF5ZkpYMFk0d1MzYWNIZVh1ZXVtRXdtSW1pNWtUV2VZcURtb0VpX0U1WGtWc2dYZy10cldfNWdEdnpQdnF5R1FOTUtIRkhVZE1aRDgzeEdGNA?oc=5"
-    }
-  ],
+  "updated": "2026-12-31T02:15:06.214121+00:00",
+  "news": [],
   "stocks": [
-    {
-      "k": "NVDA",
-      "n": "NVIDIA Corporation",
-      "d": "dn",
-      "x": "Variação de -2.46% na última sessão.",
-      "v": -2.46
-    },
-    {
-      "k": "META",
-      "n": "Meta Platforms, Inc.",
-      "d": "dn",
-      "x": "Variação de -2.34% na última sessão.",
-      "v": -2.34
-    },
-    {
-      "k": "GOOGL",
-      "n": "Alphabet Inc.",
-      "d": "dn",
-      "x": "Variação de -1.23% na última sessão.",
-      "v": -1.23
-    },
-    {
-      "k": "SAP.DE",
-      "n": "SAP SE                        I",
-      "d": "up",
-      "x": "Variação de +1.21% na última sessão.",
-      "v": 1.21
-    },
     {
       "k": "AAPL",
       "n": "Apple Inc.",
       "d": "dn",
-      "x": "Variação de -1.00% na última sessão.",
-      "v": -1.0
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     },
     {
-      "k": "TSLA",
-      "n": "Tesla, Inc.",
-      "d": "up",
-      "x": "Variação de +0.86% na última sessão.",
-      "v": 0.86
+      "k": "MSFT",
+      "n": "Microsoft Corporation",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     },
     {
-      "k": "SIE.DE",
-      "n": "SIEMENS AG                    N",
-      "d": "up",
-      "x": "Variação de +0.79% na última sessão.",
-      "v": 0.79
+      "k": "NVDA",
+      "n": "NVIDIA Corporation",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     },
     {
       "k": "AMZN",
       "n": "Amazon.com, Inc.",
       "d": "dn",
-      "x": "Variação de -0.78% na última sessão.",
-      "v": -0.78
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
+    },
+    {
+      "k": "GOOGL",
+      "n": "Alphabet Inc.",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
+    },
+    {
+      "k": "META",
+      "n": "Meta Platforms, Inc.",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
+    },
+    {
+      "k": "TSLA",
+      "n": "Tesla, Inc.",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
+    },
+    {
+      "k": "SAP.DE",
+      "n": "SAP SE                        I",
+      "d": "dn",
+      "x": "Variação de +nan% na última sessão.",
+      "v": NaN
     }
   ]
 }
