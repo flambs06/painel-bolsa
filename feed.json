@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:03:41.970476+00:00",
+  "updated": "2027-01-01T07:55:15.037146+00:00",
   "news": [
     {
       "d": "01 jan",
@@ -11,11 +11,19 @@
     },
     {
       "d": "01 jan",
-      "s": "LUSA",
+      "s": "Jornal de Negócios",
+      "c": "Mercado",
+      "t": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUVuOXdremV1b0x1TGMzcUZaNFdsVDJldmNsUVYwLWs3Qm91bjlMeV94b2ZiRXVhUGh6eVFxRmxocW42VUlxM1BvN1FHdTRUZzlsS0FhdTBmOFBKQU1xdjlnNk9HN2l2d0FCNHFVX09QTXY5Y3B1OUpRbUlheGk5SDRSSEdVUDJabDZ1MFMwYVg5NVlNNndnem1UTDVIZ2d0VjdoN3QzNmVGUjBGUXk0RU5rLUtTdVZ0YjhlZmRUNC1ObHVraG5xLV9VbWFBNTNkTmJQeEtn?oc=5"
+    },
+    {
+      "d": "01 jan",
+      "s": "Diário de Notícias",
       "c": "Mercado",
       "t": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
       "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRExhTmNuV1FfR3BLTXlpNkFvUS1xSDNGQTBxLVhUSkhtanZVZzVwdjRkX0FHR0Fqbm9IYTNpSnpEREJBZ3lUNDBsWDQxcnRYd2xxY1l3MWJta241YTFLLTBJVEhlazctRW85bHF6NDVpU3hwUkJXbmRGUU5oaHc1UldBdkVBbmpNOXRlWXQxWjNtaGpBUmVrM0pLeF9FRVdQSHRHaVVYTUthZjhkVjdIeklrTHg5d0dPajBmQlBFdHpoLVc3MzZkNFRDdGhqSUhWTmdNcQ?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWJsdzZDdHdvbE1sVWJJN0tMTTJPV3ZaQk5mV3ZQc2NhYnV4amlaamJBai1JemNsNUpvcnN6c3BZVkRTS1UzX25yMzJSbllCVmpBcmh6UXdTcVNJWmE4SVA2OVhFNlVpdDZuOG1xaFhNa0wxN3JvQXZ5bjRjbUNTUFJvdVFxME0wM0F4MkFteEMtVkg0MEdoOHIxMWpIb3FVMTNiWGItdW1rRUJjTElEM0xFYkNscHM?oc=5"
     },
     {
       "d": "01 jan",
@@ -27,19 +35,19 @@
     },
     {
       "d": "01 jan",
+      "s": "Expresso",
+      "c": "Mercado",
+      "t": "Durante 15 anos, está proibida a venda de carros chineses nos EUA: Pequim diz que “defenderá os seus interesses legítimos”",
+      "k": [],
+      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWUpGX0ZkWWxsWDlYVXpzenp5ajdMS3ltaXkwVlJzVUFWb0xyWU1MUDNqeWhsWW5SaDVQQkRuQTRKMHZqcVQ2aUZlVlh6YlhnXzBWRVp3bDN4Y1QzdDU4NTZZQms0Z0VhcXl5ajdvWFMwQ2dwWlNoOXNyOXhwMGZxUTFiSDdkTWpLcFJFRUJHVzJUVFpabi1ybVp5Ny1zWTRRcmQtR1dFTTJMcDk1NzVMWFV1QmNidkhIR0xldENpR0RENml1NnY1cktiWkFkMFJUZE9JYzM5V2I3VkoyOUtUTXZOVTFGWFVOVzdjWEJVVUdVa280Z283cmJ5RTl5X2NXaHc?oc=5"
+    },
+    {
+      "d": "01 jan",
       "s": "Observador",
       "c": "Mercado",
       "t": "BPI terá conseguido bloquear tentativa de ataque cibernético",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckViamdUNnlJRTRtNXNTUDVNZmpXZnRvQUN1VjN1WFpya3dBdEk2cXlaVE9wTmtRUkVNc3FWaWFCUkw5VjJ6N1Y0dGVXdGJ1WWVvdERGX3lYc2pBQ19DcmMwWkVCcE02SGhOdWU3bWhkZlpfZDY2ajlHczE3R1dURUZvQU1kTTJuSTNJcmVoVVFCdzlBVmY4R0hWM3RHS1RzMHc?oc=5"
-    },
-    {
-      "d": "01 jan",
-      "s": "Jornal de Negócios",
-      "c": "Mercado",
-      "t": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUVuOXdremV1b0x1TGMzcUZaNFdsVDJldmNsUVYwLWs3Qm91bjlMeV94b2ZiRXVhUGh6eVFxRmxocW42VUlxM1BvN1FHdTRUZzlsS0FhdTBmOFBKQU1xdjlnNk9HN2l2d0FCNHFVX09QTXY5Y3B1OUpRbUlheGk5SDRSSEdVUDJabDZ1MFMwYVg5NVlNNndnem1UTDVIZ2d0VjdoN3QzNmVGUjBGUXk0RU5rLUtTdVZ0YjhlZmRUNC1ObHVraG5xLV9VbWFBNTNkTmJQeEtn?oc=5"
     },
     {
       "d": "01 jan",
@@ -56,14 +64,6 @@
       "t": "Botija de gás dispara 48% e um quarto do valor vai para impostos",
       "k": [],
       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTg2aFZIMzBvaGZrNmlaYTR1VTR4ZHptRm1ZUXpQdGs5cTVrT0QxaC02UHgxZlNqUnk4WXVxMGRkNXU2Ulk0MC1BRzN1SlBndU9zUng5R0dKeTZGVFFzS0JmaUdRNk1uaGpUa18talR6SHQ2ZVdWRDN6akpwdTBfWm5zdFY0bUhHeVF5ZWhHOTRLR1VVcGkyRG1RaXdMSVFpcEh3WkNCMnNuZw?oc=5"
-    },
-    {
-      "d": "01 jan",
-      "s": "RTP",
-      "c": "Mercado",
-      "t": "Fim de apoio extra de 10 cêntimos no gasóleo agrícola traz \"aumento de custos incompreensível\"",
-      "k": [],
-      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW9XWDZyVTRJS29nSHF6RVpMX2Z6T2s5QTJpUWRCM05uV05Tc0RkZmd5dDlxdXBNYkVPemxXYW1wNmFGdTM3YVJBZlBKVTBfbElwSUppQjBXenJQcnlUbHZ1WWhfc2dqd09tMWpDbTNMWjh5SFZoenh5ZU4wTzhaczBia3JLYnhpOEZSMWVuUWhXcXlsdW9tZWZZRTJLd2JmdHRjbW9uTTVYX3Z3NnpXQWtxVEZtRGpyRHlVcXRTZ2FQSVZKal9tUE9xNTcwSHM?oc=5"
     }
   ],
   "stocks": [
